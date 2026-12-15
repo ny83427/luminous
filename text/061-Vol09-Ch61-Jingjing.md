@@ -54,6 +54,8 @@ First the scriptures. He had Lingbao take out that list of the scriptures and re
 
 Then the papers. The sheet Luo Haoxin had copied out that year, yellowed through now, its edges so brittle they flaked at a touch, and under it the little slip he had copied himself, *Jingjing should propagate the teaching of Mishihe*, the *shi* that was 尸, corpse, written as 施, to give. "Put them in the scripture cabinet," he told Lingbao, "with Elder Samaan's nine ledgers. Elder Samaan said: abusing us, and still a document."
 
+Then a case file. The one line handed down by Wannian county in the fourth year of Jianzhong, "*as to a* hu *monastery holding property and engaging in trade, the proper office shall deliberate separately*": in thirty-five years the county officials had changed, the Commissioners of Merit had changed, several secretaries had come and gone; seven times they had come to put questions; the more they asked, the thicker the file grew, and not once had judgment been given. Jingjing had Jingfu put it away safely. "Someone will come to ask again. When they ask, answer truthfully."
+
 Then Official Pei's little book: the first half in Official Pei's upright regular hand, the second half in his own right-slanting characters, and a few pages after that in Lingbao's hand. "Keep writing it, and when you've finished, give it to Jingfu."
 
 Then the bowls in the cupboard. He had Jingfu open the cupboard and set them on the table one by one: his own, with a small chip knocked out of the rim; Pa's, which Jingfu used every day now; and one more, with a notch in its rim and a pinch of earth in it. He pointed to the bowl with the earth in it and said, "This is Du De's. Don't tip out the earth, and don't use it for rice either."
@@ -98,6 +100,28 @@ Jingfu knelt. "Then this board—I'll take it and use it."
 
 ---
 
+One day in the ninth month the old believer who kept the gate came running in to say there was an old man at the gate who wouldn't come in and wanted to see Jingfu.
+
+Jingfu went out. By the stone block stood an old man, past seventy, shorter than Jingfu had imagined, in an old cotton robe washed pale, the cuffs worn to a fringe, one hand on the stone block, the other gripping an oilcloth packet. Jingfu did not know him. The old man looked at him a while and asked, "So you're the Tang man who's going to be director?"
+
+Jingfu said he was.
+
+The old man held out the oilcloth packet. "Give this to your master."
+
+Jingfu asked who he was.
+
+"He knows," said the old man. Holding on to the stone block, he raised his head and looked at the hollow of the cross cut into the lintel, looked a good while, then turned and left, walking very slowly, and when he reached the corner of the ward street he did not look back.
+
+In the oilcloth packet was a sheet of paper, yellowed through, the creases nearly worn apart, and on it one line of Tang characters, the strokes upright and square, not one character corrected: *Cash, one thousand one hundred strings; silk, three hundred and twenty bolts.*
+
+Jingjing lay in bed and had Jingfu hold the paper up before his eyes, and looked at it a long time.
+
+"What is it?" asked Jingfu.
+
+Jingjing did not answer. After a long time he said, "Put it with that case file."
+
+---
+
 At the end of the year it was rumoured in the city that the palace was going to Fengxiang to receive the Buddha's bone from the Famen Monastery. In that pagoda, they said, a finger bone of the Buddha was kept; it was opened once in thirty years, and whenever it was opened the realm was at peace. The Son of Heaven had already sent a palace envoy, and in the first month of next year it would be received into the palace and venerated, and when the venerating was done it would be sent round the monasteries of the capital in turn to be venerated, so the common people could all go and pay their reverence. When the people of the West Market spoke of it their eyebrows danced. Some said they would burn a finger, some said they would burn an arm, some had already begun saving money to give to the Buddhist monasteries.
 
 Two households in the ward who had believed twenty years came quietly to Jingfu and asked whether, in the first month, when the Buddha's bone passed through the Yining Ward, they might go and stand in the street a while. "Just to have a look," said the old man. "Have a look and come back."
@@ -138,7 +162,7 @@ That night Jingfu did not go back to sleep in the gallery. He laid a straw mat b
 
 "Lord, have mercy." Another knot. "Lord, have mercy on Pa." Another. "Lord, have mercy on my uncle." Another. "Lord, have mercy on Uncle Duan."
 
-Jingfu counted them one by one: Pa, his uncle, Uncle Duan, Uncle Xu, Elder Ahad, the names of the seven teachers of the law one by one, Elder Yonan, Lord Guo, Du De, Official Pei, Shiyiniang, Lord Mi, Lord Li, General Luo, David, Elder Samaan, Elder Narsai, Baaluo. There was also an old monk's name that Jingfu couldn't understand; it sounded Indian. Toward the end Jingjing stopped. Several breaths went by, and Jingfu thought he had fallen asleep and was about to lie down again, when he heard him say one more line:
+Jingfu counted them one by one: Pa, his uncle, Uncle Duan, Uncle Xu, Elder Ahad, the names of the seven teachers of the law one by one, Elder Yonan, Lord Guo, Du De, Official Pei, Shiyiniang, Lord Mi, Lord Li, General Luo, David, Elder Samaan, Elder Narsai, Baaluo. There was also an old monk's name that Jingfu couldn't understand; it sounded Indian. There was one more Jingfu had never heard, called Demet; the master said it very slowly, and when he had said it, said it once again. Toward the end Jingjing stopped. Several breaths went by, and Jingfu thought he had fallen asleep and was about to lie down again, when he heard him say one more line:
 
 "Lord, have mercy on her."
 
@@ -172,4 +196,4 @@ Note: In the first month of the fourteenth year of Yuanhe, Xianzong received the
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿

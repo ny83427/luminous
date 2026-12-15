@@ -56,6 +56,8 @@ In the waste garden west of the Qujiang Pool in the south of the city there were
 
 They came to the monastery too, and did not go into the hall but stood at the gate. At the offering once in seven, when the hall came to the hymn in Tang, they sang in Syriac outside the gate, very loudly, drowning the voices in the hall. Some in the hall stopped and turned to look; some sang louder.
 
+The people of the garden did not farm, did not trade, did not go in at the door of any government office; what they lived on, at first no one at the monastery asked. Later Lingbao saw it in the West Market: every day before the offering once in seven, two carts came out of the back yard of the Chang hostel on the north street, covered with reed mats, driven by the Kang son-in-law, the one who had sold crosses, and went off toward the Qujiang Pool in the south-east of the city. Lingbao came back and told them. Sabrisho said that Baaluo said at every turn that the monastery was unclean, and the rice he ate was bought with the pawnshop's interest; he would go to the south of the city and ask Baaluo to his face. Jingjing would not allow it. Sabrisho asked why. Jingjing said, "If we go and ask him, we're taking Chang Three to beat Baaluo with."
+
 Sabrisho was so angry his beard shook. "Have the guard brothers drive them off!"
 
 "No driving," said Jingjing. "They're standing in the ward street, and the ward street isn't the monastery's. What they're singing is the psalms, and the psalms aren't the monastery's either."
@@ -154,4 +156,4 @@ Note: Granny He, Xu Jing, Ishaq and the others appear in Chapters 21, 22, 30 and
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿

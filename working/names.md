@@ -314,3 +314,12 @@
 | 三郎（伊斯叫常三） | Third Son | 与第 39 章一致。 |
 | 朱泚 / 段秀实 / 李怀光 / 李晟 / 卢杞 / 源休 | Zhu Ci / Duan Xiushi / Li Huaiguang / Li Sheng / Lu Qi / Yuan Xiu | 第 50、52 章。 |
 | 总管（萨摩安等称伊斯） | Superintendent | |
+| 斐理伯（陈六教名） | Philip | 第 54 章；景净当面叫他 Philip。 |
+| 三哥（陈六叫常三） | Brother Three | 第 54、58 章。 |
+| 出举取利（令文） | lending at interest；月利六分 six in the hundred | 第 54 章附注引唐《杂令》。 |
+| 柜坊 / 帖子 | the deposit shops / notes | 第 58 章；第 51 章已有 deposit shop。 |
+| 和籴 | the government grain purchases | 第 58 章。 |
+| 王叔文 | Wang Shuwen | 第 58 章。 |
+| 醴泉坊两户吐火罗老人 | the two old Tokharian households in the Liquan Ward | 第 58 章。 |
+| 文贞（李素之字）/ 路加 | Wenzhen / Luke | 第 60 章；碑侧“Lūqā／僧文贞”。 |
+| 东方博士 / 看星的人 | the wise men from the east / the men who watched the stars | 第 60 章；“穆护”另作 the Magi，不混用。 |

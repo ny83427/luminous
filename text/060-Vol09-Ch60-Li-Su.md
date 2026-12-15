@@ -62,7 +62,7 @@ In the autumn of the twelfth year of Yuanhe, the scripture room was sealed.
 
 It began in the palace. The Son of Heaven these years loved the immortals and sought long life; many Daoists went in and out of the palace, and one surnamed Wang, out of the Zhongnan Mountains, who said he could make the golden elixir, had found favour. In the seventh month he put a word in before the throne: in the city of Chang'an there was a *hu* temple whose *hu* monks had copied out the scriptures of Lord Lao, changed their heads and faces, and written them up as their own scriptures; their scriptures spoke of non-action, of peace and joy, of putting away desire and keeping stillness, every word and sentence the Daoists' own words, yet they said they came from Daqin; this was stealing Lord Lao's Way, and he begged for an edict to search out and forbid them. The Son of Heaven neither said yes nor said no; he said only to have the office concerned go and take a look.
 
-Early in the eighth month an administrative assistant came from the Commissioners of Merit's office with six men, came in at the monastery gate and went straight to the scripture room, carried out the Tang scriptures cabinet by cabinet, heaped them in the courtyard, searched them half the day, and turned up that roll of the *Sutra of Profound Peace and Joy*. The assistant held it and read out a few lines: "*Without desire, without action; able to be clear, able to be still.*" When he had read them he looked at Jingjing. "Master Jing, these lines—are they Lord Lao's words, or your Lord's?"
+Early in the eighth month an administrative assistant came from the Commissioners of Merit's office with six men, came in at the monastery gate and went straight to the scripture room. He had a list in his hand: which cabinets the Tang scriptures were in, and on which shelf of each cabinet, set out plain as plain. Jingjing glanced at it once and said nothing. The assistant had his men carry out the Tang scriptures cabinet by cabinet, heaped them in the courtyard, searched them half the day, and turned up that roll of the *Sutra of Profound Peace and Joy*. The assistant held it and read out a few lines: "*Without desire, without action; able to be clear, able to be still.*" When he had read them he looked at Jingjing. "Master Jing, these lines—are they Lord Lao's words, or your Lord's?"
 
 "They're our Lord's words, using Lord Lao's characters."
 
@@ -124,7 +124,53 @@ He rested a while and went on: "These days I can't sleep. At night I lie with my
 
 "Something else," said Li Su. "Whatever you borrow is borrowed. Your Pa said it: living in someone else's house."
 
-They both laughed.
+They both laughed. Li Su laughed till he coughed, and Jingjing helped him sit up a little and fed him half a cup of warm water. He lay back and looked at the roof. There was no window in the room; above him there were only the rafters.
+
+"One year at the Nativity I went to your monastery and stood in the back row and heard you tell of those few men who watched the stars," said Li Su. "You said they came from the east, saw a star, and set out. That line on the stele, *Persians saw its brightness and came with tribute*—you wrote it. The first time I read it in front of the stele, my heart gave a jump. The old people in the west all say those men were Persians like us, men who watched the stars."
+
+"That's how it's told."
+
+"They saw the star and they went, and they got there," said Li Su. "I've watched the stars all my life. I watched them from Guangzhou to Chang'an, to the Astronomical Bureau, and then I didn't go any further. Read the auspicious and inauspicious for the Son of Heaven, and read them forty years."
+
+Jingjing did not answer at once. He put the cup back at the head of the bed, and only after a while said, "That star didn't lead them to the place either."
+
+Li Su turned his eyes to look at him.
+
+"The star led them to the king's city, and they went into the palace," said Jingjing. "In the palace they asked, where is he that is born to be king? The king didn't know. He called in the priests and the men who read the scriptures. Those men opened the book of the prophet and read out the name of a little village, Bethlehem. Only then did they go there, and the star went before them again, and came to the place where the child was, and stood still."
+
+"And those men who opened the book?"
+
+"Didn't go. Bethlehem was no more than ten or twenty *li* from the king's city. They knew the place, they could read out its name, and not one of them went. The ones who went were those few who watched the stars, and of the words in the book they couldn't read a single one."
+
+Li Su looked at him, looked a good while, and laughed, and again laughed till he coughed.
+
+"So you've spent your life opening books."
+
+"The ones who open the books sometimes don't go themselves," said Jingjing.
+
+Li Su let that pass. He lay a while with his eyes closed, and said, "When they went, they took things with them too."
+
+"Gold, frankincense and myrrh."
+
+"I have none of those. I've only got the one line, Mars trespassing on the Heart, and I had to have my son hold me up to write that."
+
+"That line—everyone in the scripture room remembers it."
+
+The lamp-wick at the head of the bed sputtered. Li Su opened his eyes. "On the left side of the stele, the third column: Luke, Wenzhen. Do you still remember?"
+
+"I remember."
+
+"That year you came to the Astronomical Bureau to ask me what to carve on the stele. I said carve my courtesy name, not my given name. The given name is what the Son of Heaven calls you; the courtesy name is what friends call you. Luke was the name my Ma gave me in Guangzhou. Since she's gone, no one has called me that." He rested a breath. "When the time comes, my sons will have someone write my epitaph, and it'll say Director of the Astronomical Bureau, it'll say Administrator of Jinzhou, it'll say a Persian of the western lands. It won't say Luke."
+
+"The stele has it," said Jingjing.
+
+Li Su nodded. After another while he said, "Those few men you told of—when they'd seen the child, they didn't go back to the palace. They took another road, back to their own country."
+
+"Yes. In a dream they were told not to go back to that king."
+
+"They went back, by another road," said Li Su. "I didn't go back. The road I went by was another road too."
+
+When he had said this he said nothing more. Jingjing sat by the bed and waited till he was asleep, and only then turned sideways and squeezed his way out again, a little at a time, from between the piles of books.
 
 Li Su died in the twelfth month of that year. On the morning someone came from the Astronomical Bureau with the news, Jingjing wrote on his board the character *xing*, star, and read: *The heavens declare the glory of God; and the firmament sheweth his handywork… There is no speech nor language, where their voice is not heard.*
 
@@ -142,8 +188,8 @@ That night he sat in the scripture room until the second watch, and when he came
 
 ---
 
-Note: The *Sutra of Profound Peace and Joy* and the *Book of Honoured Ones* both come from Dunhuang. The *Book of Honoured Ones* ends: "The scriptures of the original religion of Daqin number five hundred and thirty in all, all in palm-leaf Sanskrit sounds… Jingjing has translated the above thirty rolls; the great remainder lies in the bark-skin cases, not yet translated." This colophon is generally thought to date from after Jingjing's time; this chapter makes it his own hand. Li Su, a Persian, Director of the Astronomical Bureau, died in the twelfth year of Yuanhe at seventy-four; his epitaph was unearthed in 1980, and the names of all his sons begin with the character *jing*.
+Note: The *Sutra of Profound Peace and Joy* and the *Book of Honoured Ones* both come from Dunhuang. The *Book of Honoured Ones* ends: "The scriptures of the original religion of Daqin number five hundred and thirty in all, all in palm-leaf Sanskrit sounds… Jingjing has translated the above thirty rolls; the great remainder lies in the bark-skin cases, not yet translated." This colophon is generally thought to date from after Jingjing's time; this chapter makes it his own hand. Li Su, a Persian, Director of the Astronomical Bureau, died in the twelfth year of Yuanhe at seventy-four; his epitaph was unearthed in 1980, where he is called "His given name was Su, his courtesy name Wenzhen; a Persian of the western lands"; the names of all his sons begin with the character *jing*. Rong Xinjiang has shown that the third column on the left side of the Luminous stele has "Lūqā (Luke) / the monk Wenzhen," which agrees with Li Su's courtesy name, so the two are one man; elsewhere on the side of the stele "the monk Lijian" is also Lūqā. The stele's "A luminous star announced the blessing; Persians saw its brightness and came with tribute" makes the wise men from the east of Matthew 2 Persians, as the Church of the East had long held. Li Su's saying that the stele carries his courtesy name rather than his given name, and that "Luke" was given him by his mother, is the novel's arrangement.
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿

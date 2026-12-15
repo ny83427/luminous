@@ -88,11 +88,31 @@ The man opened his eyes and looked at him, looked a good while, and knew him. "E
 
 They laid him on the cart for the dead and pushed him back to the monastery. Jingjing came out, saw a living man lying on the cart, and saw too that Narsai's hands on the shafts were trembling. Siyuan said it was Baaluo, and Jingjing stood still. The last time he had seen Baaluo was at the Chunming Gate in the twelfth month of the first year of Shangyuan. He had been fifteen, gone with Pa to see him off, and Baaluo had shouted at Pa: taking money to buy the escorts' smiles. He went over, crouched by the cart, felt Baaluo's forehead—it was frighteningly hot—and sent Lingbao to heat water, asked Shiyiniang to cook gruel, and had someone clear out the empty room in the side courtyard.
 
-Baaluo lay in the side courtyard a month. He had been released in the first year of Zhenyuan, when the Son of Heaven's great amnesty at the southern suburb let exiles go home. He walked out of Lingnan, over the Dayu Ridge, fell ill at Hongzhou, scraped hides for people two years in a leather-worker's shop, saved a little money and went on; fell ill again at Xiangzhou, scraped hides another year, went on again; walked five years, and only then reached the outside of Chang'an, reached the Chunming Gate, and his legs gave way, and he fell by the moat. When he told this he did not look at anyone; his eyes were on the roof, as if he were telling of someone else. Shiyiniang brought hot gruel, and he drank it; she brought hot water, and he would not drink it, and had someone draw him cold water from the well. Shiyiniang would not. He held on to the wall and walked to the well himself, drew a ladleful, drank it, drew another and poured it over his head, and when he had poured it stood shivering by the well, reciting scripture. Jingjing watched from the gallery and did not stop him.
+Baaluo lay in the side courtyard a month. He had been released in the first year of Zhenyuan, when the Son of Heaven's great amnesty at the southern suburb let exiles go home. Jingjing asked him how he had spent all these years on the road, and he kept his eyes on the roof, not looking at anyone, as if he were telling of someone else:
+
+"I walked out of Lingnan, over the Dayu Ridge, and fell ill at Hongzhou. Scraped hides for people two years in a leather-worker's shop, saved a little money, and went on. Fell ill again at Xiangzhou, scraped hides another year. Went on again. Walked five years, came to the Chunming Gate, and my legs gave way, and I fell by the moat. Scraping hides is what I did as a boy," he said. "My Pa's trade. It came in useful in the end." Shiyiniang brought hot gruel, and he drank it; she brought hot water, and he would not drink it, and had someone draw him cold water from the well. Shiyiniang would not. He held on to the wall and walked to the well himself, drew a ladleful, drank it, drew another and poured it over his head, and when he had poured it stood shivering by the well, reciting scripture. Jingjing watched from the gallery and did not stop him.
 
 ---
 
-When he could get up, he went round the monastery. He could not read. He stood before the stele in the front courtyard with his head tilted back to look, and had a young monk read it to him. The monk read from the beginning: Taizong, then Gaozong, Xuanzong, Suzong, Daizong, the present emperor, until he came to *the great benefactor, Grand Master of Splendid Happiness with Golden Seal and Purple Ribbon, Deputy Military Governor of Shuofang, Acting Director of the Palace Administration, granted the purple kasaya, the monk Yisi*. Baaluo told him to stop, and asked what a purple *kasaya* was. The monk said it was granted by the Son of Heaven. Baaluo asked where Master Yi was now. The monk said Master Yi had died in the winter of the first year of Xingyuan and was buried outside the Kaiyuan Gate. Baaluo's feet did not move. He told him to read on, and when it was finished, asked: "On this stele, where is the Lord's name?" The monk pointed it out to him—Aluohe, Mishihe—a few places in all. Baaluo asked again: "The Son of Heaven's names—how many places?" The monk could not count them.
+When he could get up, he went round the monastery. He could not read. He stood before the stele in the front courtyard with his head tilted back to look, and had a young monk read it to him. The monk read from the beginning: Taizong, then Gaozong, Xuanzong, Suzong, Daizong, the present emperor, until he came to *the great benefactor, the monk Yisi—Grand Master of the Golden Seal and Purple Ribbon, Associate Deputy Military Governor of Shuofang, Acting Director of the Palace Administration, granted the purple robe*, and Baaluo told him to stop.
+
+"What's the purple robe?"
+
+"It was granted by the Son of Heaven."
+
+"Where is Master Yi now?"
+
+"Master Yi died in the winter of the first year of Xingyuan. He's buried outside the Kaiyuan Gate."
+
+Baaluo's feet did not move. "Read on."
+
+The monk read it to the end. Baaluo asked, "On this stele, where is the Lord's name?"
+
+The monk pointed it out to him—Aluohe, Mishihe—a few places in all.
+
+"The Son of Heaven's names—how many places?"
+
+The monk counted a while, and could not count them all.
 
 That winter, at the offering once in seven, he came into the hall for the first time and stood in the last row. When they reached the passage of the hymn in Tang, *In the highest heavens, deep reverence and praise; the great earth holds the thought of peace for all*, the whole hall sang along, and Baaluo did not sing. When the passage was done he suddenly spoke, very loud, his voice hoarse:
 
@@ -114,13 +134,13 @@ He did not go to the scripture room. Sabrisho went to Jingjing and said that by 
 
 ---
 
-In the twelfth month of that year Baaluo moved out of the monastery to the waste garden west of the Qujiang Pool in the south of the city, the very ground where rice had been given out in the spring of the first year of Qianyuan. There were a few half-fallen houses in the garden; he patched them with bricks he picked up and moved in. Four households went with him, all from the people of other wards outside the gruel shed in the ward street who couldn't get gruel; he had talked to them one by one beside the pot this month and more. One of them was the Kang family. The Kang daughter-in-law went with him, and in the south of the city Baaluo told people that the Kang child had died of drinking the monastery's bread water.
+In the twelfth month of that year Baaluo moved out of the monastery to the waste garden west of the Qujiang Pool in the south of the city, the very ground where rice had been given out in the spring of the first year of Qianyuan. There were a few half-fallen houses in the garden; he patched them with bricks he picked up and moved in. The garden had lain waste nearly thirty years; a few years before, someone had bought it, and the deed said *Chang Three of the West Market*. The buyer told Baaluo that the garden was standing empty anyway, the elder could live there as many years as he liked, and there would be no rent. Baaluo asked him what he was after. He said, we were baptized the same year. Four households went with him, all from the people of other wards outside the gruel shed in the ward street who couldn't get gruel; he had talked to them one by one beside the pot this month and more. One of them was the Kang family. The Kang daughter-in-law went with him, and in the south of the city Baaluo told people that the Kang child had died of drinking the monastery's bread water.
 
 The night before he moved out, Narsai went to the side courtyard to find him. Siyuan helped Narsai there and waited outside the door, which was not quite shut.
 
 "That year you threw water on the altar at the fire-temple in the Liquan Ward," said Narsai, "I spoke for you all at the monastery. I said your hearts were good, I said the elders weren't clean enough, I said you were right. In those days I was like you. I thought those who could keep the rule should keep it, and those who couldn't should be punished. I recited the law as if I were driving nails."
 
-He drew a breath and went on: "Later I did something. In the summer of the eleventh year of Dali the stones by the well were wet, the scholar-tree flowers had fallen all over the ground, and Elder Yonan slipped. I had the knife for trimming pens in my hand. I went to help him up, and didn't put the knife down. All my life I'd held up the rules, and that one time I reached out to hold up a man, the knife was still in my hand. I've pushed the cart fourteen years and gathered thousands of dead, and only now do I know: with a knife in your hand, even helping a man up can kill him."
+He drew a breath and went on: "Later I did something. In the summer of the eleventh year of Dali Elder Yonan came to my room, and I said everything I'd held in for thirty years, and when I'd said it all that still wasn't enough, and I gave him a shove. He fell backward, and I reached out to pull him back, with the knife in my hand; I hadn't put it down. All my life I'd kept the rules, and that one time I reached out to pull a man back, the knife was still in my hand. I've pushed the cart fourteen years and gathered thousands of dead, and only now do I know: with a knife in your hand, even pulling a man back can kill him."
 
 Baaluo lay on the bed and did not look at him. "The Elder's old and gone soft. The Elder pushes his cart to redeem his own sin. I don't push a cart. I've killed no one. I suffer for the Lord. My suffering I suffered in Lingnan, under the cangue. What little suffering there is on a cart for the dead isn't suffering."
 
@@ -152,4 +172,4 @@ Note: The amnesty at the southern suburb in the first year of Zhenyuan, with exi
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
