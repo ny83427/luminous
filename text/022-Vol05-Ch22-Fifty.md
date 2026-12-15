@@ -542,6 +542,20 @@ Not one person fell.
 
 ---
 
+The accounts were reconciled after the crowd had gone.
+
+The scribe from the Metropolitan Prefecture went through the names ticked off in the registers, then had someone count the empty rice sacks unloaded from the carts, and the two came out nine *dou* apart. The scribe kept wringing his hands. These nine *dou*, he said, either someone had drawn twice, or someone had carried rice off without being ticked; there was no finding out which, and he could not go back and report like this. Yisi told Jingjing to check it. Jingjing took the registers and checked from the first block at the north end, block by block down to the south end: nine *dou* short. Afraid he had missed something, he checked again, and then once more backwards from the south end; three times it was nine *dou*, not one more, not one less. He closed the registers and told the scribe that the ticks in the registers and the sacks off the carts were neither of them wrong; the missing nine *dou* lay outside the registers. Outside the registers where? the scribe asked. Jingjing could not answer. It was nearly dark, and the scribe kept wringing his hands.
+
+That day Chang Three had been unloading rice sacks from the carts with the guard brothers, all day long, till the skin of his shoulders was rubbed raw. He listened at the side a while, then came over and said he had been watching while he unloaded. At the east end there was a family of three who had fled in from outside the city; they weren't in the ward headman's register, but the old soldier watching that block had let them sit down, and they drew three *dou*. In one of the blocks in the forties there were two old women, sisters, and only one of them was written in the register; they drew two *dou*. Halfway through unloading the seventh cart, a sack was torn open on the shaft and spilled all over the ground; a runner swept it about with his foot, and nobody wrote it down. That made five *dou*, he said. The other four he hadn't seen; they would have to ask the men who watched the blocks.
+
+The scribe sent someone to ask. When they came to Xu Jing's block, Xu Jing slapped his thigh: in his block there had been four children squatting behind the grown-ups, and the grown-ups had left them out when they gave their numbers; he had seen the children were hungry, and given them a *dou* each.
+
+Yisi glanced at the boy and said: "This child can count."
+
+Jingjing stood to one side, still holding the registers.
+
+---
+
 Official Pei watched from beginning to end.
 
 He stood by the rice carts from the hour of *mao* to the hour of *shen* and did not move. He held the registers in his hands, and the names in the registers were ticked off one by one, and all the while he watched the brush moving across the paper.
@@ -580,4 +594,4 @@ Then he sat down on the grass.
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.5)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿

@@ -86,7 +86,7 @@ Three for three. The cheering at the edge of the ground was not small. The soldi
 
 Hun Shizhi went next.
 
-He rode a black gelding, a big tall horse with a chest as broad as a drum. The horse came from the far end of the ground at full gallop and never checked once. On its back he took an arrow, nocked it and drew, as though doing something he had done all his life without a thought. The arrow in front went off and he had already turned to the left; the arrow on the left went off and the horse was already past; he twisted at the waist, his body turned more than halfway round to the right and behind, and the third arrow followed at once. Three arrows: one in the straw man's throat, one in the heart, one slanting in from the side through the gap of the armour below the ribs. None of the three was dead centre, but had they been living men, all three would have stayed down.
+He rode a black gelding, a big tall horse with a chest as broad as a drum. The horse came from the far end of the ground at full gallop and never checked once. On its back he took an arrow, nocked it and drew, as easily as lifting a rice bowl to eat. The arrow in front went off and he had already turned to the left; the arrow on the left went off and the horse was already past; he twisted at the waist, his body turned more than halfway round to the right and behind, and the third arrow followed at once. Three arrows: one in the straw man's throat, one in the heart, one slanting in from the side through the gap of the armour below the ribs. None of the three was dead centre, but had they been living men, all three would have stayed down.
 
 When he had shot he hung his bow beside the saddle and put out his hand, and it was already closing on the lance a guard held up to him, the horse still running, its head never once turning aside.
 
@@ -120,7 +120,7 @@ Yisi's face felt hot. He knew he had not done anything wrong this time; the cut 
 
 In the third pass, Hun Shizhi suddenly stopped fighting.
 
-Yisi went for his right rear again, and on the second circle Hun Shizhi's black horse seemed unable to come round; he fended off twice, clumsily, all elbows, then turned his horse's head and made for the other end of the ground, the horse going fast, as if Yisi had harried him past bearing and he wanted to get clear and catch his breath and set himself again.
+Yisi went for his right rear again, and on the second circle Hun Shizhi's black horse could not come round; he fended off twice, clumsily, all elbows, then turned his horse's head and made for the other end of the ground, the horse going fast, for all the world as if Yisi had harried him past bearing and he wanted to get clear and catch his breath and set himself again.
 
 Everyone at the edge of the ground thought Hun Shizhi was pulling out.
 
@@ -138,7 +138,7 @@ The lance head reached Yisi's chest, and in the last half foot Hun Shizhi drew h
 
 There was a *pfft*, and the lime exploded in a great white cloud across Yisi's chest.
 
-Even with the force taken off, Yisi swayed in the saddle. It was as if someone had driven a pestle into his chest; a breath stuck inside him and would not come out. He did not fall from his horse. He reined in, looked down at the white mark across his chest, his face burning, and only after a while did the breath come out.
+Even with the force taken off, Yisi swayed in the saddle. His chest took a blow like the stroke of a pestle; a breath stuck inside him and would not come out. He did not fall from his horse. He reined in, looked down at the white mark across his chest, his face burning, and only several breaths later did that breath come out.
 
 Three to nothing. The cheering at the edge of the ground shook the sky; those who had never seen that thrust shouted their throats raw. Pugu Huai'en cheered too. It did not sit well with him—once again it was Hun Shizhi showing off in front of Guo Ziyi—but that thrust had been truly well done, and good was good; his cheer was grudging, but it was not false. Hun Shizhi brought his horse round, grinning, his great beard bristling up.
 
@@ -194,7 +194,7 @@ Hun Shizhi used a long-hilted practice sword of wrought iron, its edge ground bl
 
 As soon as the two faced each other, those at the edge of the ground could see the difference in reach. Hun Shizhi's sword was long; standing still, he could reach Yisi with its point. Yisi's mace was short; to hit Hun Shizhi he would have to get inside that sword.
 
-Hun Shizhi did not hurry to cut. He held the sword up and shifted his feet slowly, still with the smile from before on his lips, now and then sending out a cut, a long one, the stroke swung wide, as if he were sketching it, or waiting. Yisi kept his shield up and turned with him step by step. When a cut came, he met it with the face of the shield at a slant and let the blade slide off along it. A blade sliding off was not heavy; it gave his wrist a slight jar, and was gone.
+Hun Shizhi did not hurry to cut. He held the sword up and shifted his feet slowly, still with the smile from before on his lips, now and then sending out a cut, a long one, the stroke swung wide, as though sketching it, as though waiting for something. Yisi kept his shield up and turned with him step by step. When a cut came, he met it with the face of the shield at a slant and let the blade slide off along it. A blade sliding off was not heavy; it gave his wrist a slight jar, and was gone.
 
 At the seventh or eighth exchange Hun Shizhi cut at air, and his blade swung out wide, and a space opened under his right ribs.
 
@@ -224,7 +224,7 @@ Hun Shizhi looked down at the white patch below his ribs, then up at Yisi. Yisi 
 
 For a moment the edge of the ground was still; then all at once it was chaos. The men who had backed three straight wins had lost every coin in one stroke. Some cursed on the spot—cursed the monk, cursed General Hun, cursed their own itchy hands. The few who had backed the monk to win a bout leapt into the air, and one short, thickset fellow laughed loudest of all, laughing and slapping his thighs so that the men beside him shied away. The bookmaker's face had gone white; at eight to one, he had a good deal to pay out this time.
 
-Hun Shizhi did not laugh. He rested the point of his sword on the ground and stood for a while.
+Hun Shizhi did not laugh. He rested the point of his sword on the ground and stood a long moment.
 
 Yisi went up to him, lowered his mace, and said quietly: "The general let me in just now."
 
@@ -258,7 +258,7 @@ Yisi slipped left, and slipped too slowly. Hun Shizhi's left hand caught his rig
 
 Yisi's eyes went black. His spine hit the sand and every organ in him jolted. Before he could get his breath, Hun Shizhi was already on him, lying across his chest, one arm locked under his neck, one knee braced against his hip, the whole weight of the man on top of him.
 
-Yisi struggled once and could not move him. He drew his legs up, meaning to push outward; he pushed once, and Hun Shizhi's body sank down with his legs and pressed even more solidly than before. He twisted his waist, trying to turn on his side; halfway through, he could twist no further. What lay on his chest did not feel like a man. It felt like the stone roller of a threshing floor.
+Yisi struggled once and could not move him. He drew his legs up, meaning to push outward; he pushed once, and Hun Shizhi's body sank down with his legs and pressed even more solidly than before. He twisted his waist, trying to turn on his side; halfway through, he could twist no further. What pressed on his chest was like the stone roller of a threshing floor.
 
 He could not breathe, and his face went dark red.
 
@@ -276,7 +276,7 @@ The crowd at the edge of the ground broke up. The men who had backed three strai
 
 The short, thickset fellow who had laughed loudest in the crowd—past forty, thick at the waist, thick at the neck, his face burned dark red by the wind—pushed his way up to Yisi now and saluted with his fists together. "Foreign master, I owe you thanks! My name's Tie, Tie Wanquan—they call me Old Iron in camp—I eat my rice in the scouts' battalion. Three hundred coppers, on you to win one bout, at eight to one."
 
-Yisi asked him how he had known he could win a bout.
+"How did you know I could win a bout?" Yisi asked.
 
 "Didn't know. Took a flutter." Old Iron laughed, then lowered his voice. "Not all a flutter, though. Yesterday when you came out of the tent I took a look at you. That shield of yours—the leather round the rim's worn shiny, and the face is all over old marks from real blades. The callus in the web of your thumb comes from gripping a mace haft, not from drawing a bow. And when you walk, your feet make no sound. On horseback, or bare hands, I wouldn't say. But on foot, with your own two tools, you'd hold out for one bout at least." He smiled as he talked, but his eyes kept moving over Yisi's hands and feet. "Tonight there's mutton behind the flatbread shop in town—I'm treating the scouts, and you're the first one invited. And if we ever go out together after this, you look your way and I'll look mine." He turned round and shouted to a long thin fellow, "Feng Nine, go round them up!" Then he jerked his chin at Yisi. "Lord Guo wants you. Go on over first. We'll keep you some mutton."
 
@@ -292,7 +292,7 @@ Guo Ziyi nodded, asked nothing more, rose and went back to his tent.
 
 Yisi stood there holding his chest. The white patch of lime was still on it; underneath there must be a great bruise, for it hurt every time he breathed.
 
-Hun Shizhi looked at him, as though something had come back to him, and said: "Master Yi, yesterday in the tent you agreed so quick I thought you must be hiding some tremendous trick. I didn't sleep easy all night. Today we fought: on horseback you didn't touch me once, bare-handed I pinned you so you couldn't move, and the second bout, if I hadn't been teasing you on purpose…" Here he cleared his throat first and did not go on. "What I want to ask is—you knew you couldn't beat me. Why did you agree so fast yesterday? A monk who's left the world, weren't you afraid people would laugh at you for not knowing how high heaven is?"
+Hun Shizhi eyed him, something coming back to him, and said: "Master Yi, yesterday in the tent you agreed so quick I thought you must be hiding some tremendous trick. I didn't sleep easy all night. Today we fought: on horseback you didn't touch me once, bare-handed I pinned you so you couldn't move, and the second bout, if I hadn't been teasing you on purpose…" Here he cleared his throat first and did not go on. "What I want to ask is—you knew you couldn't beat me. Why did you agree so fast yesterday? A monk who's left the world, weren't you afraid people would laugh at you for not knowing how high heaven is?"
 
 "The Tang people are used to calling us foreign monks, and this humble monk calls himself so too," said Yisi. "But in fact our way is not the same as the Buddha's. We don't leave home. I'm a priest at the monastery, and may marry. I had a wife. She died of illness a few years ago. And I have a son, who left for the west seven days ago."
 
@@ -308,7 +308,7 @@ Yisi's Chinese came slowly, each word bitten off clean before he let it out. "Th
 
 "I was," said Yisi. "But if I had refused yesterday, the doubt in your hearts wouldn't have gone away by itself."
 
-Hun Shizhi said nothing, and it was a while before he spoke again. "Then I'll leave you a word of my own too, and don't take it ill. When it really comes to the front—horse against horse, lance against lance—you can't protect Lord Guo."
+Hun Shizhi said nothing, and it was a long moment before he spoke again. "Then I'll leave you a word of my own too, and don't take it ill. When it really comes to the front—horse against horse, lance against lance—you can't protect Lord Guo."
 
 "I know that," said Yisi. "I can't."
 
@@ -320,7 +320,7 @@ Hun Shizhi looked at him a long time, and said: "Then look at the road true. If 
 
 With that he turned and went. Hun Jian was waiting for him at the edge of the ground, and father and son went off toward the camp, one behind the other.
 
-Pugu Huai'en was the last to rise. He glanced toward Yisi, then looked away; what he was looking at was the backs of Hun Shizhi and his son. The young one's back was already as broad as his father's.
+Pugu Huai'en was the last to rise. His eyes swept past Yisi, then he looked away; what he was looking at was the backs of Hun Shizhi and his son. The young one's back was already as broad as his father's.
 
 ---
 
@@ -378,7 +378,7 @@ Hun Jian pursed his lips and did not dare talk back again. He asked instead: "Th
 
 "You, boy—you've got your mother's temper. Have to pick everything apart till it's clear." Hun Shizhi took a drink. "I let him get close. I didn't let him put the mace into my ribs. I opened the door, opened it a crack; if he could get through it, that was his own skill. Any other man in camp, the door open, might not have dared come in, and if he'd come in might not have landed a blow."
 
-Hun Jian said nothing more. After a while he asked: "Then what are you laughing about?"
+Hun Jian said nothing more. Presently he asked: "Then what are you laughing about?"
 
 Hun Shizhi drank again, and did not answer at once. The clouds at the edge of the sky had been burned red by the sun, the cooking smoke was rising in the camp, and far off someone was shouting as he watered the horses.
 
@@ -390,4 +390,4 @@ Hun Shizhi drank again, and did not answer at once. The clouds at the edge of th
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.8)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.9 (translated from Chinese v0.9)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿

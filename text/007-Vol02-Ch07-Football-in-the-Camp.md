@@ -22,7 +22,7 @@ The man started, looked up, saw who it was, and the blood went out of his face a
 
 Having said those two things he said nothing more, raised his whip, and drove the pack horses on into the city, very fast, and did not look back once.
 
-Yisi stood at the gate and watched his back a good while. He wanted to ask how he had got away, who had caught him, where they had taken him; but Chounu went off in such a hurry that the question never came out.
+Yisi stood at the gate and watched his back. He wanted to ask how he had got away, who had caught him, where they had taken him; but Chounu went off in such a hurry that the question never came out.
 
 The armies of Guo and Li joined, more than a hundred thousand men. A few days later they fought Shi Siming south of the city of Jiumen, and Shi Siming was badly beaten and fell back toward Zhao and Boling.
 
@@ -36,7 +36,7 @@ The things on the Jingxing road came back to him one by one. The Hu soldiers on 
 
 All these things that man had arranged. A man Yisi had never once seen, and now he was dead.
 
-He had thought he would feel some satisfaction, and he did not. He sat there with the Kaiyuan coin in his fist, held it a long time, and inside him it was empty, as if something had been taken away, or as if there had never been anything there.
+He sat there with the Kaiyuan coin gripped in his hand. The man changing his dressings finished, gathered up the strips of cloth and left; the men shouting outside the tent drifted away; and still he gripped it.
 
 The battle over, both armies were to rest a few days, put their men and horses in order, bring up grain and fodder, and wait for the next battle.
 
@@ -50,17 +50,7 @@ When Guo Ziyi heard of it, he smiled and said, "Let them play."
 
 When Governor Li heard of it, he did not smile, and said only: "Let them play."
 
-The men in camp said among themselves that these two governors had once not spoken to each other.
-
-In the Tianbao years both had served as household generals under An Sishun, military governor of Shuofang, and ate in the same tent, and never spoke; when they met, neither let his eyes fall on the other. Then An Lushan rebelled, the court made Guo Ziyi military governor of Shuofang, and Li Guangbi became his subordinate. Li Guangbi, fearing that Guo Ziyi would use his office to pay off a private grudge, went to Guo Ziyi's tent and knelt on the ground and said: *I accept death gladly; I ask only that you spare my wife and children.* Guo Ziyi came down from his seat, took his hands and raised him up, and the two of them wept face to face. Guo Ziyi said: *The state is in trouble now; to go east and fight the rebels, there is no one but you. Is this a time for private grudges?* Afterwards he memorialised the court and recommended Li Guangbi as military governor of Hedong, to lead the first force out through Jingxing.
-
-Everyone in camp knew this story, so when they heard that the two governors were to sit together and watch a game, they all found it interesting.
-
-The two men's tempers were known in camp too. In Guo Ziyi's camp, when a soldier made a small mistake, Guo Ziyi would most likely say only, "Be careful next time." In Governor Li's camp, the same mistake got twenty strokes of the rod first, and *next time* afterwards. Guo Ziyi's men said Governor Li's soldiers were made of iron; Governor Li's men said Guo Ziyi's soldiers were steeped in honey.
-
-But when it came to fighting, the soldiers of both armies said the same thing in private: Governor Li fought better. His orders were strict and his formations exact; when to advance and when to fall back, not one step was out of place. Changshan had been besieged forty days and more and the rebels had not got one inch onto the wall. There were men in Guo Ziyi's camp who granted it too: Guo Ziyi was a man everyone was willing to die for, but for setting out troops and making the call in battle, among all the generals of the court there was probably not one to match Governor Li. When the talk reached Guo Ziyi's ears he was not offended. "It's simply true," he said. "Why else would I have recommended him?"
-
-In this game of football, each side wanted to show the other what its men were made of.
+Everyone in camp knew that the two governors had once served under An Sishun, eaten in the same tent for more than ten years, and never spoken a word to each other. Now, hearing that the two of them were to sit together and watch a game, the soldiers of both sides found it interesting, and each wanted to show the other what its own camp's men were made of.
 
 ---
 
@@ -70,7 +60,11 @@ East of the city there was a village whose people had all fled before the fighti
 
 The man in charge of the work was an old squad leader from Governor Li's camp, a Hedong man who had farmed at home. First he had them pick the stones, grass roots and wheat stubble off the ground round the floor; then he had the newly added strip loosened; then water carried and poured on it until it was soaked through, and left overnight. Early next morning he had two stone rollers dragged from the village, put horses to them, and rolled them back and forth over the pitch until the ground shone and a foot left no print; and in the corners where the rollers could not reach, they rammed it hard, blow after blow. When the ball rolls on the ground, he said, if the ground isn't level the ball won't do what you tell it; if the ground isn't firm, a little play and the dust is up, and when men collide nobody can see anybody.
 
-Yisi came to help with the work too. His right shoulder still had little strength in it, so he carried water with his left hand. When he had carried two buckets he stood at the edge looking at the lie of the ground a while, and told the old squad leader that the north end of the pitch was lower than the south; if it rained, all the water would run toward the goal at the north end. The old squad leader squatted down to look, swore, and had a drainage ditch dug outside the north end.
+Yisi came to help with the work too. His right shoulder still had little strength in it, so he carried water with his left hand. When he had carried two buckets he stood at the edge and looked at the lie of the ground.
+
+"The north end's lower than the south," he said to the old squad leader. "If it rains, all the water will run down to the chamber at the north end."
+
+The old squad leader squatted down to look, swore, and had a drainage ditch dug outside the north end.
 
 A shallow ditch was dug all round the pitch, and the earth from it piled on the inner side and patted into a knee-high wall, its top smoothed with the backs of spades. This was the wall of the ball city. A ball that hit the wall would bounce back, so on this pitch there was no such thing as out of play. An old clerk from Changshan who could read stood by the wall wagging his head and reciting: "A round ball and a square wall, in the image of yin and yang." The soldiers did not understand it, but felt it sounded right.
 
@@ -82,25 +76,37 @@ The ball was sewn by a cobbler from Changshan: eight pieces of oxhide cut into p
 
 The rules were settled by men from both sides together.
 
-Each side put out seven men and chose a "captain" to lead them. Each army also provided a provost, and the two together were the "umpire," to judge the scoring. If the two umpires disagreed, the two governors would be asked to decide. No hands—except that the rover, within three paces of his own goal, could knock the ball away with his hands, but not hold it; no grabbing players, no kicking a man's knees. A ball kicked into the other side's chamber scored one point, and for every point the drum at the edge would roll once. Time was kept by incense sticks set up at the edge, five in all; when the five had burned out, the side with more points won. If the incense had not burned out and one side reached five points first, that side won.
+Each side put out seven men and chose a "captain" to lead them. Each army also provided a provost, and the two together were the "umpire," to judge the scoring. If the two umpires disagreed, the two governors would be asked to decide. No hands—only the rover, within three paces in front of his own goal, could knock the ball away with his hands, and he might not hold it; no grabbing players, no kicking a man's knees. A ball kicked into the other side's chamber scored one point, and for every point the drum at the edge would roll once. Time was kept by incense sticks set up at the edge, five in all; when the five had burned out, the side with more points won. If the incense had not burned out and one side reached five points first, that side won.
 
-The seven positions used the old names they had for football in Chang'an. The man at the very front, who attacked the goal, was called the *captain*—a side's captain was usually its striker; the one behind him, who fed him the ball, was the *feeder*; the two in the middle were the *main wing* and the *head wing*, who won the ball and ran up and down; the two guarding the willow posts of their own chamber were the *left net-post* and the *right net-post*; and the one who stood in front of his own goal was the *rover*, who covered wherever there was a gap, and when the ball came to the goal could use his hands to stop it.
+For the seven places they used the old names from the football of Chang'an: the one who attacked the goal was the *striker*; the one who fed the striker the ball was the *feeder*; the two in the middle who ran back and forth winning the ball were the *main wing* and the *head wing*; and the one who guarded his own goal and could stop the ball with his hands was the *rover*.
 
-Guo Ziyi's captain was Hou Siyuan. Hou Siyuan was one of Guo Ziyi's personal guards, whom the camp called Hou Two, eighteen or nineteen, not tall, with long thin legs; he ran like a deer. The feeder was Cheng Chongyi, Hou Siyuan's fellow villager, whom the camp called Cheng Four, a few years older than Hou Siyuan and the surest-footed of them; when the ball came to his feet it stuck as if glued. The rover was a Hedong soldier called Big-Eye Sun, who had manned a beacon tower three years and had sharp eyes and quick hands; the men in camp said that if a sparrow flew overhead he could count how many times it beat its wings.
+Guo Ziyi's striker was Hou Siyuan. Hou Siyuan was one of Guo Ziyi's personal guards, whom the camp called Hou Two, eighteen or nineteen, not tall, with long thin legs; he ran like a deer. The feeder was Cheng Chongyi, Hou Siyuan's fellow villager, whom the camp called Cheng Four, a few years older than Hou Siyuan and the surest-footed of them; when the ball came to his feet it stuck as if glued. The rover was a Hedong soldier called Big-Eye Sun, who had manned a beacon tower three years and had sharp eyes and quick hands; the men in camp said that if a sparrow flew overhead he could count how many times it beat its wings.
 
-Governor Li's captain was an old soldier of forty or so. He was not tall, a little stooped, and ordinarily looked listless and droopy. Someone at the edge knew him and said that when they were holding Changshan he had spent every day in the wounded men's quarters changing dressings.
+Governor Li's striker was an old soldier of forty or so. He was not tall, a little stooped, and ordinarily looked listless and droopy. Someone at the edge knew him and said that when they were holding Changshan he had spent every day in the wounded men's quarters changing dressings.
 
 Yisi knew him. In the twenty days when his shoulder wound was worst in Changshan, this was the old soldier who had changed his dressings. Every time, when he had finished, Yisi had asked his name, and every time he had said: I'll tell you when the fighting's over and we're drinking.
 
 ---
 
-That afternoon several thousand people gathered round the pitch, rings of heads outside the low wall, and some simply climbed the old locust tree at the edge of the village. Ma Six came too, on a crutch, one leg bound up thick as a log, and pushed his way to the very front, his voice louder than anyone's; Thirteen, his arm in a sling, was dragged along by him, his face still white but his eyes bright. Of those who had come back from the Jingxing road, only Chounu was missing. The two governors sat on an earthen platform on the west side of the pitch, a small table between them with a pot of tea on it. Guo Ziyi drank tea and talked with those around him; Governor Li said not a word, his eyes fixed on the pitch, his back very straight.
+That afternoon several thousand people gathered round the pitch, rings of heads outside the low wall, and some simply climbed the old locust tree at the edge of the village. Ma Six came too, on a crutch, one leg bound up thick as a log, and pushed his way to the very front, his voice louder than anyone's; Lu Yuanliang, his arm in a sling, was dragged along by him, his face still white but his eyes bright. Of those who had come back from the Jingxing road, only Chounu was missing. The two governors sat on an earthen platform on the west side of the pitch, a small table between them with a pot of tea on it. Guo Ziyi drank tea and talked with those around him; Governor Li said not a word, his eyes fixed on the pitch, his back very straight.
+
+Outside the low wall Ma Six had hold of Lu Yuanliang, and could not keep his voice down.
+
+"Look at those two. Once upon a time they ate out of one pot and didn't speak for ten years and more," he said. "Then Lord Guo was made military governor, and Governor Li went to Lord Guo's tent and knelt on the ground and said, *Death I don't mind; I ask only that you spare my wife and children.* Lord Guo came down from his seat and took his hands, and the two of them wept face to face, and the next thing he did was memorialise the throne and recommend him for military governor of Hedong."
+
+"So who wins today?"
+
+"Lord Guo's men are steeped in honey, Governor Li's are made of iron," said Ma Six. "When it comes to fighting, the whole camp says Governor Li fights better. Word of it got to Lord Guo's ears—guess what Lord Guo said?"
+
+Lu Yuanliang shook his head.
+
+"'It's simply true. Why else would I have recommended him?'" Ma Six put on Guo Ziyi's voice, and laughed first himself.
 
 The drummer beat three rolls, the two umpires set the ball in the middle of the pitch, and the game began.
 
 From the start Guo Ziyi's men attacked hard. Hou Siyuan had quick legs; as soon as the ball came to him he put his head down and ran it forward, past one man, past another, and Governor Li's men could not catch him. Before half an incense stick had burned Hou Siyuan had scored once; Cheng Chongyi fed him, and Hou Siyuan scored again. At the edge the soldiers of Guo Ziyi's camp shouted themselves hoarse, and the drummer beat until the sweat ran down him.
 
-Governor Li's men were in no hurry. Their captain, the old soldier, stood in the middle of the pitch and did not run much; he only shouted. When he shouted, his men drew in together, into a knot, and when Hou Siyuan tried to run the ball into it, it was like charging headlong into a thorn bush: a foot came out on the left, a shoulder pushed in on the right, and the ball was gone. Having won the ball they were in no hurry to go forward either. They passed it among themselves, foot to foot, slowly, so slowly that the crowd swore at them. But as they passed it, Hou Siyuan and the others grew tired, and once they were tired there were gaps, and the old soldier sent the ball through a gap with one kick, low along the ground, fast, and it rolled into the chamber.
+Governor Li's men were in no hurry. Their striker, the old soldier, stood in the middle of the pitch and did not run much; he only shouted. When he shouted, his men drew in together, into a knot, and when Hou Siyuan tried to run the ball into it, it was like charging headlong into a thorn bush: a foot came out on the left, a shoulder pushed in on the right, and the ball was gone. Having won the ball they were in no hurry to go forward either. They passed it among themselves, foot to foot, slowly, so slowly that the crowd swore at them. But as they passed it, Hou Siyuan and the others grew tired, and once they were tired there were gaps, and the old soldier sent the ball through a gap with one kick, low along the ground, fast, and it rolled into the chamber.
 
 Two to one. A while later, two to two.
 
@@ -142,7 +148,7 @@ He did not play prettily. He did not know the tricks: he could not tap the ball 
 
 But before long the crowd stopped laughing.
 
-Yisi did not run much. He seemed not to be watching the ball but the men: who was standing where, whose feet were steady, who was tired, which way a man's eyes were glancing. When Governor Li's men drew in together, he did not push into the knot; as soon as the ball came to him he passed it out to one side, to whichever man had run into space. He passed accurately; whoever he passed to, the ball arrived at that man's feet, neither high nor low, neither fast nor slow. Twice he did not touch the ball at all, but only stepped to one side and blocked a man's way, and Hou Siyuan went through the gap beside him.
+Yisi did not run much. What he watched was mostly the men: who was standing where, whose feet were steady, who was tired, which way a man's eyes were glancing. When Governor Li's men drew in together, he did not push into the knot; as soon as the ball came to him he passed it out to one side, to whichever man had run into space. He passed accurately; whoever he passed to, the ball arrived at that man's feet, neither high nor low, neither fast nor slow. Twice he did not touch the ball at all, but only stepped to one side and blocked a man's way, and Hou Siyuan went through the gap beside him.
 
 Hou Siyuan told people afterward that the monk played football the way he looked at the road in battle: he could see everything.
 
@@ -168,7 +174,7 @@ But Hou Siyuan had stopped half a step. He had thought the monk was going to sho
 
 There was an *aiya* from the edge of the pitch, as if several thousand people had sighed at once. Hou Siyuan covered his face and squatted down on the ground.
 
-The ball rolled across the middle and came to someone's feet. The someone was Governor Li's captain, the old soldier. Nobody had seen when he ran back. The moment Yisi's foot checked, he had already been running back.
+The ball rolled across the middle and came to someone's feet. The someone was Governor Li's striker, the old soldier. Nobody had seen when he ran back. The moment Yisi's foot checked, he had already been running back.
 
 He stopped the ball, turned, and set off forward with it.
 
@@ -216,9 +222,9 @@ Yisi bowed again. "Lord Guo is too kind. This humble monk's feet were clumsy. He
 
 Guo Ziyi waved a hand and laughed. "Losing to Old Li is no shame."
 
-Yisi did not straighten up. He kept his head bowed, and after a while said: "This humble monk has a request to make of Governor Li. I don't know whether Lord Guo will allow me to speak it."
+Yisi did not straighten up. He kept his head bowed, and only after several breaths said: "This humble monk has a request to make of Governor Li. I don't know whether Lord Guo will allow me to speak it."
 
-Guo Ziyi looked at him, then at Li Guangbi, and nodded. "Speak."
+Guo Ziyi looked at him, then at Li Guangbi. "Speak."
 
 Yisi turned to Li Guangbi, lifted the front of his robe, and knelt.
 
@@ -232,7 +238,7 @@ He paused, his forehead almost touching the ground before the platform.
 
 For a moment the platform was quiet. Guo Ziyi held his teacup and said nothing.
 
-Li Guangbi did not answer at once. He looked out at the soldiers still not all gone from the pitch, looked a while, and only then spoke.
+Li Guangbi did not answer at once. He looked out at the soldiers still not all gone from the pitch, and only after a long moment spoke.
 
 "No."
 
@@ -256,7 +262,7 @@ Yisi knocked his head on the ground once more to Guo Ziyi, and only then rose, b
 
 He found Tie Qianshan at the edge of the pitch.
 
-Tie Qianshan was standing outside the low wall with a group of crossbowmen from Changshan; when Du De was tossed in the air just now, he had gone in and helped lift him. When he saw Yisi coming he pushed his way out of the crowd.
+Tie Qianshan was standing outside the low wall with a group of crossbowmen from Changshan; when the old soldier was tossed in the air just now, he had gone in and helped lift him. When he saw Yisi coming he pushed his way out of the crowd.
 
 Yisi drew him aside and told him what had happened at the platform.
 
@@ -276,11 +282,11 @@ He thought of the first night on the Jingxing road, under the cliff, Old Iron gn
 
 "And if there's ever a chance," said Yisi, "wherever I am, come and find me."
 
-Tie Qianshan looked at him and nodded. He thought about it and asked: "Where will you be?"
+Tie Qianshan looked at him and said "Mm." He thought about it and asked: "Where will you be?"
 
 Yisi thought a moment and said: "Wherever Lord Guo is, I'll be."
 
-Tie Qianshan nodded again, turned and went back among the crossbowmen. A few steps on he looked back and bared his teeth at Yisi, very quickly, exactly the way his father had when he laughed, only without a sound.
+Tie Qianshan said "Mm" again, turned and went back among the crossbowmen. A few steps on he looked back and bared his teeth at Yisi, very quickly, exactly the way his father had when he laughed, only without a sound.
 
 ---
 
@@ -290,11 +296,19 @@ The governors drank in the main hall; the fourteen footballers had a table of th
 
 Cheng Chongyi came too, leaning on a stick, one foot swollen like a steamed bun. As soon as he sat down he called for wine; the man next to him told him to go easy, and he said his foot wasn't growing out of his mouth.
 
-When the wine had gone round twice the talk got going. Governor Li's men said: that monk of yours, that last move—made like he was really going to shoot, fooled our rover flat onto his face, and fooled your own man too. Guo Ziyi's men said: that old soldier of yours, looks so droopy most days, turns out to be a football master, kept it well hidden—can put the ball in the chamber lying on the ground. Big-Eye Sun drank with his head down and said he'd already thrown both fists, how was he to know the old devil would kick it in backwards? The two sides went back and forth, and before long they were all laughing in a heap.
+When the wine had gone round twice the talk got going.
+
+"That monk of yours, that last move—made like he was really going to shoot," said one of Governor Li's men. "Fooled our rover flat onto his face, and fooled your own man too."
+
+"That old soldier of yours, so droopy most days—kept it well hidden," said one of Guo Ziyi's men. "Can put the ball in the chamber lying on the ground."
+
+Big-Eye Sun drank with his head down. "I'd already thrown both fists. How was I to know the old devil would kick it in backwards?"
+
+The two sides went back and forth, and before long they were all laughing in a heap.
 
 Yisi sat at one end of the long table and did not drink wine, only broth.
 
-The doorway of the side hall was crowded with onlookers, and Ma Six was among them, on his crutch, clinking bowls with this one and that one, his face flushed red with drink. Someone asked him: the groom who came back with you on the little road, where is he? Why didn't he come to watch? Ma Six said: I asked; said the horses were sick and he couldn't get away. And then he muttered to himself: "Those horses of his are dearer to him than his own mother."
+The doorway of the side hall was crowded with onlookers, and Ma Six was among them, on his crutch, clinking bowls with this one and that one, his face flushed red with drink. Someone asked him where the groom was who had come back with them by the little road—why hadn't he come to watch the game? Ma Six said he had asked: the horses were sick, he couldn't get away. And then he muttered to himself: "Those horses of his are dearer to him than his own mother."
 
 Yisi heard it, and said nothing.
 
@@ -310,7 +324,7 @@ He set his bowl on the table, straightened himself, and saluted with his fists t
 
 Yisi returned the salute. "Yisi, of Balkh."
 
-Du De nodded, drank the bowl of wine down in one, and wiped his mouth.
+Du De drank the bowl of wine down in one, and wiped his mouth.
 
 Cheng Chongyi, beside them, could hold it in no longer. He turned his head and said to Yisi: "Master Yi, that last bit—a chance like that, why didn't you shoot?"
 
@@ -340,7 +354,13 @@ Du De stopped short, then burst out laughing, laughing so hard he spilled his wi
 
 The side hall went quiet a moment, and then grew lively again.
 
-Cheng Chongyi did not press any more. He poured half the wine in his bowl into Du De's and said: Old Du, that kick of yours backwards into the goal—first time in my life I've seen it. I give you that. Du De said: if your ankle hadn't turned, who won today would still be anybody's guess. The two of them clinked bowls and drained them.
+Cheng Chongyi did not press any more. He poured half the wine in his bowl into Du De's.
+
+"Old Du, that kick of yours backwards into the goal—first time in my life I've seen it," he said. "I give you that."
+
+"If your ankle hadn't turned, who won today would still be anybody's guess."
+
+The two of them clinked bowls and drained them.
 
 Hou Siyuan edged up to Yisi and asked quietly: "Master Yi, next time there's a game, will you play?"
 
@@ -350,7 +370,7 @@ Yisi thought about it and said: "If you're short of men, I'll play."
 
 Yisi said: "Next time, watch my feet."
 
-Hou Siyuan thought about it and nodded.
+Hou Siyuan thought about it, and grinned.
 
 ---
 
@@ -372,9 +392,7 @@ He sat down on a stone in the courtyard and patted the place beside him for Yisi
 
 Du De said "Oh," and waited for him to go on.
 
-It was a while before Yisi spoke. He said his brother was eight years older than he was; before he was as tall as a cartwheel, his brother had taught him to kick a ball made from a blown-up sheep's bladder on the open ground outside the monastery gate. His brother taught him fiercely: if he kicked it badly, he made him fetch it and kick it again, and in half a day would make him fetch it a hundred times. When the two brothers played they forgot the time; the sun would set and they would not go home; they played till it was too dark to see the ball, and then played by the sound.
-
-"My father was a priest at the monastery," said Yisi. "He was busy in the daytime, and only came out to look for us after he had said the evening prayers. Sometimes he was very angry, and took one of us in each hand, and dragged us home by the ears. Sometimes he wasn't angry, and just stood at the edge watching, watched a long while, sighed, said nothing, and turned and went back first."
+"My brother was eight years older than me," said Yisi. "Before I was as tall as a cartwheel, he was teaching me to kick a ball made from a blown-up sheep's bladder on the open ground outside the monastery gate. He taught me fiercely: if I kicked it badly, he made me fetch it and kick it again, and in half a day he'd have me fetching it a hundred times. When we two played we forgot the time; the sun would set and we wouldn't go home; we played till it was too dark to see the ball, and then played by the sound. My father was a priest at the monastery. He was busy in the daytime, and only came out to look for us after he had said the evening prayers. Sometimes he was very angry, and took one of us in each hand, and dragged us home by the ears. Sometimes he wasn't angry, and just stood at the edge watching, watched a long while, sighed, said nothing, and turned and went back first."
 
 Du De laughed out loud.
 
@@ -390,9 +408,24 @@ Du De was startled, and turned to look at him, looked a long while, and then sai
 
 Du De gave a grunt of a laugh. "Then it's lucky today it was you on the pitch. If it had been him, my run back would have been for nothing."
 
-Du De nodded, and for a long time said nothing. Then he said: "My football—my brother taught me too."
+He rested his two hands on his knees, and after a long moment said: "My football—my brother taught me too. My family's in Duling. Two brothers; he was five years older than me."
 
-He said his family lived in Duling, two brothers, his elder brother five years older than he. In those days the world was at peace, and in Chang'an football was all the rage. In the mansions of the princes and nobles, every house kept a few good players; at Cold Food and Clear Bright they played in the mansions and played by the Qujiang Pool, for the whole city to watch. Play well, and you could get into a great man's house; play better, and you might be summoned into the palace to play once before the Sage himself. Please the Sage, and there was money, there was silk, and some had even won an official start in life that way. Of the boys of Duling, eight out of ten had dreamed that dream.
+"Where is Duling?"
+
+"South of Chang'an—just out through the Qixia Gate," said Du De. "In those days the world was at peace, and in Chang'an football was all the rage. In the mansions of the princes and nobles every house kept a few good players; at Cold Food and Clear Bright they played in the mansions, and played by the Qujiang Pool, for the whole city to watch. Play well, and you could get into a great man's house; play better, and you might be summoned into the palace to play once before the Sage himself, and if you pleased the Sage there was money, there was silk, and some even won an official start in life. Of the boys of Duling, eight in ten had dreamed that dream."
+
+He narrowed his eyes and slowly recited two lines:
+
+*"Again and again the kicked ball flies higher than the birds;*
+*the swings race each other out from among the hanging willows."*
+
+Yisi turned his head to look at him.
+
+"You know poems?"
+
+Du De smiled. "Just the one. Wang Mojie wrote it, about football. My brother taught it me. He said the people of Chang'an kicked the ball clean up into the sky." He smiled again. "Round our way in Duling, the wildest player was a boy of the Wei family. A few years back I went home and ran into him on the threshing floor at the edge of the village—fifteen or sixteen, already in the palace as one of the Three Guards, and riding on the Sage's favour he swaggered sideways through the ward; one kick of his could knock over somebody's hen coop. Now there's a war on, who knows if he still plays."
+
+"You dreamed that dream too?" asked Yisi.
 
 "I dreamed it too," said Du De. "My brother and me, every day on the threshing floor at the edge of the village, played till we wore through a pair of soles a month. We thought one day we'd go to Chang'an and play for the Sage, and win ourselves a place in the world."
 
@@ -424,4 +457,4 @@ Yisi said: "I'll remember."
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.7)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿

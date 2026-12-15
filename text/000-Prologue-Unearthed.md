@@ -110,7 +110,7 @@ The old gatekeeper stood outside the pavilion watching this man from the Western
 
 Notes:
 
-1. Two years are given for the unearthing of the Luminous stele, the third (1623) and fifth (1625) of Tianqi, and two places, west of Xi'an and Zhouzhi (modern Zhouzhi); William Hung wrote *A Refutation of the View That the Luminous Stele Was Unearthed at Zhouzhi* (1932). Chapters 39 and 71 of this book have believers at Zhouzhi; the book follows the view that the stele was unearthed west of Xi'an, without discarding the Zhouzhi view. The names of those who unearthed it are not recorded; the Song family, the mason Old Zhong and Shunzi are invented; the details of the stele's head, base, felt and sand follow the night of the burial in Chapter 75. The stele now stands on a tortoise base, whether original or not is unknown.
+1. Two years are given for the unearthing of the Luminous stele, the third (1623) and fifth (1625) of Tianqi, and two places, west of Xi'an and Zhouzhi (modern Zhouzhi); William Hung wrote *A Refutation of the View That the Luminous Stele Was Unearthed at Zhouzhi* (1932). Chapters 39 and 72 of this book have believers at Zhouzhi; the book follows the view that the stele was unearthed west of Xi'an, without discarding the Zhouzhi view. The names of those who unearthed it are not recorded; the Song family, the mason Old Zhong and Shunzi are invented; the details of the stele's head, base, felt and sand follow the night of the burial in Chapter 76. The stele now stands on a tortoise base, whether original or not is unknown.
 
 2. Zhang Gengyu sent a rubbing from Qiyang to Li Zhizao, who in the fifth year of Tianqi wrote *After Reading the Luminous Stele*; the original and a translation are in Appendix 11, *Li Zhizao's "After Reading the Luminous Stele": Translation and Related Studies*. Xu Guangqi also wrote a *Record of the Stele of the Luminous Church*. Nicolas Trigault (a Fleming) translated the inscription into Latin.
 
@@ -122,4 +122,4 @@ Notes:
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿

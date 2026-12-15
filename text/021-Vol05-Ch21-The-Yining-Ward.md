@@ -486,6 +486,12 @@ That month more than a hundred people with the flux lay in the east half of the 
 
 The eleven who died, Yisi and Old Duan carried to the south of the city and buried at the edge of those fields.
 
+Of the eleven, one was a widow surnamed Chang. She had moved into the east half together with her son, and mother and son lay side by side. The son was called Chang Three, fourteen years old; his two older brothers had been dragged off by the rebels to push carts the year the city fell, and had not come back. Chang Three had the flux worse than his mother. Yisi poured smoked-plum water into him; he poured in a mouthful, the boy brought up a mouthful, and Yisi poured in another, and went on pouring all night. At daybreak Chang Three stopped bringing it up, and his mother had stopped breathing.
+
+On the day they buried his mother, Chang Three went along himself. He could not walk far, and Old Duan carried him on his back part of the way. When the burying was done he did not cry. He squatted by the grave and patted the clods on the mound to pieces one by one with the flat of his hand till it was smooth, then went along the field ridge counting the graves one by one, his lips moving, and counted them twice. Old Duan asked him what he was counting. He said: "Counting from this end of the ridge, my mother's the seventh. When I come to sweep the grave, I'll know which."
+
+He came back to the monastery with them and did not leave again. He slept at the kitchen door, and got up before light to help Old Mi boil water; as the boiling water was ladled into the vat he kept count, one ladle, one number, so many ladles to a vat, so many vats to a day. After a few days, when Old Mi wanted to know how much water he needed, he no longer worked it out himself. He asked the boy.
+
 In the middle of the eleventh month, Guo Ziyi came back from the Eastern Capital.
 
 Yisi went to the mansion to thank him, but Guo Ziyi had gone to court and was not there. Three days later a cartload of rice came from the camp, with a warrant stuck on the cart. The warrant said nothing else; it had only the amount of rice written on it, twenty *dan*, and beneath it Guo Ziyi's seal.
@@ -568,4 +574,4 @@ Then he went in.
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.6)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿

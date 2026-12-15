@@ -277,3 +277,16 @@
 ---
 
 **Version** v0.3　**Last modified** 2026-11-27（美国中部时间）　**Status** 模拟稿，待作者定
+
+## 2026-12 同步（中文 2551e74 → bf6c7df）新增
+
+| 中文 | 英文 | 说明 |
+|---|---|---|
+| 常三 | **Chang Three** | 行第，按定名原则 3。寺中人、账簿、官文书始终称 Chang Three。 |
+| 德默特琉／德默特 | **Demetrius** / **Demet** ★ | 加百列所起教名 Demetrius（《约翰三书》12 节；《使徒行传》19 章银匠同名）。常三念不全，中文作“德默特”，英文作 *Demet*（截短，保留“念不全”之意）。备选 Demeter（与希腊女神同名，易生歧义，不建议）。第 51 章起叙述称 Demet。 |
+| 常寡妇 | the widow Chang | 第二十一章，常三之母。 |
+| 若望长老 | John the Elder | 《约翰三书》作者自称“长老”。 |
+| 京兆府的书手 | the scribe from the Metropolitan Prefecture | 第二十二章。 |
+| 王摩诘（王维） | Wang Mojie | 第七章杜德所念“蹴鞠屡过飞鸟上”。 |
+| 启夏门 | the Qixia Gate | |
+| 三卫 | the Three Guards | |
