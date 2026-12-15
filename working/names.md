@@ -290,3 +290,9 @@
 | 王摩诘（王维） | Wang Mojie | 第七章杜德所念“蹴鞠屡过飞鸟上”。 |
 | 启夏门 | the Qixia Gate | |
 | 三卫 | the Three Guards | |
+| 众人之父（宁恕所授名分） | the Father of the Multitude | 第四十四章 v0.5 起；碑侧叙利亚文 *papash*，只在附注、附录出现原词。“支那的众人之父” 作 Father of the Multitude of Sinistan。 |
+| 众僧之父（长安的叫法） | the Father of the Monks | 玛尔雅照字面翻的“长安众僧之父”；萨摩安账簿、众人口中都用这个。旧译 *papash* 已在第 44、47、49 章改掉。 |
+| 佐史（长安县） | the clerk | 第四十三章；白直 runners，书手 scribe。 |
+| 邸店、质库 | the hostel, the pawnshop | 第三十九章常三为寺所开。 |
+| 拔野老三 | Baye the Third | 第三十五章。 |
+| 仆固弘 | Pugu Hong | 第三十五章。 |
