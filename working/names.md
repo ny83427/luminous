@@ -296,3 +296,21 @@
 | 邸店、质库 | the hostel, the pawnshop | 第三十九章常三为寺所开。 |
 | 拔野老三 | Baye the Third | 第三十五章。 |
 | 仆固弘 | Pugu Hong | 第三十五章。 |
+| 曜轮（大德） | Yaolun (the Great Virtue Yaolun) | 第 45 章起；约南的唐名，正文首次释义 “the wheel of the sun”；第 45 章章名 The Wheel of the Sun。 |
+| 业利 / 行通 / 日进（伊沙克） / 守一 / 耶俱摩（老宿） | Yeli / Xingtong / Rijin / Shouyi / the elder Yejumo | 碑上唐名，照附录二、四。日进与第七十三章康日进同名，是两个人。 |
+| 明一、法源、审慎、玄览、冲和 | Mingyi, Fayuan, Shenshen, Xuanlan, Chonghe | 第 45 章，拼音后带一次英文释义。 |
+| 三纲：上座、寺主、都维那 | the Three Mainstays: senior seat, head of the monastery, rector | 第 45 章。 |
+| mšammšānā（灵宝碑上名衔“服侍的”） | *mšammšānā*, one who serves | 第 45、49 章；不译作 deacon（剧情争的就是这个字）。 |
+| 伊斯碑上三衔 | Grand Master of the Golden Seal and Purple Ribbon / Acting Director of the Palace Administration / Associate Deputy Military Governor of Shuofang | 第 45、52 章照附录二。★ 第 21–47 章旧作 Grand Master of Splendid Happiness with Gold and Purple…，待统一。 |
+| 令公（郭子仪） | His Lordship；当面 my lord | 第 46、49、50 章起，避免与指上帝的 the Lord 相混。 |
+| 尚父 | Venerable Father | |
+| 依撒格（缚喝少年，第 46 章） | Isaac ★ | 第 46 章附注诸名用思高本，英文取 Douay 形式：厄里亚 Elias、玛窦 Matthew、匝加利亚 Zacharias、若瑟 Joseph、西满 Simon、达尼尔 Daniel、约纳 Jonas。 |
+| 天尊 / 迷诗所 / 移鼠 | *Tianzun*, the Heavenly Worthy / *Mishisuo* / *Yishu* | 第 46 章。 |
+| 颜真卿（颜公）/ 颜杲卿 / 季明 / 徐浩 / 严郢 | Yan Zhenqing (Lord Yan) / Yan Gaoqing / Jiming / Xu Hao / Yan Ying | 第 48 章。 |
+| 不空三藏 | the Tripitaka Master Amoghavajra | |
+| 黄四 / 陈六 | Huang Four / Chen Six | 第 51 章，邸店伙计、管粥棚的副执事（subdeacon）。 |
+| 度支 / 判度支 | the Public Revenue Department / Commissioner of Public Revenue | 第 51 章。 |
+| 税间架 / 除陌 / 借商 | the tax on rooms / the levy on transactions / the loans from the merchants | 第 51 章。 |
+| 三郎（伊斯叫常三） | Third Son | 与第 39 章一致。 |
+| 朱泚 / 段秀实 / 李怀光 / 李晟 / 卢杞 / 源休 | Zhu Ci / Duan Xiushi / Li Huaiguang / Li Sheng / Lu Qi / Yuan Xiu | 第 50、52 章。 |
+| 总管（萨摩安等称伊斯） | Superintendent | |
