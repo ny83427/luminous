@@ -196,7 +196,11 @@ He died on the third of the twelfth month, the first year of Dazhong, and was bu
 
 Elijah wrote the stake in Syriac letters: *Joseph, of Merv; came east in the fourth year of Yuanhe; died at Shazhou in the twelfth month of the first year of Dazhong.* Jingfu wrote another line beside it in Tang characters.
 
-The next day Jingfu rode a donkey to the monastery at the foot of that hill south-east of the city. It was noon before he got there, and that night he stayed at the monastery. He carried a bundle on his back, and in the bundle were the eleven rolls Qushen had copied—the *Sutra of Profound Peace and Joy*, the *Scripture on Proclaiming the Origin*, the *Hymn of the Three Majesties*, the *Book of Honoured Ones*, and a few more—all in Qushen's hand, an upright regular script, and beside every borrowed word a little dot, not one missed. He saw Monk Wu. Monk Wu was past sixty, thin, long-faced, slow of speech. He heard Jingfu explain why he had come, opened the bundle, and looked at the rolls one by one, looked until the sun slanted west. When he reached the passage in the *Sutra of Profound Peace and Joy* on the four excellent laws—"*the first is without desire, the second without action*"—he stopped.
+The next day Jingfu went to the monastery at the foot of that hill south-east of the city. He took a bundle with him, and in the bundle were the eleven rolls Qushen had copied—the *Sutra of Profound Peace and Joy*, the *Scripture on Proclaiming the Origin*, the *Hymn of the Three Majesties*, the *Book of Honoured Ones*, and a few more—all in Qushen's hand, an upright regular script, and beside every borrowed word a little dot, not one missed. Ayi and Liu'er went along too; that was the old monk's idea. The old monk had been teaching the two children Tang characters the better part of a year, and he said that on the walls of the caves up in the cliff there were characters, and pictures too; let the children go and have a look—it would do them more good than tracing in the sand tray under the gallery. Since Joseph's burial Lingbao had said a good deal less; when he heard of this, he gave a single laugh there on his felt.
+
+"Looking's looking," he said. "If you see the Buddha, don't kneel."
+
+Liu'er sat on the donkey's back with the bundle in her arms, Ayi led the donkey, and Jingfu walked beside; it was noon before they got there. A little novice took the two children off behind the monastery to see the cliff, and Jingfu saw Monk Wu. Monk Wu was past sixty, thin, long-faced, slow of speech. He heard Jingfu explain why he had come, opened the bundle, and looked at the rolls one by one, looked until the sun slanted west. When he reached the passage in the *Sutra of Profound Peace and Joy* on the four excellent laws—"*the first is without desire, the second without action*"—he stopped.
 
 "This is your scripture?"
 
@@ -218,12 +222,88 @@ He had a little novice enter the eleven rolls in the register, and when they wer
 
 "They're entered." Monk Wu turned the register round so he could see for himself. "*Deposited* means you'll come back for them. If you don't come for them, they'll stay here, in a cabinet of the scripture store. If I die, my disciples will keep them." He closed the register. "I'm old. I mean to cut a cave for myself in this cliff, and leave a likeness of myself in it. By then, where these scriptures are kept will be their business."
 
-Jingfu thanked him with crossed hands and went out of the monastery gate. Outside the gate was that hill, row upon row of caves in the cliff, their mouths black, the winter sun shining on the cliff, the cliff yellow. He stood at the monastery gate and looked back at that row of caves, trying to see which one held the scriptures, and couldn't tell; they were all alike. He turned and walked toward the city, and came to Joseph's grave. The wind had blown a layer of sand off the grave flat; the stake still stood. He crouched and set it upright.
+He saw Jingfu out. The two children were crouched at the monastery gate tracing characters in the sand with twigs—characters copied from the inscriptions up on the cliff, one traced upright, one crooked. Monk Wu asked whose children they were, and Jingfu said one was a foundling and one adopted, and that both had come out from Chang'an all the way with the monastery. Monk Wu stood in the gateway and waited until Liu'er had finished tracing her character before he spoke.
+
+"It's late. Stay the night at the monastery," he said. "First thing tomorrow the old man who keeps the Zhai family's cave goes up to sweep out the sand. That cave of theirs—everyone in Shazhou says it's in the Chang'an manner. You're from Chang'an; go up with him and see whether it's like."
 
 ---
 
-Note: In the second year of Huichang the Tibetan *btsan-po* Glang Darma was assassinated, and thereafter Lun Kongre and Shang Bibi fought each other in Hexi and Longyou for several years; see the "Tibet" chapters of the two *Tang Histories*. In the third month of the sixth year of Huichang Wuzong died from elixirs; Xuanzong took the throne and had the Daoist Zhao Guizhen and others beaten to death, and in the fifth month again allowed more monasteries in the two Streets and the re-ordination of monks and nuns—see the *Jiu Tangshu*, "Annals of Xuanzong," and *Zizhi tongjian* juan 248; when the edict reached Shazhou is the novel's invention. The Mogao Caves at Shazhou were first cut in the second year of Jianyuan of the Former Qin; see the Zhou-dynasty *Stele of Li Jun's Repair of the Buddha Niche of Compassion*. Monk Wu is Hongbian, lay surname Wu, who was Chief Instructor of the Buddhist Order when the Tibetans ruled Shazhou; he was still in Shazhou in the second year of Dazhong when Zhang Yichao drove out the Tibetans, and in the fifth year of Dazhong was appointed by decree Buddhist Controller of Hexi. His memorial cave is Mogao Cave 17, discovered in the twenty-sixth year of Guangxu of the Qing (1900) and known as the Library Cave; among the manuscripts from it are the Luminous *Hymn of the Three Majesties of Daqin* and the *Book of Honoured Ones* (Pelliot P.3847). Some hold that Monk Wu and Hongbian were not the same man (Su Yinghui). The manuscripts of the *Sutra of Profound Peace and Joy* and the *Scripture on Proclaiming the Origin* were formerly in Li Shengduo's collection, and their authenticity is still disputed. Jingfu's depositing the scriptures with Monk Wu is the novel's invention. The winter ice crossing of the Yellow River at Huizhou was a common thing in the Tang. Psalm 90 is often used in the funeral rites of the Church of the East.
+Old Zhai came just as it was getting light. He was past sixty, short, a little bent, a broom in one hand and an oil lamp in the other, and at his waist a small gourd of lamp oil. He spoke the Tang of Shazhou, biting hard on each word, the end of it lifting. He was of a side branch of the Zhai family, and for several generations his household had kept this cave: every few days he came up to sweep out the sand and light the lamp once, and in the first month, when the Zhai family went up to make their offerings, it was he who came first to put things in order. He led them a way along the foot of the cliff and up a narrow stair cut in the rock; outside the stair a plank walk had been built, its wood bleached by the wind, and it creaked underfoot. Liu'er went in front of Jingfu, one hand on the cliff wall, not daring to look out.
+
+The cave mouth faced east. When they went in, the sun was just coming up over the ridge of Sanwei Mountain opposite, and a shaft of light slanted in through the mouth onto the niche in the west wall, where a Buddha sat with disciples and bodhisattvas standing on either side. The north and south walls were in shadow; the east wall was behind them, split by the doorway, where the light did not reach. Old Zhai lit the oil lamp, and before going further in turned round and held the lamp up to the wall on the north side of the doorway.
+
+On the wall was a great crowd of people. In the middle a man wore a crown hung in front with strings and strings of pearls; his two arms were spread, his sleeves so wide they trailed to the ground, two men holding up his hands on either side, and behind him a great train of officials in caps, holding their tablets, one close behind another, all going forward.
+
+"That's the Son of Heaven," said Old Zhai. "Come to hear the layman Vimalakirti preach the Law."
+
+Jingfu had lived fifty years in Chang'an and had never once seen the Son of Heaven. But the train of officials behind the Son of Heaven he knew. Those collars, that way of holding both hands crossed at the breast, that rule of walking one step behind another—he had seen it plenty in Chang'an. Assistant Yang, who came to inventory the monastery in the Huichang years, had been like that; the Shaofu who came with Lu Shouchong that day to dig up the stele had been like that too; only the men on the wall wore caps, held tablets, and stood straighter.
+
+Ayi pointed at the crowd facing the Son of Heaven. That crowd stood below the layman Vimalakirti: some with curly hair, some with high noses, some wrapped in felt, some bare-shouldered, each in his own kind of clothes.
+
+"Where are these people from?"
+
+"The princes of all the countries," said Old Zhai. "Come to hear the Law too."
+
+"That one looks like Salang," said Ayi.
+
+Liu'er leaned in and looked a long while, and said no, it didn't; Salang's nose was bigger than his.
+
+Old Zhai turned the lamp to the north wall. On the north wall seven Buddhas stood in a row, and at their feet was level ground spread with flowered felt, and on the felt a few dancing girls were dancing, one up on the toes of one foot, one whirling round, the long sashes on their bodies flying up and curling into a ring. In the middle stood a lantern tower, tier upon tier, a lamp lit on every tier; on either side stood a lantern tree, its branches hung full of lamp cups, and under the tree stood a few women, one on tiptoe with her hand raised, adding oil to a lamp.
+
+Liu'er cried out, "Lamps!"
+
+"Those two dancing are just like the ones that danced in the West Market in Chang'an," said Ayi. "I saw them in the West Market when I was little. When they spin, you can't even see their faces."
+
+Jingfu stopped under the lantern tree. On the night of the Lantern Festival the ward gates of Chang'an went unshut three nights, and in the streets they put up lantern towers and set up lantern trees, and looking up from underneath it was fire tier upon tier. From the age of four or five he had gone every year to see them—forty-odd years. In this tree painted on the wall the flames in the lamp cups were dabbed on in colour, dabbed on two hundred years ago, and still burning.
+
+"Are the lamps of Chang'an like this?" asked Old Zhai.
+
+"They're like this," said Jingfu. "Who painted this cave?"
+
+Old Zhai set the lamp on the ground and swept the sand before the niche with his broom, and talked as he swept. He said this cave had been opened by his forebear Zhai Tong, in the Zhenguan years; it was recorded in the Zhai family register. Zhai Tong was a man of Shazhou; his district had sent him up to Chang'an for the classics examination, and he passed, was given office, and came back to open this cave and add a share of merit to the Zhai family. The man who painted it was no Shazhou painter. The Zhai family had handed it down generation after generation that he was a man of Chang'an, who had painted the walls of monasteries in Chang'an half his life—the walls of the great monasteries never came his way, he painted only in small ones—painted until he was past forty, and no one ever wrote down his name. In the fourteenth year of Zhenguan, when Hou Junji went against Gaochang, the great army marched out from Chang'an westward, and the army wanted men to write and paint banners, so he came along with it. Gaochang was taken and the army turned back, and when it got to Shazhou he fell ill and couldn't keep up, so he stayed behind.
+
+"Just then my forebear was about to open the cave. He heard there was a painter from Chang'an lying sick in the city, went to see him, took him home to lodge, nursed him well, and had him paint," said Old Zhai. "He said however they painted in the monasteries of Chang'an, that was how he'd paint; the patterns were all kept in his heart. He painted two years and finished this cave. The people of Shazhou all came to look; no one had ever seen paintings like it. Some said that was just what the Son of Heaven looked like, and some said, you've never seen the Son of Heaven. Later an envoy came from Chang'an, went into the cave and looked, and said this was just how they painted in the monasteries of Chang'an, and only then did the people of the city believe it. One told ten and ten told a hundred, and they all said the Zhai family's cave held a Chang'an inside it."
+
+"Did he go back to Chang'an afterward?" asked Jingfu.
+
+"He never went back," said Old Zhai. "He painted a few caves for other families, grew old, died in Shazhou, and is buried at the foot of the cliff. The Zhai family register has just one line: *a painter of Chang'an*. What his surname was, what he was called, it doesn't say."
+
+After a while Jingfu asked, "That year—if your forebear hadn't gone to see him?"
+
+Old Zhai stopped his broom, thought, and smiled.
+
+"Then he'd have been a painter passing through. When he was well he'd have gone back to Chang'an with the next lot going east, and gone on painting walls in small monasteries. And this cave—there's no knowing what it would look like."
+
+Ayi and Liu'er went with Old Zhai to look at the Buddha before the niche, and Jingfu stood alone under the lantern tree. The autumn before last, the days they tore down the Huadu Monastery in the Yining Ward, he had walked along the ward street while the walls were pushed over one by one, and the bodhisattvas and flying spirits painted on them came down with the earth piece by piece, fell into the street, and were ground under cart wheels. Of the paintings on the monastery walls of Chang'an, not many walls were left now. A man Chang'an had never wanted had kept the look of Chang'an on this wall. Old Zhai called to him from over by the niche, saying the lamp oil had to be spared; he answered, and went over.
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+When they came down from the cliff, the sun was already high. Jingfu thanked Old Zhai with crossed hands, went into the monastery again to thank Monk Wu, and went out of the monastery gate. Outside the gate was that hill, row upon row of caves in the cliff, their mouths black, the winter sun shining on the cliff, the cliff yellow. He stood at the monastery gate and looked back at that row of caves, trying to see which one held the scriptures, and couldn't tell; they were all alike. He turned and walked toward the city, and came to Joseph's grave. The wind had blown a layer of sand off the grave flat; the stake still stood. He crouched and set it upright.
+
+That night he told Lingbao about the paintings in the cave, one thing after another. Lingbao sat leaning against a gallery pillar, and He Siniang put a padded jacket round his shoulders. Jingfu told of the Son of Heaven, of the officials behind the Son of Heaven, of the princes of all the countries, of how Ayi had picked out one that looked like Salang, and Liu'er had said Salang's nose was bigger than his. Lingbao laughed, laughed until he coughed a few times. When Jingfu came to the lantern tree, Lingbao stopped laughing.
+
+"The first time you saw the lamps, it was I carried you there," he said. "You rode on my neck, and before a stick of incense had burned you were asleep and drooling all down my collar, and Brother beside us watching laughed the whole way."
+
+Jingfu went on and told him about the Zhai family's painter. Lingbao listened, leaning against the pillar.
+
+"That painter—did he miss home, afterward?"
+
+"Old Zhai didn't say," said Jingfu. "Only that he never went back, died in Shazhou, and is buried at the foot of the cliff."
+
+Lingbao drew the jacket closer round him.
+
+"Pa came out of Balkh at seventeen and never went back till he died, and never once said he missed home," he said. "But when he was old, and burning with fever and wandering, what came out of his mouth was all the names of places in Balkh—the river outside the city, the east gate, this lane and that in the market. Brother could understand; I couldn't. Of the place names of Chang'an he never said a single one."
+
+Jingfu did not answer him.
+
+"Go to sleep, Fu'er," said Lingbao. "Tomorrow there's water to carry for the monastery."
+
+Jingfu lay down. Outside the gallery the wind had risen, and sand struck the gallery pillars with a hiss. He lay a while, then sat up again, tucked in the corner of felt at Lingbao's feet, and only then lay down again.
+
+---
+
+Note: In the second year of Huichang the Tibetan *btsan-po* Glang Darma was assassinated, and thereafter Lun Kongre and Shang Bibi fought each other in Hexi and Longyou for several years; see the "Tibet" chapters of the two *Tang Histories*. In the third month of the sixth year of Huichang Wuzong died from elixirs; Xuanzong took the throne and had the Daoist Zhao Guizhen and others beaten to death, and in the fifth month again allowed more monasteries in the two Streets and the re-ordination of monks and nuns—see the *Jiu Tangshu*, "Annals of Xuanzong," and *Zizhi tongjian* juan 248; when the edict reached Shazhou is the novel's invention. The Mogao Caves at Shazhou were first cut in the second year of Jianyuan of the Former Qin; see the Zhou-dynasty *Stele of Li Jun's Repair of the Buddha Niche of Compassion*. Monk Wu is Hongbian, lay surname Wu, who was Chief Instructor of the Buddhist Order when the Tibetans ruled Shazhou; he was still in Shazhou in the second year of Dazhong when Zhang Yichao drove out the Tibetans, and in the fifth year of Dazhong was appointed by decree Buddhist Controller of Hexi. His memorial cave is Mogao Cave 17, discovered in the twenty-sixth year of Guangxu of the Qing (1900) and known as the Library Cave; among the manuscripts from it are the Luminous *Hymn of the Three Majesties of Daqin* and the *Book of Honoured Ones* (Pelliot P.3847). Some hold that Monk Wu and Hongbian were not the same man (Su Yinghui). The manuscripts of the *Sutra of Profound Peace and Joy* and the *Scripture on Proclaiming the Origin* were formerly in Li Shengduo's collection, and their authenticity is still disputed. Jingfu's depositing the scriptures with Monk Wu is the novel's invention. Mogao Cave 220 is commonly called the Zhai Family Cave; its donor was Zhai Tong, a local candidate for the classics examination who was given the rank of Gentleman for Court Discussion; the cave has an inscription of the sixteenth year of Zhenguan. On its east wall is a transformation tableau of the *Vimalakirti Sutra*: north of the doorway, below Manjushri, an emperor with his ministers, the emperor close to the *Emperors of Successive Dynasties* attributed to Yan Liben; south of the doorway, below Vimalakirti, the princes of the various countries. On the north wall a transformation tableau of the Medicine Buddha shows music and dancing, a lantern tower in the middle and lantern trees on either side; most scholars hold that it was painted from Chang'an patterns. Who brought the patterns there is not settled: some say Zhai Tong on his journey to the capital, others the envoys sent to welcome Xuanzang in the eighteenth year of Zhenguan. That the painter came west with Hou Junji's army and stayed at Shazhou through illness is the novel's invention; the Tang armies going to and from Gaochang mostly took the desert road by Guazhou and Yizhou, and the army's return by Shazhou is likewise invented. In the cave's passage is a family-register inscription written by Zhai Fengda of the Five Dynasties. The early-Tang murals were later covered by thousand-Buddha paintings of the Song and after; the upper layer was stripped in 1944, and the original paintings were seen again. The Huadu Monastery was in the Yining Ward; its demolition in the fifth year of Huichang and the destruction of its murals with it are the novel's invention. The winter ice crossing of the Yellow River at Huizhou was a common thing in the Tang. Psalm 90 is often used in the funeral rites of the Church of the East.
+
+---
+
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿

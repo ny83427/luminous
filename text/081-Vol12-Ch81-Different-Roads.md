@@ -92,7 +92,7 @@ He shuffled forward. "Let the Great Worthy stay in Xizhou. The church north of t
 
 "Brother-in-law," said He Qi, "if you die halfway, what will Sister do alone on the Pamirs?"
 
-Jingfu sat across from Lingbao, his two hands on his knees, and said not a word. Lingbao waited until they had all spoken, and smiled. "All you say, I know. I won't get there; I know. I'm eighty-one, I can't see, I need someone to hold me up to walk. The snow on the Pamirs I've never seen, but Pa told me of it, my uncle told me, Brother told me too. Brother said the snow on the Pamirs is blue," he said. "If I can get to Balkh and take one look at the place my Pa was born, one look at my grandfather's and grandmother's graves—of course that would be good. If I can't get there, and die at Karashahr, die at Kucha, die on the Pamirs—that's good too. To die on the road is still to have gone home."
+Jingfu sat across from Lingbao, his two hands on his knees, and said not a word. Lingbao waited until they had all spoken, and smiled. "All you say, I know. I won't get there; I know. I'm eighty-one, I can't see, I need someone to hold me up to walk. The snow on the Pamirs I've never seen, but Pa told me of it, Brother told me too. Brother said the snow on the Pamirs is blue," he said. "If I can get to Balkh and take one look at the place my Pa was born, one look at my grandfather's and grandmother's graves—of course that would be good. If I can't get there, and die at Karashahr, die at Kucha, die on the Pamirs—that's good too. To die on the road is still to have gone home."
 
 He put his two hands back on his knees. "All my life I never went outside the Guannei Circuit. Now I've come out, travelled three years, come as far as Xizhou. I want to go a little further."
 
@@ -300,8 +300,8 @@ Jingfu stood in the road looking at that hand, and he raised his hand too, and h
 
 ---
 
-Note: For the church north of the city of Xizhou see Chapter 12 (in the second year of Zhide Jingjing repaired it on the road east with the seven elders). In the mid-ninth century the Uighur tribes migrating west scattered north and south of the Tianshan; to whom Xizhou belonged the sources differ, and the novel takes the view that the Uighurs controlled it. Syriac and Sogdian Christian texts excavated at Turfan are evidence that the Luminous Religion survived at Xizhou into the late Tang and early Song. For Psalm 121 see Chapter 68. Lingbao's farewell echoes Paul's parting from the Ephesian elders in Acts 20 ("ye all… shall see my face no more," "I commend you to God, and to the word of his grace," "they all wept sore, and fell on Paul's neck").
+Note: For the church north of the city of Xizhou see Chapter 12 (in the second year of Zhide Jingjing repaired it on the road east with the seven elders). In the mid-ninth century the Uighur tribes migrating west scattered north and south of the Tianshan; to whom Xizhou belonged the sources differ, and the novel takes the view that the Uighurs controlled it. Syriac and Sogdian Christian texts excavated at Turfan are evidence that the Luminous Religion survived at Xizhou into the late Tang and early Song. For Psalm 121 see Chapter 69. Lingbao's farewell echoes Paul's parting from the Ephesian elders in Acts 20 ("ye all… shall see my face no more," "I commend you to God, and to the word of his grace," "they all wept sore, and fell on Paul's neck").
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿

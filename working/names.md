@@ -323,3 +323,9 @@
 | 醴泉坊两户吐火罗老人 | the two old Tokharian households in the Liquan Ward | 第 58 章。 |
 | 文贞（李素之字）/ 路加 | Wenzhen / Luke | 第 60 章；碑侧“Lūqā／僧文贞”。 |
 | 东方博士 / 看星的人 | the wise men from the east / the men who watched the stars | 第 60 章；“穆护”另作 the Magi，不混用。 |
+| 翟家窟 / 翟老丈 / 翟通 | the Zhai family's cave / Old Zhai / Zhai Tong | 第 79 章；莫高窟第二二〇窟。乡贡明经作 the classics examination。 |
+| 维摩居士 / 各国王子 | the layman Vimalakirti / the princes of all the countries | 第 79 章壁画。 |
+| 灯楼 / 灯树 | the lantern tower / the lantern tree | 第 79 章；上元夜沿用 the Lantern Festival。 |
+| 三危山 | Sanwei Mountain | 第 79 章。 |
+| 化度寺 | the Huadu Monastery | 第 79 章，在义宁坊。 |
+| 侯君集 / 高昌 | Hou Junji / Gaochang | 第 79 章。 |
