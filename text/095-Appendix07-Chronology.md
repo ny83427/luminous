@@ -13,14 +13,14 @@ Years are given AD first, with the reign period in its own column; reign periods
 | 451 | | Council of Chalcedon defines "one person in two natures" | | |
 | 484–486 | | Synods of Beth Lapat and of Acacius; the Church of the East settles on the Antiochene theological tradition | | |
 | 628 | 2nd year of Zhenguan | Ishoyahb II becomes patriarch | | |
-| 635 | 9th year of Zhenguan | Alopen reaches Chang'an; Fang Xuanling receives him in the western outskirts; scriptures translated in the library; Taizong inquires into the Way in the palace | | Alopen enters Chang'an (Book Two, Ch. 46); Alopen's notebook (Book Two, Ch. 52) |
+| 635 | 9th year of Zhenguan | Alopen reaches Chang'an; Fang Xuanling receives him in the western outskirts; scriptures translated in the library; Taizong inquires into the Way in the palace | | Alopen enters Chang'an (Book Two, Ch. 46); Alopen's notebook (Book Two, Ch. 53) |
 | 638 | 12th year of Zhenguan | Taizong's edict: "It benefits creatures and profits men, and ought to be practised throughout the world"; a monastery built in the Yining Ward, twenty-one monks ordained | | Book Two, Ch. 46 |
 | 650–683 | Reign of Gaozong | Gaozong sets up Luminous monasteries in the prefectures and honours Alopen as Great Lord of the Law, Guardian of the State (the stele gives no year) | | |
 | 697 | 2nd year of Wansui Tongtian | | Guo Ziyi born | |
 | 698 | 1st year of Shengli | Buddhists in Luoyang attack the Luminous Religion | | |
 | 712 | 1st year of Xiantian | Scholars in Chang'an mock the Luminous Religion | | |
 | 725 | 13th year of Kaiyuan | | | Yisi born in Balkh in Tokharistan; his father Milis a priest |
-| 742 | 1st year of Tianbao | | | Yisi, seventeen, leaves Balkh for the Daqin Monastery in the Yining Ward of Chang'an (Book One, Ch. 3; Book Two, Ch. 51) |
+| 742 | 1st year of Tianbao | | | Yisi, seventeen, leaves Balkh for the Daqin Monastery in the Yining Ward of Chang'an (Book One, Ch. 3; Book Two, Ch. 52) |
 | 744 | 3rd year of Tianbao | The Daqin monk Jihe comes to court; Luohan, Pulun and others, seventeen in all, ordered to perform rites of merit in the Xingqing Palace | | |
 | 745 | 4th year of Tianbao | Edict renames "Persian monasteries" "Daqin monasteries" | | Yonan, bishop of Chang'an, rescues A-Lian in the lane behind the West Market and teaches her to read (Book Two, Chs. 37, 39) |
 | 746 | 5th year of Tianbao | | | Jingjing born, son of Yonan and A-Lian, adopted by Yisi and his wife (Book Two, Chs. 37, 38) |
@@ -49,41 +49,41 @@ Years are given AD first, with the reign period in its own column; reign periods
 | 777–778 | 12th–13th years of Dali | | | Hnanisho grants Jingjing the title "father of the people of Sinistan" and Yisi the standing of chorepiscopus, and permits the carving of a stone (Book Two, Ch. 44) |
 | 779 | 14th year of Dali | | Fifth month, Daizong dies; Dezong takes the throne | |
 | 780 | 1st year of Jianzhong | Hnanisho II dies; Timothy I elected by manoeuvre, his opponents unreconciled | The Two Taxes introduced | Hnanisho dies and Timothy succeeds (Book Two, Ch. 44); Jingjing proposes a stele; A-Lian dies (Book Two, Ch. 45); the draft from Alopen's notebook (Book Two, Ch. 46); the text settled (Book Two, Ch. 47); Yan Zhenqing recommends Lü Xiuyan to write it (Book Two, Ch. 48) |
-| 780–823 | 1st year of Jianzhong to 3rd of Changqing | Timothy I in office; consecrates metropolitans for the Turks, China and elsewhere | | Timothy's letter (Book Two, Ch. 58) |
+| 780–823 | 1st year of Jianzhong to 3rd of Changqing | Timothy I in office; consecrates metropolitans for the Turks, China and elsewhere | | Timothy's letter (Book Two, Ch. 59) |
 | 781 | 2nd year of Jianzhong | Seventh day of the first month: the Luminous stele raised in Chang'an, composed by Jingjing, written by Lü Xiuyan; the Syriac still names the late Hnanisho as patriarch | Sixth month, Guo Ziyi dies | The stele raised (Book Two, Ch. 49); Guo Ziyi, ill, sends for Yisi and returns the bronze basin (Book Two, Ch. 50) |
 | 782 | 3rd year of Jianzhong | Timothy I debates religion with the caliph al-Mahdi | | |
-| 783 | 4th year of Jianzhong | | Tenth month, mutiny of the Jingyuan troops; Zhu Ci holds Chang'an; Dezong flees to Fengtian | The Daqin Monastery shut for eight months (Book Two, Ch. 51) |
-| 784 | 1st year of Xingyuan | | Fifth month, Li Sheng recovers Chang'an; seventh month, Dezong returns | Autumn, Yisi dies (Book Two, Ch. 51) |
-| 786 | 2nd year of Zhenyuan | The north Indian monk Prajñā and Jingjing translate the *Sutra of the Six Pāramitās*; it is condemned as "obscure in reasoning and loose in wording," and an edict orders that "Jingjing ought to transmit the teaching of Mishihe" | | Azarel dies; morning devotion begins (Book Two, Ch. 52) |
-| 787–788 | 3rd–4th years of Zhenyuan | | In the 4th year of Zhenyuan the Commissioners of Merit of the Left and Right Streets are set up | Official Pei dies; the Commissioners of Merit make the registers, and the gruel shed moves to the ward street (Book Two, Ch. 53) |
-| 790–791 | 6th–7th years of Zhenyuan | | | The carpenter of the West Market sells crosses; Baaluo returns under the amnesty; Narsai dies (Book Two, Ch. 54) |
+| 783 | 4th year of Jianzhong | | Tenth month, mutiny of the Jingyuan troops; Zhu Ci holds Chang'an; Dezong flees to Fengtian | The Daqin Monastery shut for eight months (Book Two, Ch. 52) |
+| 784 | 1st year of Xingyuan | | Fifth month, Li Sheng recovers Chang'an; seventh month, Dezong returns | Autumn, Yisi dies (Book Two, Ch. 52) |
+| 786 | 2nd year of Zhenyuan | The north Indian monk Prajñā and Jingjing translate the *Sutra of the Six Pāramitās*; it is condemned as "obscure in reasoning and loose in wording," and an edict orders that "Jingjing ought to transmit the teaching of Mishihe" | | Azarel dies; morning devotion begins (Book Two, Ch. 53) |
+| 787–788 | 3rd–4th years of Zhenyuan | | In the 4th year of Zhenyuan the Commissioners of Merit of the Left and Right Streets are set up | Official Pei dies; the Commissioners of Merit make the registers, and the gruel shed moves to the ward street (Book Two, Ch. 54) |
+| 790–791 | 6th–7th years of Zhenyuan | | | The carpenter of the West Market sells crosses; Baaluo returns under the amnesty; Narsai dies (Book Two, Ch. 55) |
 | c. 795 | c. 11th year of Zhenyuan | | | Jingfu born, son of a Sogdian soldier of the Shence Army and a Tang mother |
-| 796 | 12th year of Zhenyuan | | | Shiyiniang dies (Book Two, Ch. 55) |
-| 799–800 | 15th–16th years of Zhenyuan | | The Tang army attacks Wu Shaocheng in Huaixi and is defeated | Jingfu's father dies in battle in Huaixi; Mi Jifen entrusts the orphan to the monastery (Book Two, Ch. 56) |
-| 805 | 1st year of Yongzhen | Mi Jifen, an officer of the Shence Army and a Luminous believer, dies | | Book Two, Ch. 56 |
-| 806 | 1st year of Yuanhe | | | Baaluo reveals Jingjing's parentage; Samaan dies (Book Two, Ch. 57) |
-| 809–810 | 4th–5th years of Yuanhe | | | David comes from Merv with Joseph and Elijah; hands are laid on Jingjing as bishop and on Lingbao as priest (Book Two, Ch. 58) |
-| 814 | 9th year of Yuanhe | A Luminous scripture pillar raised in Luoyang | | Moved in the 3rd year of Dahe (Book Three, Ch. 64) |
-| 817 | 12th year of Yuanhe | Li Su, a Persian Luminous believer and Director of the Directorate of Astronomy, dies | | The scripture room sealed; Li Su dies (Book Two, Ch. 59) |
-| 818 | 13th year of Yuanhe | | | Jingjing dies, handing the lamp at the gate to Jingfu (Book Two, Ch. 60, end of Book Two) |
-| 821 | 1st year of Changqing | | | The inspectorate remakes the monk registers; the Daqin Monastery's quota is twenty-one; Guangzheng and nine others take their own names off the roll (Book Three, Ch. 61) |
-| 823 | 3rd year of Changqing | Timothy I dies | | Ninth month, Guangzheng goes by ship to the Patriarchate to ask for a bishop (Book Three, Ch. 62) |
-| 824–825 | 4th year of Changqing / 1st year of Baoli | | Wang Zhixing privately sets up an ordination platform at Sizhou; Li Deyu memorializes to stop it | Rijin goes to Sizhou to take the precepts (Book Three, Ch. 63) |
-| 829 | 3rd year of Dahe | | Nanzhao takes Chengdu and carries off "a Daqin monk who healed eyes" | Jingfu goes to Luoyang; the Luminous scripture pillar is moved (Book Three, Ch. 64); the eye-healing Daqin monk (mentioned in Book Three, Ch. 67) |
-| 830 | 4th year of Dahe | | | Lingbao leaves the register, marries He Siniang, and sets up a household with the surname Yi (Book Three, Ch. 65) |
-| 832 | 6th year of Dahe | | | Guangzheng dies at Basra waiting for a ship (told in retrospect, Book Three, Ch. 83) |
-| 835 | 9th year of Dahe | | Purge of monks and nuns; eleventh month, the Sweet Dew Incident | Siyuan calls out the Shence squad leader Doggy (Book Three, Ch. 66) |
-| 837–839 | 2nd–4th years of Kaicheng | | | Lingbao's cataracts; Jingfu holds the bowl; Guangzheng's letter arrives (Book Three, Ch. 67) |
-| 840 | 5th year of Kaicheng | | First month, Wenzong dies and Wuzong takes the throne; the Kirghiz destroy the Uighur royal tent | He Qi goes back to Xizhou (Book Three, Ch. 68); Zhao Guizhen enters the palace (Book Three, Ch. 69) |
-| 843 | 3rd year of Huichang | | First month, battle of Shahu Mountain; fourth month, Manichaeism banned first | Ayi taken in (Book Three, Ch. 70) |
-| 844 | 4th year of Huichang | | Hermitages without name-boards demolished | The bread leaves the hall door for Zhouzhi; Qushen goes over to the Tongzhen Temple (Book Three, Ch. 71) |
-| 845 | 5th year of Huichang | The Luminous Religion banned together with Buddhism and Zoroastrianism; foreign monks sent back to their own places | From the fourth month monks and nuns returned to lay life; eighth month, the decree destroying the monasteries | Jingfu takes off his robe first (Book Three, Ch. 72); Lingbao sees Yang Shousu (Book Three, Ch. 73); three days' fast (Book Three, Ch. 74); the stele buried on the seventeenth of the eighth month (Book Three, Ch. 75); out of the Kaiyuan Gate in the tenth month (Book Three, Ch. 76); Jingzhou in the twelfth month (Book Three, Ch. 77) |
-| 846–847 | 6th year of Huichang / 1st year of Dazhong | | Third month, Wuzong dies; Xuanzong takes the throne and has Zhao Guizhen beaten to death | Over the Yellow River on the ice, Liangzhou, Shazhou; Joseph dies; eleven rolls of scripture deposited at the monastery below Mogao (Book Three, Ch. 78) |
-| 848 | 2nd year of Dazhong | | Zhang Yichao rises at Shazhou and drives out the Tibetans | He Qi comes to meet them; out through the Jade Gate (Book Three, Ch. 79); parting of ways at Xizhou (Book Three, Ch. 80); Jingfu goes onto the steppe with a Uighur tribe (Book Three, Ch. 85) |
-| 849 | 3rd year of Dazhong | | | Siniang dies at the Stone Tower (Book Three, Ch. 81); Jingfu lights the first dish of lamp by the river and, on the seventeenth of the eighth month, tells of the stele (Book Three, Ch. 85); Lingbao reaches Balkh, and Siniang is buried beside Milis's grave (Book Three, Ch. 82) |
-| 850 | 4th year of Dazhong | Abraham II dies; the patriarchal throne stays vacant until 853 | Caliph al-Mutawakkil orders the *dhimmi* to sew on honey-coloured patches and nail images of demons on their doors | The patriarch's reply summons him, and Lingbao goes west by way of Merv (Book Three, Ch. 82); in Baghdad the patriarch receives him from his sickbed; Hunayn couches Lingbao's cataract; audience with the caliph at Samarra (Book Three, Ch. 83) |
-| 851 | 5th year of Dazhong | | | Salang hands over the ashes at Nishapur; Elijah stays at Merv; in the seventh month Lingbao dies at Balkh (Book Three, Ch. 84) |
-| 852 | 6th year of Dazhong | | | Salang returns alone to Baghdad and stays to keep the Patriarchate's gate (Book Three, Ch. 84, end of Book Three) |
+| 796 | 12th year of Zhenyuan | | | Shiyiniang dies (Book Two, Ch. 56) |
+| 799–800 | 15th–16th years of Zhenyuan | | The Tang army attacks Wu Shaocheng in Huaixi and is defeated | Jingfu's father dies in battle in Huaixi; Mi Jifen entrusts the orphan to the monastery (Book Two, Ch. 57) |
+| 805 | 1st year of Yongzhen | Mi Jifen, an officer of the Shence Army and a Luminous believer, dies | | Book Two, Ch. 57 |
+| 806 | 1st year of Yuanhe | | | Baaluo reveals Jingjing's parentage; Samaan dies (Book Two, Ch. 58) |
+| 809–810 | 4th–5th years of Yuanhe | | | David comes from Merv with Joseph and Elijah; hands are laid on Jingjing as bishop and on Lingbao as priest (Book Two, Ch. 59) |
+| 814 | 9th year of Yuanhe | A Luminous scripture pillar raised in Luoyang | | Moved in the 3rd year of Dahe (Book Three, Ch. 65) |
+| 817 | 12th year of Yuanhe | Li Su, a Persian Luminous believer and Director of the Directorate of Astronomy, dies | | The scripture room sealed; Li Su dies (Book Two, Ch. 60) |
+| 818 | 13th year of Yuanhe | | | Jingjing dies, handing the lamp at the gate to Jingfu (Book Two, Ch. 61, end of Book Two) |
+| 821 | 1st year of Changqing | | | The inspectorate remakes the monk registers; the Daqin Monastery's quota is twenty-one; Guangzheng and nine others take their own names off the roll (Book Three, Ch. 62) |
+| 823 | 3rd year of Changqing | Timothy I dies | | Ninth month, Guangzheng goes by ship to the Patriarchate to ask for a bishop (Book Three, Ch. 63) |
+| 824–825 | 4th year of Changqing / 1st year of Baoli | | Wang Zhixing privately sets up an ordination platform at Sizhou; Li Deyu memorializes to stop it | Rijin goes to Sizhou to take the precepts (Book Three, Ch. 64) |
+| 829 | 3rd year of Dahe | | Nanzhao takes Chengdu and carries off "a Daqin monk who healed eyes" | Jingfu goes to Luoyang; the Luminous scripture pillar is moved (Book Three, Ch. 65); the eye-healing Daqin monk (mentioned in Book Three, Ch. 68) |
+| 830 | 4th year of Dahe | | | Lingbao leaves the register, marries He Siniang, and sets up a household with the surname Yi (Book Three, Ch. 66) |
+| 832 | 6th year of Dahe | | | Guangzheng dies at Basra waiting for a ship (told in retrospect, Book Three, Ch. 84) |
+| 835 | 9th year of Dahe | | Purge of monks and nuns; eleventh month, the Sweet Dew Incident | Siyuan calls out the Shence squad leader Doggy (Book Three, Ch. 67) |
+| 837–839 | 2nd–4th years of Kaicheng | | | Lingbao's cataracts; Jingfu holds the bowl; Guangzheng's letter arrives (Book Three, Ch. 68) |
+| 840 | 5th year of Kaicheng | | First month, Wenzong dies and Wuzong takes the throne; the Kirghiz destroy the Uighur royal tent | He Qi goes back to Xizhou (Book Three, Ch. 69); Zhao Guizhen enters the palace (Book Three, Ch. 70) |
+| 843 | 3rd year of Huichang | | First month, battle of Shahu Mountain; fourth month, Manichaeism banned first | Ayi taken in (Book Three, Ch. 71) |
+| 844 | 4th year of Huichang | | Hermitages without name-boards demolished | The bread leaves the hall door for Zhouzhi; Qushen goes over to the Tongzhen Temple (Book Three, Ch. 72) |
+| 845 | 5th year of Huichang | The Luminous Religion banned together with Buddhism and Zoroastrianism; foreign monks sent back to their own places | From the fourth month monks and nuns returned to lay life; eighth month, the decree destroying the monasteries | Jingfu takes off his robe first (Book Three, Ch. 73); Lingbao sees Yang Shousu (Book Three, Ch. 74); three days' fast (Book Three, Ch. 75); the stele buried on the seventeenth of the eighth month (Book Three, Ch. 76); out of the Kaiyuan Gate in the tenth month (Book Three, Ch. 77); Jingzhou in the twelfth month (Book Three, Ch. 78) |
+| 846–847 | 6th year of Huichang / 1st year of Dazhong | | Third month, Wuzong dies; Xuanzong takes the throne and has Zhao Guizhen beaten to death | Over the Yellow River on the ice, Liangzhou, Shazhou; Joseph dies; eleven rolls of scripture deposited at the monastery below Mogao (Book Three, Ch. 79) |
+| 848 | 2nd year of Dazhong | | Zhang Yichao rises at Shazhou and drives out the Tibetans | He Qi comes to meet them; out through the Jade Gate (Book Three, Ch. 80); parting of ways at Xizhou (Book Three, Ch. 81); Jingfu goes onto the steppe with a Uighur tribe (Book Three, Ch. 86) |
+| 849 | 3rd year of Dazhong | | | Siniang dies at the Stone Tower (Book Three, Ch. 82); Jingfu lights the first dish of lamp by the river and, on the seventeenth of the eighth month, tells of the stele (Book Three, Ch. 86); Lingbao reaches Balkh, and Siniang is buried beside Milis's grave (Book Three, Ch. 83) |
+| 850 | 4th year of Dazhong | Abraham II dies; the patriarchal throne stays vacant until 853 | Caliph al-Mutawakkil orders the *dhimmi* to sew on honey-coloured patches and nail images of demons on their doors | The patriarch's reply summons him, and Lingbao goes west by way of Merv (Book Three, Ch. 83); in Baghdad the patriarch receives him from his sickbed; Hunayn couches Lingbao's cataract; audience with the caliph at Samarra (Book Three, Ch. 84) |
+| 851 | 5th year of Dazhong | | | Salang hands over the ashes at Nishapur; Elijah stays at Merv; in the seventh month Lingbao dies at Balkh (Book Three, Ch. 85) |
+| 852 | 6th year of Dazhong | | | Salang returns alone to Baghdad and stays to keep the Patriarchate's gate (Book Three, Ch. 85, end of Book Three) |
 | 907 | 4th year of Tianyou | | The Tang falls | |
 | 1005 | 2nd year of Jingde (Song) | | Treaty of Chanyuan between Song and Liao | Mentioned in the Epilogue |
 | c. 1007 | c. 4th year of Jingde (Song) | A king of the Kerait on the steppe, lost in the snow and rescued, later has his people baptized; the metropolitan of Merv writes about it to the patriarch in Baghdad | | Epilogue |
@@ -150,4 +150,4 @@ Note: each item is marked with the nature of the source, to make checking easier
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.3)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.2 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿

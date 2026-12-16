@@ -299,7 +299,7 @@ Delegates':
 
 The Delegates' Version renders "our frame" freely as "moulded man from clay," which reads with quite another flavour.
 
-### Chapter 45, *A Stele Is Proposed*
+### Chapter 45, *The Wheel of the Sun*
 
 KJV (Gen. 11:4):
 
@@ -329,7 +329,7 @@ KJV (Luke 2:14):
 
 Set side by side, "in the highest heavens, deep reverence and praise" is "Glory to God in the highest," and "on the great earth, peace and harmony everywhere" is "on earth peace." The Luminous translator made it into seven-character verse.
 
-### Chapter 76, *Packing*
+### Chapter 77, *Their Own Countries*
 
 KJV (John 18:36):
 
@@ -424,4 +424,4 @@ Markings as in Appendices 6–8: [Web] checked against a public online text whil
 
 ---
 
-**Version** v0.1 (translated and adapted from Chinese v0.2)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译初稿
+**Version** v0.1 (translated and adapted from Chinese v0.2)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译初稿

@@ -329,3 +329,10 @@
 | 三危山 | Sanwei Mountain | 第 79 章。 |
 | 化度寺 | the Huadu Monastery | 第 79 章，在义宁坊。 |
 | 侯君集 / 高昌 | Hou Junji / Gaochang | 第 79 章。 |
+| 三威蒙度赞 | the *Hymn of the Three Majesties*（全称 *Hymn of the Luminous Religion of Daqin in Praise of the Three Majesties*） | 附录十五；正文沿用 *Hymn of the Three Majesties*。逐句英译见附录十五，1–2 句沿用正文 “In the highest heavens, deep reverence and praise; the great earth holds the thought of peace for all”。 |
+| 彭满圆 / 《建道学刊》 | Peng Manyuan / *Jian Dao* | 附录十五。 |
+| 新编赞美诗 | *The New Hymnal* (*Xinbian zanmeishi*) | 附录十五。 |
+| 胡饼 / 蒸饼 / 汤饼 / 饆饠 | *hubing*（正文 sesame cake）/ *zhengbing*（正文 steamed bun）/ *tangbing* / *biluo* | 附录十六。 |
+| 府兵 / 火 / 麦饭 / 铁马盂 | the *fubing* (militia) / *huo* (squad of ten) / dried wheat / iron horse-basin | 附录十六。 |
+| 悲田养病坊 | the Fields of Compassion hospices | 附录十六。 |
+| 辅兴坊 | the Fuxing Ward | 附录十六。 |

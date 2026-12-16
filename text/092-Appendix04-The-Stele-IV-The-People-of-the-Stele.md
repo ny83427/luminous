@@ -159,6 +159,14 @@ English works usually write Alopen or Olopen, a relic of early Wade–Giles-styl
 
 **Main facts**: the only person in the list called not "monk" but *laosu*, "venerable elder," an old monk of great age and virtue. "Yejumo" is a transliteration, usually reconstructed as Yaʿqōḇ (Jacob).
 
+### 1.15 Wenzhen (文貞), that is, Li Su
+
+**Side of the stele**: in the third column on the left side, "the monk Wenzhen," in Syriac Lūqā (Luke). The same column also has "the monk Lijian," whose Syriac name is likewise Lūqā: there are two Lukes on the stele.
+
+**Main facts**: in 1980 the *Epitaph of the Late Lord Li of Longxi Commandery of the Great Tang* was unearthed in Xi'an. Its subject is Li Su, "courtesy name Wenzhen, a Persian of the western lands." His grandfather Li Yi came to the Tang in the Tianbao years; his father Li Zhi served as Administrator-Assistant of Guangzhou. Li Su grew up in Guangzhou with his father, was summoned to Chang'an in the Dali years and served in the Astronomical Bureau through four reigns, Daizong, Dezong, Shunzong and Xianzong. He died in the twelfth year of Yuanhe (817), as Acting Director of the Astronomical Bureau, Administrator of Jinzhou and Hanlin Attendant, aged seventy-four; the names of all six of his sons begin with the character *jing* 景. Rong Xinjiang identified the "courtesy name Wenzhen" of the epitaph with the "monk Wenzhen" on the side of the stele, and took Li Su to be a lay believer of the Luminous church in Chang'an: not everyone called "monk" on the side of the stele need have been a professed religious. He is the only person in the side list who can be matched with an excavated epitaph.
+
+It is worth noticing that the stele carries his courtesy name and his name in religion, while the epitaph records only his offices and "a Persian of the western lands," and says nothing of his faith; the only thing that gives his faith away is the character *jing* in the names of his six sons. Li Su was a Persian astronomer, and the inscription makes the wise men from the east into star-watchers—"Persians saw its brightness and came with tribute"; in Chapter 60 of the novel the two mirror each other.
+
 ---
 
 ## 2. The Tang emperors
@@ -266,6 +274,7 @@ From the 2016 SERICA edition of Eccles and Lieu, some of the names that can be m
 | Yuanyi 元一 | Peṭrōs (Peter) | — |
 | Jingde 敬德 | Iyyōḇ (Job) | — |
 | Lijian 利見 | Lūqā (Luke) | — |
+| Wenzhen 文貞 | Lūqā (Luke) | Lay believer Li Su (Director of the Astronomical Bureau); see 1.15 above |
 
 ### 4.2 What the list shows
 
@@ -324,7 +333,8 @@ These are not historical persons, but they belong to the stele's "cast" and are 
 - Saeki, P. Y. *The Nestorian Documents and Relics in China*. Tokyo, 1937/1951.
 - Standaert, Nicolas, ed. *Handbook of Christianity in China, Vol. 1*. Leiden: Brill, 2001.
 - Lin Wushu 林悟殊. *Tangdai jingjiao zai yanjiu* 唐代景教再研究. Beijing: China Social Sciences Press, 2003.
-- Rong Xinjiang 荣新江. *Zhonggu Zhongguo yu wailai wenming* 中古中国与外来文明. Beijing: Sanlian, 2001.
+- Rong Xinjiang 荣新江. "Yige rushi Tangchao de Bosi jingjiao jiazu" 一个入仕唐朝的波斯景教家族 [A Persian Luminous family in Tang official service]. In *Zhonggu Zhongguo yu wailai wenming* 中古中国与外来文明. Beijing: Sanlian, 2001.
+- *Da Tang gu Longxi jun Li gong (Su) muzhiming bing xu* 大唐故陇西郡李公（素）墓志铭并序 (819); *Da Tang gu Longxi jun jun Beishi shi furen shendao muzhiming* 大唐故陇西郡君卑失氏夫人神道墓志铭 (823).
 - Takahashi, Hidemi. "On Some Transcriptions of Syriac Names in Chinese-language Jingjiao Documents." In *From the Oxus River to the Chinese Shores*, ed. Li Tang and D. W. Winkler. Wien/Berlin: LIT, 2013.
 - Eccles, Lance, and Samuel N. C. Lieu. SERICA edition of the *Da Qin jingjiao liuxing Zhongguo bei*. Macquarie University, 2016.
 - Deeg, Max. "The 'Brilliant Teaching': Iranian Christians in Tang China and Their Identity." *Entangled Religions* 11.6 (2020).
@@ -332,4 +342,4 @@ These are not historical persons, but they belong to the stele's "cast" and are 
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.1)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译初稿
+**Version** v0.2 (translated from Chinese v0.2)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译初稿

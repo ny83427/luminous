@@ -1,6 +1,6 @@
 # Appendix 1　The Stele, I: An Overview
 
-The stone that keeps appearing in this book is known in full as *The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom* (大秦景教流行中國碑). Today it stands in the second gallery of the Forest of Stelae Museum in Xi'an. Yisi, Jingjing, Hnanisho and Lü Xiuyan, who appear in the novel, are all named on it. It is dug up in the Prologue and goes into the ground in Chapter 75, and most of what happens in the decades between grows out of what is written on it. This appendix gives the basic facts about the stele and its fate. The full text and an English translation are in Appendix 2; the great benefactor Yisi is discussed in Appendix 3; the other people on the stele in Appendix 4; and the honours Alopen received on entering Chang'an in Appendix 5.
+The stone that keeps appearing in this book is known in full as *The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom* (大秦景教流行中國碑). Today it stands in the second gallery of the Forest of Stelae Museum in Xi'an. Yisi, Jingjing, Hnanisho and Lü Xiuyan, who appear in the novel, are all named on it. It is dug up in the Prologue and goes into the ground in Chapter 76, and most of what happens in the decades between grows out of what is written on it. This appendix gives the basic facts about the stele and its fate. The full text and an English translation are in Appendix 2; the great benefactor Yisi is discussed in Appendix 3; the other people on the stele in Appendix 4; and the honours Alopen received on entering Chang'an in Appendix 5.
 
 ## 1. The stele in brief
 
@@ -30,8 +30,10 @@ The stele was probably buried in the Huichang years, when the foreign religions 
 
 ## 4. The text
 
+![Figure 2　Rubbing of the inscription on the stele. The first line on the right reads "Eulogy and Preface on the Propagation of the Luminous Religion in the Middle Kingdom" (景教流行中國碑頌并序), the second "Composed by Jingjing, monk of the Daqin Monastery" (大秦寺僧景淨述); at the far left are the date of erection and the name of the calligrapher, and Syriac is cut below and to the left of the Chinese text](../images/序章-景教碑-2.jpg)
+
 The full text of the inscription, notes on the readings, and a translation are in Appendix 2, *The Stele, II: Text and Translation*.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.2)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译初稿
+**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译初稿
