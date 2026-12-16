@@ -364,8 +364,8 @@ Lingbao, sitting in the cart, could see nothing. He had heard the sound, heard t
 
 ---
 
-Note: In the eighth month of the fifth year of Huichang (845) monks and nuns were "assigned to the Bureau of Receptions, to make plain that theirs is a foreign teaching"—see the *Jiu Tangshu*, "Annals of Wuzong"; *Tang huiyao* juan 49 has them reassigned to the Court of State Ceremonial, the two books differing. *Tang huiyao* juan 47 records the Secretariat-Chancellery's memorial that Daqin, the Magi and the like, "if they are foreigners, are to be sent back to their own countries to be taken in charge." The Director of the Bureau of Receptions belonged to the Ministry of Rites of the Department of State and managed the audiences of the foreign peoples. For the lamp's history see Chapters 21 and 37; for Jingfu's breaking wind at the morning, Chapter 58.
+Note: In the eighth month of the fifth year of Huichang (845) monks and nuns were "assigned to the Bureau of Receptions, to make plain that theirs is a foreign teaching"—see the *Jiu Tangshu*, "Annals of Wuzong"; *Tang huiyao* juan 49 has them reassigned to the Court of State Ceremonial, the two books differing. *Tang huiyao* juan 47 records the Secretariat-Chancellery's memorial that Daqin, the Magi and the like, "if they are foreigners, are to be sent back to their own countries to be taken in charge." The Director of the Bureau of Receptions belonged to the Ministry of Rites of the Department of State and managed the audiences of the foreign peoples. For the lamp's history see Chapters 21 and 37; for Jingfu's breaking wind at the morning, Chapter 59.
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿

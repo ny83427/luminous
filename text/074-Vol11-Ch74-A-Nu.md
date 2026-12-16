@@ -96,7 +96,7 @@ Joseph came. "Great Worthy, what do you want me for?"
 
 Joseph lit the lamp, carried Samaan's nine ledgers out of the scripture cabinet, and began reading from the oldest.
 
-The second year of Baoying: Elders Azarel, Marya and Samaan arrive in Chang'an; for the welcoming feast, so many *dou* of flour, so many sheep; the Guo household's kitchen sends a basket of steamed cakes. The first year of Guangde: the Tibetans enter the city; a hundred and forty-odd old and weak of the ward taken in; two sacks of rice to ransom the gate. The Dali years: translation of scriptures, the gruel shed, the register of baptisms. The year the stele was set up: forty days' food for the stonemason father and sons; "Master Lü would not accept"; "'what is asked' changed to 'what is thanked.'"
+The second year of Baoying: Elders Azarel, Marya and Samaan arrive in Chang'an; for the welcoming feast, so many *dou* of flour, so many sheep; the Guo household's kitchen sends a basket of steamed cakes. The first year of Guangde: the Tibetans enter the city; a hundred and forty-odd old and weak of the ward taken in; two sacks of rice to ransom the gate. The Dali years: translation of scriptures, the gruel shed, the register of baptisms. The year the stele was set up: forty days' food for the stonemason father and sons; "Master Lü would not accept."
 
 Joseph read slowly. The Syriac letters were small, and in Samaan's later books the hand shook; he leaned to the lamp and made it out letter by letter, and when he had made it out read a line and then said it in Tang. Lingbao sat against the wall listening, and sometimes said, "That entry I remember," and sometimes, "That entry I didn't know."
 
@@ -308,4 +308,4 @@ Note: In the seventh month of the fifth year of Huichang (845) the Secretariat-C
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.3.1 (translated from Chinese v0.3.1)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
