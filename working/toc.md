@@ -75,7 +75,7 @@
 | 032 | 手令 | The Order | |
 | 033 | 凉粥 | Cold Gruel | |
 | 034 | 浑释之 | Hun Shizhi | |
-| 035 | 仆固怀恩 | Pugu Huaien | |
+| 035 | 仆固怀恩 | Pugu Huai'en | |
 | 036 | 单骑 | A Single Rider | |
 | 037 | 水与灯 | Water and Lamp | |
 | 038 | 译经 | Translating the Scriptures | |
@@ -85,48 +85,49 @@
 | 042 | 约南 | Yonan | |
 | 043 | 纳尔赛 | Narsai | |
 | 044 | 僧宁恕 | Hnanisho | |
-| 045 | 立碑之议 | A Stele Is Proposed | |
+| 045 | 曜轮 | The Wheel of the Sun | 原名《立碑之议》A Stele Is Proposed，2026-12 改 |
 | 046 | 阿罗本 | Alopen | |
 | 047 | 耀森文 | Yaosenwen | |
 | 048 | 吕秀岩 | Lü Xiuyan | |
 | 049 | 立碑 | The Stele Is Raised | |
 | 050 | 郭子仪 | Guo Ziyi | |
-| 051 | 伊斯 | Yisi | |
-| 052 | 般若 | Prajna | |
-| 053 | 裴官人 | Official Pei | |
-| 054 | 纳尔赛 | Narsai | |
-| 055 | 十一娘 | Shiyiniang | |
-| 056 | 米继芬 | Mi Jifen | |
-| 057 | 拔阿罗 | Baaluo | |
-| 058 | 提摩太 | Timothy | |
-| 059 | 李素 | Li Su | |
-| 060 | 景净 | Jingjing | |
-| 061 | 定额 | The Quota | |
-| 062 | 光正 | Guangzheng | |
-| 063 | 泗州 | Sizhou | |
-| 064 | 安氏 | Lady An | |
-| 065 | 七娘 | Qiniang | |
-| 066 | 思圆 | Siyuan | |
-| 067 | 三代 | Three Generations | |
-| 068 | 何七 | He Qi | |
-| 069 | 牙帐 | The Royal Tent | |
-| 070 | 阿依 | Ayi | |
-| 071 | 去甚 | Qushen | |
-| 072 | 日进 | Rijin | |
-| 073 | 阿奴 | A-Nu | |
-| 074 | 三日 | Three Days | |
-| 075 | 埋碑 | Burying the Stele | |
-| 076 | 本处 | Their Own Countries | |
-| 077 | 降诞 | Nativity | 第十二卷　玉门关起 |
-| 078 | 莫高窟 | Mogao | |
-| 079 | 莫贺延碛 | The Moheyan Desert | |
-| 080 | 殊途 | Different Roads | |
-| 081 | 四娘 | Siniang | |
-| 082 | 王舍城 | Rajagriha | |
-| 083 | 金篦 | The Golden Lancet | |
-| 084 | 萨朗 | Salang | |
-| 085 | 净风 | Pure Wind | |
-| 086 | 尾声　草原 | Epilogue: The Steppe | |
+| 051 | 德默特 | Demet | 新章（2026-12） |
+| 052 | 伊斯 | Yisi | |
+| 053 | 般若 | Prajna | |
+| 054 | 裴官人 | Official Pei | |
+| 055 | 纳尔赛 | Narsai | |
+| 056 | 十一娘 | Shiyiniang | |
+| 057 | 米继芬 | Mi Jifen | |
+| 058 | 拔阿罗 | Baaluo | |
+| 059 | 提摩太 | Timothy | |
+| 060 | 李素 | Li Su | |
+| 061 | 景净 | Jingjing | |
+| 062 | 定额 | The Quota | |
+| 063 | 光正 | Guangzheng | |
+| 064 | 泗州 | Sizhou | |
+| 065 | 安氏 | Lady An | |
+| 066 | 七娘 | Qiniang | |
+| 067 | 思圆 | Siyuan | |
+| 068 | 三代 | Three Generations | |
+| 069 | 何七 | He Qi | |
+| 070 | 牙帐 | The Royal Tent | |
+| 071 | 阿依 | Ayi | |
+| 072 | 去甚 | Qushen | |
+| 073 | 日进 | Rijin | |
+| 074 | 阿奴 | A-Nu | |
+| 075 | 三日 | Three Days | |
+| 076 | 埋碑 | Burying the Stele | |
+| 077 | 本处 | Their Own Countries | |
+| 078 | 降诞 | Nativity | 第十二卷　玉门关起 |
+| 079 | 莫高窟 | Mogao | |
+| 080 | 莫贺延碛 | The Moheyan Desert | |
+| 081 | 殊途 | Different Roads | |
+| 082 | 四娘 | Siniang | |
+| 083 | 王舍城 | Rajagriha | |
+| 084 | 金篦 | The Golden Lancet | |
+| 085 | 萨朗 | Salang | |
+| 086 | 净风 | Pure Wind | |
+| 087 | 尾声　草原 | Epilogue: The Steppe | |
 | 089–093 | 附录一至五　景教碑之一至五 | Appendix 1–5: The Stele, I–V | 大略 / 碑文对照 / 伊斯考 / 碑中人物 / 宾礼与贞观朝的外来宗教 → Overview / Text and Translation / Yisi / The People of the Stele / The Reception of Alopen and Foreign Religions under Taizong |
 | 094 | 附录六　异端之名 | Appendix 6: The Name of Heresy | |
 | 095 | 附录七　年表 | Appendix 7: Chronology | |
@@ -135,11 +136,16 @@
 | 098 | 附录十　唐宋蹴鞠 | Appendix 10: Football in Tang and Song China | |
 | 099 | 后记 | Afterword | |
 | 100 | 附录十一　李之藻《读景教碑书后》译文及相关研究 | Appendix 11: Li Zhizao's "After Reading the Luminous Stele": Translation and Related Studies | |
+| 101 | 附录十二　地图 | Appendix 12: Maps | 八幅图、地名表；交互版 `maps/Luminous_Atlas.html`（网站 atlas.html），生成脚本 `tools/maps/` |
+| 102 | 附录十三　会昌出走：三维路线图 | Appendix 13: The Huichang Exodus: A 3D Route Map | 场景源码 `interactive/huichang/` |
+| 103 | 附录十四　走进大秦寺：三维生活空间 | Appendix 14: Inside the Daqin Monastery: A 3D Model of Daily Life | 场景源码 `interactive/daqin/` |
+| 104 | 附录十五　三威蒙度赞 | Appendix 15: The Hymn of the Three Majesties: Bilingual Text and Two Ways of Singing It | |
+| 105 | 附录十六　唐人的饭食与军中口粮 | Appendix 16: What the Tang Ate, and What the Army Ate | |
 
 ## 文件名
 
-与中文版一一对应：`三位序号-Vol两位-Ch两位-英文章名.md`，章名里的空格写成连字符，如 `001-Vol01-Ch01-Breaking-Wind.md`；序章 `000-Prologue-Unearthed.md`，尾声 `086-Epilogue-The-Steppe.md`，附录 `089-Appendix01-…`，后记 `099-Afterword.md`，附录十一 `100-Appendix11-…`。
+与中文版一一对应：`三位序号-Vol两位-Ch两位-英文章名.md`，章名里的空格写成连字符，如 `001-Vol01-Ch01-Breaking-Wind.md`；序章 `000-Prologue-Unearthed.md`，尾声 `087-Epilogue-The-Steppe.md`，附录 `089-Appendix01-…`，后记 `099-Afterword.md`，附录十一起 `100-Appendix11-…` 至 `105-Appendix16-…`。2026-12 中文新增第五十一章《德默特》，原第五十一章起顺延一章，英文文件名同步改。
 
 ---
 
-**Version** v0.3　**Last modified** 2026-11-27（美国中部时间）　**Status** 模拟稿，待作者定
+**Version** v0.4　**Last modified** 2026-12-17（美国中部时间）　**Status** 模拟稿，待作者定

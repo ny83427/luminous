@@ -336,3 +336,15 @@
 | 府兵 / 火 / 麦饭 / 铁马盂 | the *fubing* (militia) / *huo* (squad of ten) / dried wheat / iron horse-basin | 附录十六。 |
 | 悲田养病坊 | the Fields of Compassion hospices | 附录十六。 |
 | 辅兴坊 | the Fuxing Ward | 附录十六。 |
+| 附录十二地图地名 | 见 `tools/maps/places.js` | 71 处地名的英文名与今地均在该文件；以下几条是正文此前未定的。 |
+| 鄯州（今乐都）/ 陕州（今三门峡） | Shanzhou (Ledu) / Shanzhou | 拼音相同；第 79 章正文作 Shanzhou，地图、地名表加 “(Ledu)” 区别。 |
+| 碎叶 / 怛罗斯 / 龟兹 / 于阗 | Suyab / Talas / Kucha / Khotan | 与正文一致。 |
+| 康国 / 安国 | Kang (Samarkand) / An (Bukhara) | 正文 “a man of An”；地图上只写 Samarkand、Bukhara。 |
+| 亚俱罗 / 末罗 | Akula / Basra | 与第 30 章等一致。 |
+| 回鹘牙帐 | the Uighur royal tent | 与第 69–71 章一致。 |
+| 狮子国 | the Lion Kingdom | |
+| 天德军 / 振武 | Tiande / Zhenwu | |
+| 朅盘陀 | Kabhanda | 石头城旧名，附录十二地名表。 |
+| 长安坊名 | 拼音不加 Ward（图上），正文加 the … Ward | 图七；东市、西市作 East Market、West Market；禁苑 Forbidden Park；宫城（太极宫）Palace City (Taiji Palace)；乐游原 Leyou Plateau。 |
+| 《唐两京城坊考》/ 《唐代交通图考》/ 《中国历史地图集》 | Xu Song, *Tang liangjing chengfang kao* / Yan Gengwang, *Tangdai jiaotong tukao* / Tan Qixiang, *Zhongguo lishi dituji* | 附录十二至十四。 |
+| 三维附录用语 | 寺门 Gate、礼拜殿 Hall of worship、前院碑 Stele、经房 Scripture room、药房 Pharmacy、诊治处 Sickroom、后院住处 Living quarters、灶房 Kitchen、槐树与井 Tree and well、坊街粥棚 Gruel shed、后院劳作 Back courtyard | 附录十四场景按钮用短名，正文表格用全名（the gate, the scripture room …）。 |
