@@ -6,13 +6,13 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the seventh month of the ninth year of Dahe another dispatch came from the Commissioners of Merit's inspectorate.
+Another dispatch came from the Commissioners of Merit's inspectorate; it was the seventh month of the ninth year of Dahe.
 
 This time it was not only the registers being counted; there was to be a purge. The dispatch said that by imperial order: among the monks and nuns of the realm the false and the improper were many, eating away at the living; the senior officials of each locality, together with the Commissioners of Merit's office, were to go to the monasteries and examine them; monks and nuns must recite a number of sheets of their own scriptures, and those who failed were to be ordered back to lay life; the old and the sick were to be granted some leniency. People in the West Market said it was Li Xun's idea. Li Xun had newly come into favour, not old, loud of speech, and had told the Son of Heaven that half the monks and nuns of the Buddhist monasteries were dodging labour service and the other half dodging taxes, and the Son of Heaven, hearing it, issued an edict.
 
 When the monastery's people heard, the first thing they thought of was that business at Sizhou, and they all said that this time it was deserved: those who had bought certificates at Sizhou ought to be purged. When they had said it, they thought of themselves: the twenty on the register were monks too.
 
-That year twenty-seven stood at the morning. In these few years the Kangs' old uncle by marriage, the carpenter who whittled crosses, had died; the Luo Twelfth had moved to Luoyang with his mother; and this summer the heat had killed one more old believer, the widow who sold needles and thread at the west end of the ward, past seventy, who died beside her own stall, a hank of thread still gripped in her hand.
+In these few years the Kangs' old uncle by marriage, the carpenter who whittled crosses, had died; the Luo Twelfth had moved to Luoyang with his mother; and this summer the heat had killed one more old believer, the widow who sold needles and thread at the west end of the ward, past seventy, who died beside her own stall, a hank of thread still gripped in her hand.
 
 Lingbao, off the register, lived at the south end of the ward, came in every day before light along the ward street, broke the bread at the offering once in seven as before, and kept the accounts as before. He was sixty-eight. The hands that broke the bread shook worse than they had a few years ago, and sometimes Jingfu stood beside him and held the glass bowl steady for him. He Siniang came with him every day and stood on the women's side; in winter she carried a little hand-warmer, and when the morning broke up she pushed it into Lingbao's hands.
 
@@ -170,9 +170,9 @@ The Shence Army came just before dawn. First there was a stir at the ward gate; 
 
 "The man's in the back courtyard, hidden in Siyuan's room; they come in and search, and they find him. Hide him behind the scripture cabinet, hide him in the hall—they find him all the same; the monastery is only so big," said Lingbao. "And even if he could be hidden—when they ask you whether there's an outsider in the monastery, do you answer yes, or no?"
 
-"The monastery's rule: no lies."
+"Yes."
 
-"There you are. That rule is older than my Pa's generation. My Pa never lied all his life—not before Lord Guo the Director, not before the Son of Heaven."
+"There you are. In his day my Pa, before Lord Guo the Director and before the Son of Heaven, answered whatever he was asked too."
 
 "Then hand him over?"
 
@@ -190,9 +190,9 @@ Outside stood a dozen-odd men, all mounted, in the dress of the Shence Army, car
 
 Jingfu knew him at a glance.
 
-That scar he knew. When he came into the monastery at five, there was a boy in the back courtyard two years older, called Gou'er, Doggy; Doggy took him climbing the jujube tree and stealing sesame cakes from the stove. The year Doggy was twelve he fought with a dog of the ward and the dog bit his face, and it was Jingfu who ran crying to fetch Uncle Lingbao, and while Uncle Lingbao sewed it up, he held Doggy's hands down. Later, at fifteen, Doggy went into the Shence Army, and on the day he left knocked his head at the monastery gate to Uncle Siyuan, and after that never came back.
+That scar he knew. When they were small, Gou'er—Doggy—had taken him climbing the jujube tree and stealing sesame cakes from the stove. The year Doggy was twelve a dog of the ward bit his face, and while Uncle Lingbao sewed it up, it was Jingfu who held Doggy's hands down. The year he was fifteen, Doggy went into the Shence Army, knocked his head at the monastery gate to Uncle Siyuan, and after that never came back.
 
-Jingfu stood inside the threshold looking at the scar. His mouth opened, and he did not call out. He thought: if he called *Doggy* once, this troop of horsemen would go. What he called would be a name, not a lie; but to call it would be to trade an old fondness for a man's life. When he opened this gate today, it was to tell them the truth. He swallowed the word back.
+Jingfu stood inside the threshold looking at the scar. His mouth opened, and he did not call out. He swallowed the word back.
 
 The squad leader, on his horse, looked in through the gate and saw a crowd of men in black robes standing in the courtyard.
 
@@ -258,7 +258,7 @@ That night Jingfu, having lit the lamp at the gate, saw a light by the stele and
 
 "Director, that morning, why didn't you say no? Say one *no*, and the Shence Army men would have gone. You said yes; if Elder Siyuan hadn't come out, I'd have been dragged off, and the monastery would have suffered for it too."
 
-"The monastery's rule is no lies."
+"The monastery has that rule."
 
 "That's your rule. You believe; I don't."
 
@@ -304,4 +304,4 @@ Note: In the ninth year of Dahe (835) Li Xun held power and memorialized for a p
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

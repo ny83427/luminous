@@ -6,9 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-Early in the spring of the second year of Kaicheng, twenty-five stood at the morning.
-
-Every day, when the sky greyed, Jingfu looked back and counted; he had been counting nineteen years. As he counted he had a map in his mind of who stood where, and he knew it with his eyes shut. Under the jujube tree was Lingbao. By the well curb there had been Siyuan; after Siyuan died the place stood empty a winter, and in spring the younger Shi brother went to stand there; he pushed Siyuan's cart, so he stood in Siyuan's place. By the gallery pillar was An Yan, sixty-six, and the foot that had lost half a toe to the cold made him limp in winter. Joseph and Elijah stood at the hall door, both past fifty, their beards half white. Under the eaves of the west wing stood Qushen, the elder Shi brother and Salang, and the few left of the ten who had left the monastery—some had come back onto the register and some had not; all were thirty or forty now, and when the morning broke up each went to his own work. The rest, in the two rows of the gallery and on the women's side, were all the old believers of the ward. The youngest was He Siniang, forty-six; the oldest was Mother Kang, seventy-three. Kang Da had died the year before last; she came alone, leaning on a bamboo stick, and stood in the last row by the door, in the place where Kang Da used to stand.
+Twenty-five stood at the morning. It was early spring in the second year of Kaicheng; every day, when the sky greyed, Jingfu looked back and counted; he had been counting nineteen years. As he counted he had a map in his mind of who stood where, and he knew it with his eyes shut. Under the jujube tree was Lingbao. By the well curb there had been Siyuan; after Siyuan died the place stood empty a winter, and in spring the younger Shi brother went to stand there; he pushed Siyuan's cart, so he stood in Siyuan's place. By the gallery pillar was An Yan, sixty-six, and the foot that had lost half a toe to the cold made him limp in winter. Joseph and Elijah stood at the hall door, both past fifty, their beards half white. Under the eaves of the west wing stood Qushen, the elder Shi brother and Salang, and the few left of the ten who had left the monastery—some had come back onto the register and some had not; all were thirty or forty now, and when the morning broke up each went to his own work. The rest, in the two rows of the gallery and on the women's side, were all the old believers of the ward. The youngest was He Siniang, forty-six; the oldest was Mother Kang, seventy-three. Kang Da had died the year before last; she came alone, leaning on a bamboo stick, and stood in the last row by the door, in the place where Kang Da used to stand.
 
 The offering once in seven was the same. The years when the hall was full, Jingfu remembered: in the Master's time, the seven households back from the south of the city, people of the ward, of the West Market, of the Shence Army—the hall couldn't hold them, and some stood on the steps outside the door. Now thirty-odd sat in the hall, white heads in the front rows and white heads in the back rows too. Among those drawing gruel at the shed there were a few who had come often these years; they came and were not baptized, sat in the last row, and when the worship had been sung through, did not take the offering bread but sat and watched, and when they had watched, went back to the gruel shed to wait for the pot to open.
 
@@ -68,7 +66,7 @@ When it broke up that day, Jingfu was clearing up in the hall. Lingbao sat on th
 
 "Even if I know them by heart it won't count. Hands haven't been laid on me."
 
-"I know it won't count," said Lingbao. "It won't count, and still learn them by heart. When some day a bishop comes, recite them for him, and when he's heard, he'll know how the bread was consecrated in Chang'an, know that in all these years in Chang'an not one offering once in seven broke up empty-handed. If a bishop never comes and I die, Chang'an's offering once in seven will have no bread. Then you recite. You recite and it doesn't count, and everyone knows it doesn't count; but listening, everyone will know how it was consecrated before. Keep it in mind—keep it until one day someone comes and it can count."
+"I know it won't count," said Lingbao. "It won't count, and still learn them by heart. When some day a bishop comes, recite them for him, and when he's heard, he'll know how the bread was consecrated in Chang'an, know that in all these years in Chang'an not one offering once in seven broke up empty-handed. Xuanqing in Luoyang went too, the winter before last. If a bishop never comes and I die, Chang'an's offering once in seven will have no bread. Then you recite. You recite and it doesn't count, and everyone knows it doesn't count; but listening, everyone will know how it was consecrated before. Keep it in mind—keep it until one day someone comes and it can count."
 
 Joseph was by the steps that day too, heard it, and came over.
 
@@ -204,7 +202,7 @@ Qushen wrote it.
 
 At the first offering once in seven after that, more people came to the hall than usual. The Li family's Gentleman of the Spirit Tower came; He Qi, back from Liangzhou, came; the Mi aide-de-camp came, and Qiniang came too—the first time she had come in at the monastery gate on a day that was not a funeral. The news had spread from the Li family, to the West Market, to the ward: there was a letter from Guangzheng; the Patriarchate had consented; a bishop was coming. The old believers sat in the hall, some wiping their eyes, some asking the person beside them when the bishop would arrive, and the person beside them said they didn't know; the letter said waiting for a ship.
 
-Jingfu stood beside Lingbao. Lingbao recited the words of consecration, very slowly, word by word, and at the end reached for the bread. Jingfu's left hand held the foot of the glass bowl, and the bowl did not move.
+Jingfu stood beside Lingbao. Lingbao recited the words of consecration, very slowly, and at the end reached for the bread. Jingfu's left hand held the foot of the glass bowl, and the bowl did not move.
 
 ---
 
@@ -212,4 +210,4 @@ Note: In the third year of Dahe (829) Nanzhao took Chengdu and carried off craft
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -178,7 +178,7 @@ His uncle by marriage, the carpenter of the ward who whittled crosses to sell—
 
 Rijin took it and put it in his breast.
 
-When the first month was over, early in the second, more Jiang-Huai merchants came to the West Market and said the platform at Sizhou had been shut down. Commissioner Li of Zhexi had submitted a report: since last winter Sizhou had hung up notices inviting people to be tonsured, and among the common people of Jiang-Huai, where a household had three adult men it always made one shave his head, to evade the royal labour service. He had examined at the Suanshan ferry those crossing the river for Sizhou, a hundred-odd a day, and on questioning, only fourteen were novices of long standing; the rest were common people of Suzhou and Changzhou. He said too that at the platform in Sizhou, everyone who went paid two strings of cash, was given a certificate and went straight back, with no other rite; if it were not forbidden, by the time of the Son of Heaven's birthday the lands south of Jiang-Huai would lose six hundred thousand able-bodied men. The report went up, and that same day an edict came down ordering Xuzhou to shut the platform.
+When the first month was over, early in the second, more Jiang-Huai merchants came to the West Market and said the platform at Sizhou had been shut down. The merchants said Commissioner Li of Zhexi had been stopping people at the Suanshan ferry—a hundred-odd a day crossing the river for Sizhou—and on questioning, hardly any were real novices; they were all common people who paid two thousand cash, took a certificate and went home. The report went up, and that same day an edict came down.
 
 When Mother Kang heard, she did not sleep for three days. Rijin had left at the end of the twelfth month; reckoning the days, he would reach Sizhou in the first month. When the platform was shut, the merchants couldn't say exactly—some said the end of the first month, some the beginning of the second. Whether Rijin had made it in time, no one knew.
 
@@ -218,4 +218,4 @@ Note: In the winter of the fourth year of Changqing (824), Wang Zhixing, militar
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -6,11 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the first month of the fifth year of Kaicheng, the Son of Heaven died.
+The Son of Heaven died in the first month of the fifth year of Kaicheng; people in the city said he had died of vexation. The eunuchs set up his younger brother, the Prince of Ying; the city hung white, and the wine shops of the West Market shut their doors a month. By the old custom recorded in Samaan's ledger, the monastery recited the scriptures once in the hall for the late emperor; it recited the psalms, and did not recite the Son of Heaven's name.
 
-People in the city said the Son of Heaven had died of vexation. After the year of the Sweet Dew he could not decide one thing in the palace; the eunuchs set up whom they pleased. The Son of Heaven sat in his hall like a piece of wood, sat five years, sat until he fell ill, was ill a winter, and in the first month was gone. The eunuchs set up the Son of Heaven's younger brother, the Prince of Ying. The Prince of Ying took the throne, the city hung white, the wards were forbidden feasting and music, and the wine shops of the West Market shut their doors a month. By the old custom recorded in Samaan's ledger, the monastery recited the scriptures once in the hall for the late emperor: when a Son of Heaven dies, the monastery recites scripture—the psalms—and does not recite the Son of Heaven's name.
-
-That year twenty-three stood at the morning. In the twelfth month two old believers had died: one an old man who ran a vinegar works at the east end of the ward, one the old woman of the last of the seven households back from the south of the city. When she died she had a string of knots gripped in her hand, brought back from the south of the city, told for forty years until the knots shone. Jingfu laid the string in her coffin, and it was buried with her.
+In the twelfth month two old believers had died: one an old man who ran a vinegar works at the east end of the ward, one the old woman of the last of the seven households back from the south of the city. When she died she had a string of knots gripped in her hand, brought back from the south of the city, told for forty years until the knots shone. Jingfu laid the string in her coffin, and it was buried with her.
 
 ---
 
@@ -28,11 +26,11 @@ He told his sister first. That night he came to Lingbao's house with a leg of mu
 
 He Qi set Liu'er down and drank a mouthful of wine.
 
-"Sister, you don't go out; you don't know. The Tang in Chang'an look at *hu* with different eyes. When I was small Pa took me walking in the West Market; when the Tang saw a *hu* merchant they called him *hu*-sir, and when they'd haggled over a price they'd slap him on the shoulder. Now when the Tang in the West Market see a *hu*, they say nothing, but there's something in their eyes," he said. "These years the Uighurs trading in Chang'an, relying on the Uighur khagan being nephew and uncle to the Son of Heaven, have swaggered through the West Market—owe Tang people money and don't pay, beat Tang people and don't pay for it—and the Metropolitan Prefecture can't do anything. The Tang hate the Uighurs, and hate them till they can't tell Uighurs from Sogdians, or Sogdians from other *hu*; anyone with a high nose and deep eyes, they hate. Last autumn a Tang cake-seller at the south end of the West Market quarrelled with a Uighur merchant over money and had his arm broken by the Uighur, and that same evening the Tang of the West Market surrounded the Uighur warehouse and smashed half a street. It wasn't only Uighurs they smashed; Sogdian shops got smashed too. Our shop had a hole knocked in its door planks. I wasn't there; the two lads braced it with the gate bar and didn't let them break in."
+"Sister, you don't go out; you don't know. The Tang in Chang'an look at *hu* with different eyes. Now when the Tang in the West Market see a *hu*, they say nothing, but there's something in their eyes," he said. "The Uighurs, relying on their khagan being nephew and uncle to the Son of Heaven, swagger through the West Market. The Tang hate the Uighurs, and hate them till anyone with a high nose and deep eyes, they hate. Last autumn the Tang of the West Market smashed the Uighur warehouses, and Sogdian shops got smashed too; our door planks had a hole knocked in them."
 
 He Siniang said nothing.
 
-"And that's a small thing," said He Qi. "This time in Liangzhou I heard the Uighur country's in turmoil. Last winter there was a great snow and more than half the cattle and sheep froze to death, and the khagan and his chief minister fought; the minister killed the khagan and set up another, and some of the tribes ran south and some ran west. With the Uighurs in turmoil, the Uighurs in Chang'an will have it harder still. If the khagan can't control his own tribes, whether the Son of Heaven still acknowledges this uncle-and-nephew business is hard to say. And when the Uighurs fall, the Tang of Chang'an, who've hated the Uighurs for decades, won't hate only Uighurs." He lowered his voice. "The new Son of Heaven's only been on the throne a month, and already it's said in the city that when he was Prince of Ying he loved the Daoist arts and kept company with Daoists in his residence. The Daoists are mortal enemies of the Buddhist monks, and they won't necessarily be any kinder to *hu* temples. Sister, that monastery of yours, that Great Worthy of yours—from now on their days won't be easy."
+"And that's a small thing," said He Qi. "This time in Liangzhou I heard the Uighur country's in turmoil: the khagan's been killed by his chief minister, and the tribes have scattered. When the Uighurs fall, the Tang of Chang'an won't hate only Uighurs." He lowered his voice. "When the new Son of Heaven was Prince of Ying he loved the Daoist arts. Sister, that monastery of yours—from now on its days won't be easy."
 
 He looked at his sister.
 
@@ -68,7 +66,7 @@ The shop was sold in the third month. On the day the Wangs came to take it over,
 
 That day Jingfu was picking over rice in the back courtyard. He Qi crouched to help him pick, and picking, began to speak.
 
-"Director, what I said to my sister that night—the Director has probably heard. There's no future for *hu* in Chang'an," he said. "I dare say this to the Director because the Director is a *hu*'s son too. The Director's Pa was a man of An, Sesame Cake of the Shence Army, who died in Huaixi. The Director was born in Chang'an, grew up in Chang'an, speaks Tang better than the Tang. But let the Director go walking in the West Market, and what the Tang look at is the Director's eyes and nose; the Director's Tang, they don't hear."
+"Director, what I said to my sister that night—the Director has probably heard. There's no future for *hu* in Chang'an," he said. "I dare say this to the Director because the Director is a *hu*'s son too. The Director's Pa was a man of An, a *hu* soldier of the Shence Army, who died in Huaixi. The Director was born in Chang'an, grew up in Chang'an, speaks Tang better than the Tang. But let the Director go walking in the West Market, and what the Tang look at is the Director's eyes and nose; the Director's Tang, they don't hear."
 
 "I know," said Jingfu. "When I was small, people in the ward street shouted *hu* brat at me. The ones who shouted came later to draw gruel at the shed, and when they drew it they called me Your Reverence."
 
@@ -118,7 +116,7 @@ He Siniang walked Lingbao back on her arm, and in the gate passage Lingbao asked
 
 ---
 
-That autumn, news from the west came into the city of Chang'an every so often. First it was said that a great Uighur general who had a feud with the khagan had brought in the Kirghiz. The Kirghiz were a tribe very far to the north, tall, red-haired, green-eyed; a hundred thousand horsemen of them broke into the Uighur royal tent, killed the khagan, and burned the city. What that city was called, few in Chang'an could say; they knew only that it was north of the desert, on the steppe, and the Uighurs had lived there nearly a hundred years. Later it was said the Uighurs had scattered, into several branches: one ran west, to the Anxi and Beiting country; one ran south, to Tiande and Zhenwu, to beg a mouthful of food beneath the walls of the Tang frontier towns.
+That autumn, news from the west came into Chang'an every so often: a hundred thousand Kirghiz horsemen had broken into the Uighur royal tent, killed the khagan, and burned the city; the Uighurs had scattered into several branches, one running west to Anxi and Beiting, one running south, to beg a mouthful of food beneath the walls of the frontier towns of Tiande and Zhenwu.
 
 Of the Uighur warehouses in the West Market, several closed in those months. Some said the owners had gone north overnight to find their own tribes; some said the owners didn't dare go, and hid in their warehouses without going out, while outside the gates Tang young men stood all day long, peering in. These were all rumours; they reached the Yining Ward, the ward talked of them once, and then talked no more.
 
@@ -136,4 +134,4 @@ Note: In the first month of the fifth year of Kaicheng (840) Wenzong died, and t
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

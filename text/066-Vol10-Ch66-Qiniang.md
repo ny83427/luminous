@@ -6,11 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-Early in the spring of the fourth year of Dahe, twenty-nine stood at the morning.
-
 The winter after they came back from Luoyang, two more went. One was the old felt-maker at the west end of the ward, who lay down at night and did not get up in the morning. One was Old He of the He family, He Siniang's Pa, seventy-eight, who fell behind the shop in the twelfth month and lay ten-odd days; before he died he had his daughter help him up and sat facing east, and sitting there, his head dropped. Old He was buried outside the Kaiyuan Gate; Jingfu wrote the stake. He Siniang stood on one side of the grave and her brother He Qi on the other, a pit between them, and as the earth was filled in, He Qi shovelled a spadeful and glanced at his sister.
 
-The first event of that year at the monastery was the marriage of Qiniang of the Mi family.
+In the fourth year of Dahe, the first event at the monastery was the marriage of Qiniang of the Mi family.
 
 The Mis were old believers of the monastery, of Mi Jifen's line. Mi Jifen's elder son had been a general in the Shence Army and had been dead a good many years; the grandson was in the Shence Army too, in his forties, risen to aide-de-camp, and Qiniang was this aide-de-camp's youngest daughter, seventeen. Siyuan was her great-uncle. As a little girl she had run about the monastery after Siyuan; at four or five, when Siyuan pushed the cart for the dead out of the city, she wanted to go along, and when Siyuan wouldn't let her she sat on the shafts and wouldn't get off. When she was a little bigger Siyuan taught her the Syriac letters. She learned for half a year, knew seven or eight, and then wouldn't learn any more; she said the letters looked like crawling insects. She sang the hymn in Tang well, her voice bright; *In the highest heavens, deep reverence and praise*—at the offering once in seven she would raise it, and the women of the ward would follow, and wherever she sang, the voices of the hall went after her. On the days the gruel pots were opened she stood by the pot handing out bowls, and the old women drawing gruel all called her the Mi family's little miss.
 
@@ -278,4 +276,4 @@ Note: Mi Jifen's elder son Mi Guojin was a general of the Shence Army and his se
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

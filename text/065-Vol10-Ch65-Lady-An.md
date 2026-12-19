@@ -10,7 +10,7 @@ The letter from Luoyang came early in the first month of the third year of Dahe,
 
 Qingsu's mother, the Venerable Lady An, had been buried east of the city of Luoyang in the Yuanhe years, and before her grave stood a pillar with scripture carved on it and crosses carved on it. Now the ground had been flooded, and the grave had to be moved to a newly bought burial ground south of the city; the day was fixed for the sixteenth of the second month, and the pillar was to be moved with it and set up again. Only three old monks were left at the monastery in Luoyang: Xuanying was eighty and his legs could not walk; the Great Worthy of the Nine Grades, Zhitong, was ill; the Great Worthy of Deportment, Xuanqing, could not conduct it alone. Could Chang'an send someone to preside over the rite of this reburial?
 
-That year thirty-one stood at the morning. Since the Baoli years some had gone and some had died; two more old monks had passed away, and two more of the ten who had left had come back to fill their places. There were still twenty names on the monk register, and the one kept for one who is to come was still empty.
+Since the Baoli years some had gone and some had died; two more old monks had passed away, and two more of the ten who had left had come back to fill their places. There were still twenty names on the monk register, and the one kept for one who is to come was still empty.
 
 When Lingbao had read the letter, he handed both sheets to Jingfu.
 
@@ -152,4 +152,4 @@ Note: The Luoyang sutra pillar of the *Scripture of the Luminous Teaching of Daq
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

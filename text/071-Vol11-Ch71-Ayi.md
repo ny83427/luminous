@@ -6,13 +6,13 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the second year of Huichang, the Uighurs began fighting in the north.
+The Uighurs began fighting in the north in the second year of Huichang.
 
 The branch that had come south had been camped more than a year outside the walls of the Tiande garrison. The Son of Heaven had given them grain and given them cloth and silk, but would not give them a city or land. Their khagan said the Son of Heaven was his uncle; the Son of Heaven said, first send the princess back. Envoys went to and fro for a year, and no conclusion came of it. That autumn the Uighurs went raiding south—raided Yunzhou, raided Shuozhou, raided as far as north of Taiyuan; it was rumoured in the city that the Uighurs had carried off several thousand people from the frontier and several tens of thousands of cattle and sheep. The Son of Heaven issued an edict ordering the troops of Hedong, Zhenwu and Tiande to attack them.
 
 For the Uighurs in the city of Chang'an that year was harder than any year. Of the Uighur warehouses left in the West Market, some shut their doors, and some were sealed by men sent from the Metropolitan Prefecture, who said that since the Uighur khagan had violated the frontier, the Uighurs in the capital must all be entered in a register and await disposition. People in the ward said the Uighurs' Manichaean temple had been sealed too; its Manichaean teachers were not allowed out, and soldiers of the Jinwu Guard stood at its gate.
 
-That year nineteen stood at the morning. An Yan had been ill all winter. He was seventy-one, and the foot that had lost half a toe to the cold swelled so that he couldn't get a shoe on. He had himself helped there, stood by the gallery pillar until it was light, and had himself helped back.
+An Yan had been ill all winter. He was seventy-one, and the foot that had lost half a toe to the cold swelled so that he couldn't get a shoe on. He had himself helped there, stood by the gallery pillar until it was light, and had himself helped back.
 
 "Uncle An Yan, don't come any more," said Jingfu.
 
@@ -48,19 +48,7 @@ But the voices in the street were different. Before, in the streets of the West 
 
 "That one was gone ten-odd years ago."
 
-They came along the North Street. A few young Tang men were crouched at the side of the street watching a cockfight. Lingbao walked slowly, one hand on He Siniang's arm and one hand feeling out ahead. The young men saw him, and one stood up, came over, and stood in front of him, looking at his face. Lingbao could not see; he felt only that someone was in front of him, and stopped. The young man leaned close to look at his eyes, to look at his nose.
-
-"You're a Uighur."
-
-"No."
-
-"Then what are you?"
-
-Lingbao stood there. "I'm from the Daqin Monastery in the Yining Ward."
-
-"The Daqin Monastery—a *hu* temple. The *hu* in a *hu* temple are the same nest as the Uighur *hu*." With that the young man spat in Lingbao's face.
-
-The spittle landed on Lingbao's left cheek and hung in his beard. He Siniang cried out and moved forward, and Lingbao's hand pressed down on her arm. The young men laughed and crouched back down to watch the cockfight. Lingbao raised his hand and wiped the spittle from his face with his sleeve, wiped it twice, and wiped it clean.
+On the North Street a few young Tang men were crouched watching a cockfight. One of them came over, leaned close to look at Lingbao's eyes and nose, and asked whether he was a Uighur. Lingbao said he was from the Daqin Monastery in the Yining Ward. The young man said the *hu* in a *hu* temple were the same nest as the Uighur *hu*, spat in his face, and went back to watching the cockfight. Lingbao wiped his face clean with his sleeve.
 
 "Come. Let's go and buy the medicine."
 
@@ -202,4 +190,4 @@ Note: In the second year of Huichang (842) the Uighur khagan Ögä raided Yunzho
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

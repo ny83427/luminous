@@ -192,14 +192,6 @@ The man outside the gate did not leave. He stood until the second watch and shif
 
 She picked up the bowl of cooled water and moved it to the end of the stove ledge nearest the door, a little closer to the gate.
 
-Later she told Lingbao about that night.
-
-"I wanted to open the gate. But I had to wait for him to knock himself," said Mother Kang. "When he left in his day, it was he who wanted to go. I pawned my silver hairpin for him, saw him to the West Market, watched him board the barge—that was my saying yes. Now that he's come back, I can't open the gate for him. He shut the gate himself; he has to knock it open himself."
-
-"That night, you just sat like that?"
-
-"I sat and counted, again and again—counted how many times he coughed, counted how many times he shifted his feet. I thought: if he knocks, I'll open. If he doesn't knock, and sits till daylight and goes, I won't blame him."
-
 Rijin did not knock. He sat all night leaning against the gate plank.
 
 Toward dawn there were stirrings in the ward street. The people of the few believing households at the south end of the ward had got up and were going to the monastery; their footsteps passed the gate, one went by, another went by. Mother Kang heard the man outside the gate stand up; stand up, and not leave, but go on standing.
@@ -240,4 +232,4 @@ Note: From the first of the fourth month of the fifth year of Huichang (845) a d
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

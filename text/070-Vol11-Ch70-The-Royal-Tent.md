@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the autumn of the fifth year of Kaicheng it was rumoured in the city that the Son of Heaven had summoned Daoists into the palace.
+It was rumoured in the city that the Son of Heaven had summoned Daoists into the palace; this was in the autumn of the fifth year of Kaicheng.
 
 It was said a Daoist named Zhao Guizhen, who had been in the palace once before in Jingzong's reign and been driven out after Jingzong died, had been invited back by the new Son of Heaven—he and his band of eighty-odd—all summoned into the palace to hold a Golden Register rite in the Three Halls, and the Son of Heaven himself went to receive the registers of the Law. When the people of the West Market spoke of it their eyebrows danced: what Zhao Guizhen looked like, how much he ate at a meal, that he did not kneel when he saw the Son of Heaven; that he told the Son of Heaven the Buddha was a *hu* god of the west, that the monks in the Buddhist monasteries ate the Tang's rice and wore the Tang's cloth and paid no tax and did no service, and the money of all the realm had been eaten by monks.
 
@@ -196,4 +196,4 @@ Note: In the autumn of the fifth year of Kaicheng (840) Wuzong summoned the Daoi
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

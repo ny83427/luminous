@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the spring of the fourth year of Huichang a prophecy went round the city.
+A prophecy went round the city; it was the spring of the fourth year of Huichang.
 
 It was said to be what the Daoists in the palace had told the Son of Heaven: "*The eighteen sons of Li—before their glorious fortune is spent, a Son of Heaven in black robes will rule the state.*"
 
@@ -24,7 +24,7 @@ The monastery's robes were black. Since Elder Alopen's time they had been black.
 
 ---
 
-That year twenty stood at the morning. At the beginning of spring An Yan died.
+At the beginning of spring that year, An Yan died.
 
 He died in the first month. In the last days before he died he still had himself helped to stand the morning; on the last day he did not come. When the morning broke up Jingfu went to see him. He was lying on his sleeping place in the west wing with his eyes open, covered with an old outer robe whose collar was worn through. It was Jingjing's robe.
 
@@ -286,4 +286,4 @@ Note: In the fourth year of Huichang (844) the Daoists put forward the prophecy 
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
