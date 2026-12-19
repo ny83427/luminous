@@ -68,7 +68,7 @@ Kang Da stood in the doorway, the whip still in his hand. "Shave your head?"
 
 "Once your head's shaved, what are you?"
 
-"I'm still me," said Rijin. "A certificate's a certificate, and a man's a man. With my head shaved I'll still believe in Aluohe just the same; only the government's register will say I'm a monk, so the labour service won't fall on me, and Pa's back won't have to go and haul stone in the palace again."
+"I'm still me," said Rijin. "A certificate's a certificate, and a man's a man. With my head shaved I'll still believe in Alaha just the same; only the government's register will say I'm a monk, so the labour service won't fall on me, and Pa's back won't have to go and haul stone in the palace again."
 
 "You wear their clothes and live in their temple—who will you believe in then?" Kang Da's voice rose. "Why did our family come back from the south of the city? What did your Ma come back for?"
 
@@ -104,7 +104,7 @@ Jingfu spoke first of the south of the city. "Those ten-odd years your Ma was in
 
 "I know. Ma's told me."
 
-Jingfu spoke of Aluohe too, of the One who all his life never dodged anything—when they came to seize him he let them seize him; when they came to nail him he let them nail him. Rijin listened with his head down and did not answer back.
+Jingfu spoke of Alaha too, of the One who all his life never dodged anything—when they came to seize him he let them seize him; when they came to nail him he let them nail him. Rijin listened with his head down and did not answer back.
 
 "Rijin, being shaved and taking the precepts isn't just hanging a name somewhere and being done," said Jingfu. "At Sizhou the monks on the platform will make you kneel, make you bow, make you recite their scriptures. When you come back with the certificate, you won't be on Chang'an's monk register; you'll have to live in a Buddhist monastery. Once you're living there, every morning you'll have to go up to the hall, bow to the Buddha's image, eat their vegetarian meals, keep their precepts. A year or two—will you still remember who you are?"
 
@@ -116,7 +116,7 @@ He stopped, looked at Jingfu, and said, "Isn't there still a place empty at the 
 
 Jingfu had not expected him to ask that.
 
-"I've heard," said Rijin. "Three years ago Brother Guangzheng and the others, ten of them, left the monastery, and the register reported twenty. The quota's twenty-one; one is empty, and Uncle Lingbao wrote in the accounts *kept for one who is to come*. Since then, when one of the old ones died, one of those who went out came back—the elder Shi brother came back, the younger Shi brother came back—and that one has stayed empty all along. Director, I'm the one who is to come. I won't go to Sizhou; I'll enter the monastery. Add my name to the register, and I'm a monk of the Daqin Monastery. Monks of the Daqin Monastery don't do labour service either. I'd still be in the Yining Ward, still in Aluohe's monastery, and Pa wouldn't have to cry."
+"I've heard," said Rijin. "Three years ago Brother Guangzheng and the others, ten of them, left the monastery, and the register reported twenty. The quota's twenty-one; one is empty, and Uncle Lingbao wrote in the accounts *kept for one who is to come*. Since then, when one of the old ones died, one of those who went out came back—the elder Shi brother came back, the younger Shi brother came back—and that one has stayed empty all along. Director, I'm the one who is to come. I won't go to Sizhou; I'll enter the monastery. Add my name to the register, and I'm a monk of the Daqin Monastery. Monks of the Daqin Monastery don't do labour service either. I'd still be in the Yining Ward, still in Alaha's monastery, and Pa wouldn't have to cry."
 
 The sound of stirring ashes at the mouth of the stove stopped. Mother Kang turned round and looked at Jingfu, the tongs still in her hand.
 
@@ -132,7 +132,7 @@ Jingfu gave no answer that day. He went back to the monastery, into the little r
 
 "I didn't ask."
 
-"Go and ask him. If he's willing, I'll give up the place too; who the one to come is, Aluohe knows and I don't. If he isn't willing—what he wants is only that certificate—then it isn't a question of the place at all."
+"Go and ask him. If he's willing, I'll give up the place too; who the one to come is, Alaha knows and I don't. If he isn't willing—what he wants is only that certificate—then it isn't a question of the place at all."
 
 The next day Jingfu went to the Kangs' again and asked. Rijin kept his head down and pinched his fingers, pinched those of his left hand and then those of his right.
 
@@ -194,7 +194,7 @@ That day the morning had just broken up, and Jingfu, standing at the monastery g
 
 "Where will you live from now on?"
 
-"The certificate's for a monastery in Sizhou; the monasteries of Chang'an won't take me. I've found a little hermitage in the south of the city, just west of the Qujiang Pool, not far from the straw sheds where Baaluo's people lived in their day. There's an old monk in the hermitage, past seventy, hard of hearing. I carry water for him, split wood, sweep the yard, and he gives me a bed. The county came once to ask about labour service. I took out the certificate, the clerk looked at it, and he left." He lowered his head. "In the hermitage I have to go up to the hall every morning too, and bow to the Buddha. The old monk recites scripture and I move my mouth along with him; what it is, I don't know. What I recite in my heart is Aluohe."
+"The certificate's for a monastery in Sizhou; the monasteries of Chang'an won't take me. I've found a little hermitage in the south of the city, just west of the Qujiang Pool, not far from the straw sheds where Baaluo's people lived in their day. There's an old monk in the hermitage, past seventy, hard of hearing. I carry water for him, split wood, sweep the yard, and he gives me a bed. The county came once to ask about labour service. I took out the certificate, the clerk looked at it, and he left." He lowered his head. "In the hermitage I have to go up to the hall every morning too, and bow to the Buddha. The old monk recites scripture and I move my mouth along with him; what it is, I don't know. What I recite in my heart is Alaha."
 
 "Have you been home?"
 

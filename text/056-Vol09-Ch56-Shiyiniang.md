@@ -14,7 +14,7 @@ Granny He had been dead more than twenty years. In her day she had waited under 
 
 Jingjing said he would, and asked him: "Do you still remember the word your granny used to say?"
 
-He Jingzong thought and said, "I remember. *Aluohe*. Granny said she'd said it forty years, and what she had in her heart was just old Grandfather Heaven all the same." When he had said it he was the first to laugh, and Jingjing laughed too.
+He Jingzong thought and said, "I remember. *Alaha*. Granny said she'd said it forty years, and what she had in her heart was just old Grandfather Heaven all the same." When he had said it he was the first to laugh, and Jingjing laughed too.
 
 When He Jingzong had gone, Samaan came in, turned the ledger to the page of the register of names, and asked how this one should be entered.
 

@@ -182,7 +182,7 @@ He pushed his small book across to Matthew.
 
 "Below this line—I ask you to write it in."
 
-Matthew took up the brush, dipped it in ink, and wrote on that empty line, very slowly. Elijah, watching beside him, read it out word by word: "*In the year of the Greeks one thousand one hundred and forty-four, Enoch Guangzheng, having been ordained deacon, waiting for a ship, died at Basra, buried outside the city of Basra.*" When Elijah had read it he borrowed the brush from Matthew and at the end of the line added, small, in Tang characters: *about the sixth or seventh year of Dahe.*
+Matthew took up the brush, dipped it in ink, and wrote on that empty line, very slowly. Elijah, watching beside him, read it out as it went: "*In the year of the Greeks one thousand one hundred and forty-four, Enoch Guangzheng, having been ordained deacon, waiting for a ship, died at Basra, buried outside the city of Basra.*" When Elijah had read it he borrowed the brush from Matthew and at the end of the line added, small, in Tang characters: *about the sixth or seventh year of Dahe.*
 
 ---
 
@@ -450,4 +450,4 @@ Note: Merv (modern Mary in Turkmenistan) was the seat of the Metropolitan of Khu
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

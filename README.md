@@ -29,7 +29,7 @@ LUMINOUS — three books, twelve volumes, eighty-six chapters.
 
 - Prologue: Unearthed
 - **Book One: ALAHA** (the book of Yisi, 755–765): Vol. 1 Guo Ziyi · Vol. 2 Li Guangbi · Vol. 3 The Pamir Road · Vol. 4 Xiangji Temple · Vol. 5 Chang'an · Vol. 6 The Shuofang Army
-- **Book Two: MESSIAH** (the book of Jingjing, 765–818): Vol. 7 A-Lian · Vol. 8 The Daqin Monastery · Vol. 9 The Translation Hall
+- **Book Two: MESSIAH** (the book of Jingjing, 765–818): Vol. 7 Water and Lamp · Vol. 8 The Daqin Monastery · Vol. 9 The Translation Hall
 - **Book Three: WIND** (the book of the believers, 818–850): Vol. 10 Morning Praises · Vol. 11 Huichang · Vol. 12 Jade Gate
 - Epilogue: The Steppe
 - Appendices 1–16 · Afterword

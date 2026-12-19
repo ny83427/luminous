@@ -30,7 +30,7 @@ Elijah laughed, and Lingbao laughed in his pannier too.
 
 "No," said Matthew. "The register records it: twenty-four men, and when they went out of the gate, what was in their hands were walking staves. Only when they reached the Tang lands did they shod them with iron."
 
-Salang asked no more. Matthew looked at him and said something more, and Elijah rendered it sentence by sentence.
+Salang asked no more. Matthew looked at him and said something more, and Elijah put it into Tang speech.
 
 "The Patriarchate has shed blood too. That was nearly a hundred years ago, when the Patriarchate was still in the old courtyard at Ctesiphon; I heard it from the old deacons," said Matthew. "That year there was a struggle for the patriarch's throne, and the losing house hired an assassin, who stole by night into the archdeacon's room. The Great Worthy's uncle, the archdeacon Shapur, blocked the blow with his right arm and killed the assassin with his left hand; the right arm could not be saved. After that the Patriarchate set itself a rule: at night brothers keep the gate, and no knives in the courtyard. When it moved to Baghdad, the rule moved with it. Now the caliph has set it all over again."
 
@@ -116,7 +116,7 @@ Elijah took Lingbao's hand where it rested on the edge of the pannier and squeez
 
 ---
 
-They reached Balkh in the sixth month of that year. Fahd was waiting outside the west gate of the city; he said every evening he had come to stand a while at the city gate, and had stood a month. Lingbao looked at him from the sheepskin pannier and saw a broad shape with a grizzled beard.
+Fahd was waiting for them outside the west gate of Balkh; that was in the sixth month. He said every evening he had come to stand a while at the city gate, and had stood a month. Lingbao looked at him from the sheepskin pannier and saw a broad shape with a grizzled beard.
 
 "Fahd, your beard's gone half white."
 
@@ -178,7 +178,7 @@ He passed Nishapur again. On the little hill outside the city the wisp of smoke 
 
 He reached Baghdad in the spring of the next year. He went into the quarter of the Romans and from far off saw a knot of people round the gate of the Patriarchate's courtyard. Coming closer, they were a few government men, one with a rope, one with an armful of wooden stakes, measuring along the courtyard wall section by section, and at each section driving a stake into the ground. Matthew stood at the gate talking with a man in an official's robe, a roll of documents in his hands, talking very urgently. The young gatekeeper stood inside the threshold, his beard grown full, his face white.
 
-Salang learned only later that the caliph's order of the year before last had one more article: of the houses of those not of the Arabs' faith, one in ten was to be taken and made into a prayer hall of the Arabs. The government men had come to measure the Patriarchate's courtyard.
+Matthew turned, saw him, and said in Syriac: "The caliph's order of the year before last: of the houses of those not of the Arabs' faith, one in ten is to be taken and made into a prayer hall of theirs. They've come to measure the courtyard."
 
 That day he did not ask. He set down the bundle on his back, went to the courtyard gate, and stood outside the threshold, beside Matthew, his two feet apart, as wide as the door frame. In his hand was only that wooden staff, its head without iron. He did not raise it; he planted it on the ground.
 
@@ -218,4 +218,4 @@ Note: In 850 al-Mutawakkil ordered the *dhimmi* to wear honey-coloured garments,
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

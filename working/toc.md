@@ -29,7 +29,7 @@
 | 四 | 香积寺 | Xiangji Temple |
 | 五 | 长安 | Chang'an |
 | 六 | 朔方军 | The Shuofang Army |
-| 七 | 阿莲 | A-Lian |
+| 七 | 水与灯 | Water and Lamp（原卷名《阿莲》A-Lian，2026-12 改） |
 | 八 | 大秦寺 | The Daqin Monastery |
 | 九 | 译场 | The Translation Hall |
 | 十 | 晨课 | Morning Praises |
@@ -77,11 +77,11 @@
 | 034 | 浑释之 | Hun Shizhi | |
 | 035 | 仆固怀恩 | Pugu Huai'en | |
 | 036 | 单骑 | A Single Rider | |
-| 037 | 水与灯 | Water and Lamp | |
-| 038 | 译经 | Translating the Scriptures | |
-| 039 | 重逢 | Reunion | |
-| 040 | 来书 | The Letter Comes | |
-| 041 | 婚礼 | The Wedding | |
+| 037 | 马尔大 | Martha | 2026-12 新章，取代《水与灯》（卷名改用此名） |
+| 038 | 施洗录 | The Baptismal Register | 原名《译经》Translating the Scriptures，2026-12 改 |
+| 039 | 阿莲 | A-Lian | 2026-12 新章，取代《重逢》Reunion |
+| 040 | 约之子 | Son of the Covenant | 2026-12 新章，取代《来书》The Letter Comes；附注 *bnay qyāmā* 作 Sons of the Covenant |
+| 041 | 百合花 | The Lily | 2026-12 新章，取代《婚礼》The Wedding |
 | 042 | 约南 | Yonan | |
 | 043 | 纳尔赛 | Narsai | |
 | 044 | 僧宁恕 | Hnanisho | |

@@ -64,7 +64,7 @@ The Meng daughter put her hand over her mouth and sobbed aloud. The Meng son lun
 
 Jingjing came over from the front and said to the Meng son, "Let me look at the slips."
 
-He took them and looked at them one by one. The Tang characters were Auntie Meng's name, written very properly, over and over; of the Syriac, some was her name too, and some was a short line or two that no one in the hall but a few old elders could read. In the corner of every slip a month was noted in Syriac, an old habit Gabriel had kept all his life. Jingjing turned the slips one by one, and the months ran on year after year, for eight years. On the last few slips the Syriac was the same line each time: *Aluohe, have mercy on the two of us.*
+He took them and looked at them one by one. The Tang characters were Auntie Meng's name, written very properly, over and over; of the Syriac, some was her name too, and some was a short line or two that no one in the hall but a few old elders could read. In the corner of every slip a month was noted in Syriac, an old habit Gabriel had kept all his life. Jingjing turned the slips one by one, and the months ran on year after year, for eight years. On the last few slips the Syriac was the same line each time: *Alaha, have mercy on the two of us.*
 
 At the last slip his hand stopped. He stood a while, squared the slips, put them back in the box, closed the lid, and handed it to the Meng daughter.
 
@@ -76,7 +76,7 @@ The Meng son looked at him a good while and said, "You're all in it together." H
 
 That night Jingjing went to the side courtyard.
 
-Gabriel had not lit the lamp; he sat in the dark. Jingjing stood at the door, and after a long time spoke one line in Syriac: "Aluohe, have mercy on the two of us."
+Gabriel had not lit the lamp; he sat in the dark. Jingjing stood at the door, and after a long time spoke one line in Syriac: "Alaha, have mercy on the two of us."
 
 Gabriel's whole body sagged at once. He covered his face and wept aloud, wept until he could not get his breath, and the sound squeezed out of that ruined voice was like wind leaking in through a torn window paper.
 
@@ -162,7 +162,7 @@ He looked at Jingjing.
 
 Jingjing sat with both hands flat on the table and did not move at all.
 
-"The prophet had more to say after that," said Sabrisho. "He said: because by this deed thou hast given great occasion to the enemies of Aluohe to blaspheme, the sword shall never depart from thine house. The king confessed, and Aluohe forgave him, but that sentence was not taken back; in his house, generation after generation, they saw the sword." He took his hands from the edge of the table and tucked them back into his sleeves.
+"The prophet had more to say after that," said Sabrisho. "He said: because by this deed thou hast given great occasion to the enemies of Alaha to blaspheme, the sword shall never depart from thine house. The king confessed, and Alaha forgave him, but that sentence was not taken back; in his house, generation after generation, they saw the sword." He took his hands from the edge of the table and tucked them back into his sleeves.
 
 When he had said it he turned and went out, without waiting for Jingjing to answer. Jingjing listened to his footsteps going away along the gallery; at the gate of the side courtyard they stopped a moment, then went on, into his own room. A door sounded once.
 
@@ -270,7 +270,7 @@ David said nothing more.
 
 On the third day after he arrived, in the little room where business was discussed, before Lingbao, Siyuan, Sabrisho and a few others, he told Jingjing his conditions. He spoke very slowly, as if he had thought it all through long since on the ship.
 
-"The patriarch sent me first to lay on hands, and second to see the monastery in Chang'an. What the Patriarchate has heard these years is that the monastery in Chang'an gives way to the Tang, gives way too much: in the hall they sing Tang songs, in the scriptures they write the words of Buddhists and Daoists, on the stele they venerate the Son of Heaven. The stele I'm not concerned with; the stele was approved by my predecessor's patriarch. The songs in the hall and the words in the scriptures I am concerned with. Before the laying on of hands, the hymn in Tang is to stop in the hall, and everything is to be sung in Syriac. The Tang scriptures in the scripture room, wherever they borrow another house's words, are all to be changed back to transliteration: Aluohe is Aluohe, Mishihe is Mishihe; Heavenly Worthy, non-action, wondrous being—not one is to remain. If these two things are done, I'll lay on hands. If they can't be done, I'll live in the side courtyard and wait."
+"The patriarch sent me first to lay on hands, and second to see the monastery in Chang'an. What the Patriarchate has heard these years is that the monastery in Chang'an gives way to the Tang, gives way too much: in the hall they sing Tang songs, in the scriptures they write the words of Buddhists and Daoists, on the stele they venerate the Son of Heaven. The stele I'm not concerned with; the stele was approved by my predecessor's patriarch. The songs in the hall and the words in the scriptures I am concerned with. Before the laying on of hands, the hymn in Tang is to stop in the hall, and everything is to be sung in Syriac. The Tang scriptures in the scripture room, wherever they borrow another house's words, are all to be changed back to transliteration: Alaha is Alaha, Mishihe is Mishihe; Heavenly Worthy, non-action, wondrous being—not one is to remain. If these two things are done, I'll lay on hands. If they can't be done, I'll live in the side courtyard and wait."
 
 Sabrisho, listening, had his beard jutting up and down. Lingbao looked at Jingjing.
 

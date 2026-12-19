@@ -36,7 +36,7 @@ The headman turned to Jingfu and looked at his black robe, at his face. Ayi tran
 
 "What teaching are you?"
 
-"The teaching of Daqin. I believe in Aluohe, I believe in Mishihe."
+"The teaching of Daqin. I believe in Alaha, I believe in Mishihe."
 
 The headman said a few words to the men beside him, and the men beside him all looked at Jingfu, and their faces were not pleasant. Ayi lowered her head and didn't translate.
 
@@ -68,7 +68,7 @@ Ayi dug in the snow a whole morning, found it, brought it back and boiled it, bo
 
 In Jingfu's bundle there was still a piece of ginger brought from Xizhou, dried out, shrunk to a little lump, hard as stone. Liu'er found it, scraped a little powder off with a knife, and put it in the pot of root water to boil with it; what came out was bitter and hot both. Jingfu drank it for three days, and the fever broke.
 
-The day he came to, he saw a little light leaking in through the smoke hole at the top of the tent, white—snow light. Liu'er was asleep, sprawled beside him, still holding the knife she had scraped the ginger with. He lay looking at that bit of light and thought of his master. His master had feared cold water all his life and drunk ginger broth all his life; he had never feared cold water and had hardly ever drunk ginger broth. Now he had drunk it.
+The day he came to, he saw a little light leaking in through the smoke hole at the top of the tent, white—snow light. Liu'er was asleep, sprawled beside him, still holding the knife she had scraped the ginger with. He lay looking at that bit of light. His master had feared cold water all his life and drunk ginger broth all his life; he had never feared cold water and had hardly ever drunk ginger broth. Now he had drunk it.
 
 The days he was ill, an old man from a neighbouring tribe wintering in the same valley came every day and stood a while at the tent door, didn't come in, stood a while and left.
 
@@ -82,13 +82,9 @@ At the start of the first month, Jingfu first kept the three days of the Nineveh
 
 "The Lord had pity on them and didn't destroy it."
 
-He took out of his bundle the old wooden board from Xizhou. On the front were the characters he had written, the last of them *part*. The back Elijah had carved: on the morning of their parting, Elijah had borrowed a little knife from the old deacon of the monastery north of the city and squatted by the well curb carving for a whole hour, and when he had finished gave it to him.
+He took out of his bundle the old wooden board from Xizhou and turned it over. On the back were the days of the Lord's rising that Elijah had carved on the morning they parted, line after line, and the first line was: *Third year of Dazhong, third month, eighteenth.* From the twenty-ninth of the first month to the eighteenth of the third was fifty days, and that was the great fast.
 
-"Director, for the next few years, I've worked out the day of the Lord's rising by the Church's reckoning, and the months and days in the Tang calendar are all here," Elijah had said. "Once you're on the steppe there'll be no one to check the days with you—look at this."
-
-The back of the board was line after line, and the first line was: *Third year of Dazhong, third month, eighteenth.* From the twenty-ninth of the first month to the eighteenth of the third was fifty days, and that was the great fast.
-
-In the great fast of the Church one eats no meat, no eggs, touches no milk, eats only once a day, and only after the sun has passed west. In Chang'an, during the great fast, the monastery ate bread, beans, pickled greens, millet gruel, and not a drop of mutton fat went into the pot. On the steppe flour was hard to come by and there were no greens; in winter there was only meat and the curd dried in autumn. Jingfu thought about it all night, and the next day told Ayi he would keep it.
+In the great fast of the Church one touches no meat, no eggs, no milk, and eats only once a day. On the steppe flour was hard to come by and there were no greens; in winter there was only meat and the curd dried in autumn. Jingfu thought about it all night, and the next day told Ayi he would keep it.
 
 "Director, you can't keep it on the steppe," said Ayi. "If you keep it, what will you eat?"
 
@@ -122,7 +118,7 @@ He drank the bowl of camel's milk. From that day on, every evening, what Liu'er 
 
 ---
 
-Old Sa came in the second month. The snow was half melted; the river in the valley had broken up, and the ice went floating down in pieces and struck the stones, cracking. Old Sa came leading his grandson, a boy of ten or so who hid behind him. Old Sa was past sixty, his face dark, his beard white. He stood at the door of Jingfu's tent and said a great string of things in Uighur, and Ayi translated them beside him one sentence at a time.
+Old Sa came in the second month. The snow was half melted; the river in the valley had broken up, and the ice went floating down in pieces and struck the stones, cracking. Old Sa came leading his grandson, a boy of ten or so who hid behind him. Old Sa was past sixty, his face dark, his beard white. He stood at the door of Jingfu's tent and said a great string of things in Uighur, and Ayi translated them beside him.
 
 "My family believes in Daqin. It was my great-grandfather's generation that came to believe, through the Sogdian merchants. Later the tribe's headmen and the rich families all went over to Mani, and my family didn't," said Old Sa. "In my family's tent hangs a cross. Every seventh day the family kneels under the cross and chants the scriptures, in the Syriac the Sogdian merchants taught, not understanding a word, just chanting by the sound—chanting for four generations." Jingfu listened.
 
@@ -182,7 +178,7 @@ That noon, in Old Sa's tent, Jingfu led them through their first great feast. Th
 
 They chanted to a certain place and stopped. The people in the tent knelt, chanting no more, and waited.
 
-Jingfu knew where that was. It was the place of the offering of the bread. Kneeling among those people, he thought of the hall in Chang'an, of the glass bowl, of Uncle Lingbao's hands shaking, of his own left hand holding the foot of the bowl, and the bowl not moving.
+Jingfu knew where that was. It was the place of the offering of the bread. He knelt among those people. The hall in Chang'an, the glass bowl, Uncle Lingbao's shaking hands, his own left hand holding the foot of the bowl: one by one they were all before his eyes.
 
 He didn't go on at once. He began to speak right there at the stopping place, and Ayi translated beside him one sentence at a time. "Friends, for four generations your families have chanted to here and stopped, knelt, and waited. Today let me tell you: the people of Mishihe once stopped at a place like this too." Old Sa raised his head.
 
@@ -196,7 +192,7 @@ When Ayi came to the word *light*, her voice stopped a moment before she went on
 
 "The monastery in Chang'an has been pulled down, my master's stele is buried in the earth. Uncle Lingbao has gone west, alive or dead I don't know. Your families have chanted four generations, stopped here, with no bread, and still knelt and waited," he said. "What's buried in the earth, the Lord can see. What's stopped, the Lord remembers."
 
-From inside his robe he took a piece of bread. Liu'er had baked it that morning, from the last little bag of flour Old Sa's family had hidden away, traded last autumn from merchants come from Xizhou; it wasn't well baked, and one side was scorched. He held the bread in his hands, and Ayi translated beside him one sentence at a time.
+From inside his robe he took a piece of bread. Liu'er had baked it that morning, from the last little bag of flour Old Sa's family had hidden away, traded last autumn from merchants come from Xizhou; it wasn't well baked, and one side was scorched. He held the bread in his hands, and Ayi translated beside him.
 
 "I've never had hands laid on me; I'm not even a deacon. I can't bless the bread," he said. "This bread hasn't been blessed. It's food, Liu'er baked it this morning, and one side is scorched."
 
@@ -256,7 +252,7 @@ He had heard that in Old Sa's tent people of the neighbouring tribe and people o
 
 Jingfu stood up. "I'm talking about Chang'an. In Chang'an there is a monastery, and in the monastery a stele, and today is the day the stele went into the ground, and I'm telling how it was buried. It's the truth I'm telling; if the headman wants to hear, I'll tell it again," he said. "The headman said, don't chant it in the tribe. This tent is Old Sa's family's, and Old Sa is of the neighbouring tribe. But I know that sitting in this tent today are people of the headman's tribe—Ayi is, her great-aunt is too. I won't deny it. If the headman says this counts as in the tribe, I accept it. I won't come again. If the headman wants to drive me out, I'll go."
 
-Ayi translated it across one sentence at a time. The headman listened and said nothing.
+Ayi translated it across. The headman listened and said nothing.
 
 Ayi's great-aunt, sitting by the door, spoke then. She spoke very slowly, and the headman listened with his head bowed.
 
@@ -292,4 +288,4 @@ Note: After the westward migration of the Uighurs in the mid-ninth century, the 
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

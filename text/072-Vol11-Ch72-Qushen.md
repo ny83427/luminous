@@ -100,7 +100,7 @@ He raised his head.
 
 "Director, from now on, when we worship under the tree, does it count as worship?"
 
-"It counts," said Jingfu. "Aluohe doesn't live in a house. The house is torn down; Aluohe is still there. When you kneel under the tree, you're worshipping. I'll come at the end of the month."
+"It counts," said Jingfu. "Alaha doesn't live in a house. The house is torn down; Alaha is still there. When you kneel under the tree, you're worshipping. I'll come at the end of the month."
 
 The young man stood up and asked again, "From now on, will there be Chang'an monasteries torn down too?"
 
@@ -134,7 +134,7 @@ The two of them turned their heads.
 
 She stood at the door on her bamboo stick.
 
-"You ask me, and I say take it. In my day I carried the bread home wanting my child to live. Those people in Zhouzhi want the bread so they'll know for themselves they're still of Aluohe's household. The two aren't the same. If Master Jing were here, he'd see too that the two aren't the same."
+"You ask me, and I say take it. In my day I carried the bread home wanting my child to live. Those people in Zhouzhi want the bread so they'll know for themselves they're still of Alaha's household. The two aren't the same. If Master Jing were here, he'd see too that the two aren't the same."
 
 Lingbao reached out for the glass bowl on the table, felt its rim, felt it all round.
 

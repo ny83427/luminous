@@ -108,7 +108,7 @@ Baaluo's feet did not move. "Read on."
 
 The monk read it to the end. Baaluo asked, "On this stele, where is the Lord's name?"
 
-The monk pointed it out to him—Aluohe, Mishihe—a few places in all.
+The monk pointed it out to him—Alaha, Mishihe—a few places in all.
 
 "The Son of Heaven's names—how many places?"
 

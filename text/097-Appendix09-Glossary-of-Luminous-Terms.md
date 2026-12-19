@@ -235,25 +235,7 @@ Wenli Union:
 
 > 以利亞謂眾曰、執巴力之先知、毋使一人逸、遂執之、以利亞曳至基順溪、殺之於彼、
 
-### Chapter 37, *Water and Lamp*
-
-The text's "someone keeping watch in the night, waiting for daybreak" echoes Psalm 130:6.
-
-KJV:
-
-> My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning.
-
-Luminous parallel: none. The *Zunjing* lists the *Book of the Holy King Duohui*, the Psalms, but no translation survives.
-
-Wenli Union:
-
-> 我心待主、切於守夜者之待旦、誠切於守夜者之待旦兮、
-
-Delegates':
-
-> 我惟主是望、較彼眾人、守夜不寢、坐以待旦者、尤甚尤切兮。
-
-### Chapter 38, *Translating the Scriptures*
+### Chapter 38, *The Baptismal Register*
 
 KJV (John 3:8):
 
@@ -277,7 +259,7 @@ This chapter also shows Jingjing settling on the line 慈父明子淨風王, "th
 >
 > (Hard to seek, beyond compare, the true and constant: the merciful Father, the Bright Son, the Pure Wind King.)
 
-### Chapter 40, *The Letter*; Chapter 44, *Hnanisho*
+### Chapter 40, *Son of the Covenant*; Chapter 44, *Hnanisho*
 
 KJV (Ps. 103:14):
 
@@ -424,4 +406,4 @@ Markings as in Appendices 6–8: [Web] checked against a public online text whil
 
 ---
 
-**Version** v0.1 (translated and adapted from Chinese v0.2)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译初稿
+**Version** v0.1 (translated and adapted from Chinese v0.2)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译初稿

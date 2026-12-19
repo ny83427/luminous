@@ -76,7 +76,7 @@ Half a month later the assistant came again. "The palace wants the monastery to 
 
 "The scripture room is sealed. I can't get in," said Jingjing. "If you want to see, Assistant, please take off the seals, and I'll bring them out to you roll by roll."
 
-The assistant had the seals taken off. Jingjing carried the scriptures out roll by roll, spread them on the long table in the courtyard, turned to every page, and pointed to the little dots beside the characters. "Everything with a dot is a borrowed word—borrowed from the Buddhists, from the Daoists, from the Confucians. I've been putting dots thirty years, and not missed one. What has no dot is our own word: Aluohe, Mishihe, the Luminous Honoured One, the Three-in-One, the Pure Wind—these words are not in Lord Lao's scriptures. I've never said a borrowed word was our own. When I've borrowed, I've recorded that it was borrowed. Borrowing words isn't stealing. A thief doesn't put dots."
+The assistant had the seals taken off. Jingjing carried the scriptures out roll by roll, spread them on the long table in the courtyard, turned to every page, and pointed to the little dots beside the characters. "Everything with a dot is a borrowed word—borrowed from the Buddhists, from the Daoists, from the Confucians. I've been putting dots thirty years, and not missed one. What has no dot is our own word: Alaha, Mishihe, the Luminous Honoured One, the Three-in-One, the Pure Wind—these words are not in Lord Lao's scriptures. I've never said a borrowed word was our own. When I've borrowed, I've recorded that it was borrowed. Borrowing words isn't stealing. A thief doesn't put dots."
 
 The assistant held the roll of the *Sutra of Profound Peace and Joy*, looked at the eleven little dots on that page, and turned the pages over one by one, and at last raised his head and asked, "These dots of yours—what are they for?"
 
@@ -90,7 +90,7 @@ Only after the scripture room was unsealed did Lingbao tell him that a few days 
 
 The night the scripture room was unsealed, the two brothers quarrelled for the first time, there in the scripture room.
 
-"Brother, this time we've dodged it, but it'll come again," said Lingbao. "That Daoist is still in the palace. It didn't come off this year; he'll speak again next year. From today, borrowed words—let's not borrow them any more. Aluohe, write Aluohe; *wuwei*, don't write *wuwei*, write the sound. If the Tang can't understand it, they can't understand it. At least those who can't understand it won't say we stole Lord Lao's things."
+"Brother, this time we've dodged it, but it'll come again," said Lingbao. "That Daoist is still in the palace. It didn't come off this year; he'll speak again next year. From today, borrowed words—let's not borrow them any more. Alaha, write Alaha; *wuwei*, don't write *wuwei*, write the sound. If the Tang can't understand it, they can't understand it. At least those who can't understand it won't say we stole Lord Lao's things."
 
 "The scriptures speak to those who have come in at the gate," said Jingjing. "Those who've come in at the gate have someone to teach them; they can read even transliteration. But those outside the gate read once in their lives, and if they can't understand one word, they'll never come in at the gate all their lives."
 

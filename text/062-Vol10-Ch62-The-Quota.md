@@ -170,7 +170,7 @@ Guangzheng said, "I'm going back to the Buzheng Ward to live with my ma. She's o
 
 "And the Twice-a-Year Tax? The labour service?"
 
-"We're young. When labour service falls to us we'll go—repair the walls, dredge the canals—and come back and come to the morning just the same," said Guangzheng. "We've talked it over. Whether our names are in the register or not, Aluohe knows us."
+"We're young. When labour service falls to us we'll go—repair the walls, dredge the canals—and come back and come to the morning just the same," said Guangzheng. "We've talked it over. Whether our names are in the register or not, Alaha knows us."
 
 Lingbao had been standing to one side all along. When he had finished, Lingbao only asked: "Twenty reported on the register leaves one empty. Have you worked out who the empty one is kept for?"
 

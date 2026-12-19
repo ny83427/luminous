@@ -70,7 +70,7 @@ But of all the fathers in China, not one had yet seen the stele with his own eye
 
 A monk of the temple led him to the rear courtyard. The stele stood beneath a newly built little pavilion, tall and broad, its bluish-black face glowing darkly in the pavilion's shade. Zeng Dezhao stopped before the stele and looked first at the lotus cross in the peak of its head. In Europe he had seen a great many crosses—on church roofs, on altars, hanging on friars' breasts—and not one sitting on a lotus.
 
-Then he read the inscription. His Chinese he had learned in Nanjing and Hangzhou; the classics and histories were still hard going for him, and parallel prose like this was harder still; each sentence he had to read two or three times. When he read *the true Lord without beginning, Aluohe*, his lips began to move, following the characters on the stele, murmuring in Latin; when he read *the Triune Wonder*, his voice sank; when he read *a virgin bore the Holy One in Daqin*, he raised his hand and made the sign of the cross on his breast.
+Then he read the inscription. His Chinese he had learned in Nanjing and Hangzhou; the classics and histories were still hard going for him, and parallel prose like this was harder still; each sentence he had to read two or three times. When he read *the true Lord without beginning, Alaha*, his lips began to move, following the characters on the stele, murmuring in Latin; when he read *the Triune Wonder*, his voice sank; when he read *a virgin bore the Holy One in Daqin*, he raised his hand and made the sign of the cross on his breast.
 
 The monk who had led him there watched him a good while beside him, and asked: "What scripture is the gentleman reciting?"
 

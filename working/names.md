@@ -348,3 +348,27 @@
 | 长安坊名 | 拼音不加 Ward（图上），正文加 the … Ward | 图七；东市、西市作 East Market、West Market；禁苑 Forbidden Park；宫城（太极宫）Palace City (Taiji Palace)；乐游原 Leyou Plateau。 |
 | 《唐两京城坊考》/ 《唐代交通图考》/ 《中国历史地图集》 | Xu Song, *Tang liangjing chengfang kao* / Yan Gengwang, *Tangdai jiaotong tukao* / Tan Qixiang, *Zhongguo lishi dituji* | 附录十二至十四。 |
 | 三维附录用语 | 寺门 Gate、礼拜殿 Hall of worship、前院碑 Stele、经房 Scripture room、药房 Pharmacy、诊治处 Sickroom、后院住处 Living quarters、灶房 Kitchen、槐树与井 Tree and well、坊街粥棚 Gruel shed、后院劳作 Back courtyard | 附录十四场景按钮用短名，正文表格用全名（the gate, the scripture room …）。 |
+
+## 2026-12 第二次同步（中文第四轮修订，bf6c7df → 79a6c1d）新增
+
+| 中文 | 英文 | 说明 |
+|---|---|---|
+| 第七卷　水与灯 | Volume Seven　Water and Lamp | 原卷名《阿莲》A-Lian。 |
+| 马尔大 | Martha | 第 37 章章名（《路加福音》10:41 “Martha, Martha”）。 |
+| 施洗录 | the register of baptisms；章名 The Baptismal Register | 第 38 章。 |
+| 约之子 | Son of the Covenant（章名）；*bnay qyāmā*, the Sons of the Covenant（附注） | 第 40 章。 |
+| 百合花 / 苏撒那 | The Lily（章名）/ Susanna | 第 41 章；“苏撒那就是百合”。 |
+| 孟大娘 | Auntie Meng | 第 54、56、59、61 章（加百列一线）；其子女 the Meng son / the Meng daughter；第 61 章名单末字作 *Meng*。 |
+| 曹二 | Cao Two | 第 41 章。 |
+| 以撒（末罗人，送信执事） | Isaac | 第 40、42 章；与第 46 章缚喝少年依撒格 Isaac 同名，是两个人。 |
+| 襄州 / 樊城 / 汝州 / 南阳 / 新安 | Xiangzhou / Fancheng / Ruzhou / Nanyang / Xin'an | 第 39 章。襄州与相州（Xiangzhou）拼音相同，正文语境可分。 |
+| 占婆 | Champa | 第 40 章。 |
+| 阿弗拉哈特《论证》 | Aphrahat, *Demonstrations* | 第 40 章附注。 |
+| 软弱 | *ruanruo*, weakness | 第 40 章沙盘。 |
+| 《下女夫词》/《苏撒拿传》 | *Xia nüfu ci* / *History of Susanna* | 第 41 章。 |
+| 怀远坊 | the Huaiyuan Ward | 第 54、59 章。 |
+| 荐饼布 | the cloths for the offering bread | 第 59 章。 |
+| 史家的新妇 | the Shi family's young wife | 第 56、59 章。 |
+| 多惠圣王经 | *Scripture of the Holy King Duohui* | 第 37 章（即诗篇）。 |
+| 十、莲（约南学的两个字） | *shi*, ten (the cross) / *lian*, lotus | 第 13、15 章；原为“莲花十字”四字。 |
+| 阿罗诃 | Alaha（全书统一） | 第 55–86 章与序章原有 Aluohe 已统一改为 Alaha；附录十一讨论汉字音时保留 *Aluohe*。 |

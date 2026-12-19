@@ -124,7 +124,7 @@ He Qi crouched there wringing that robe, wringing it until the water had all dri
 
 It was the next day that Jingfu told everyone he was going north. "Ayi wants to go north to find her mother's people. She's fourteen; she can't go alone. I'll take her," he said. "The Bureau of Receptions' list says I'm a man of An, to be sent back to my own country. My own country is An, and I won't go there. There's no one in An I know. On the steppe to the north there are Uighurs and other tribes; perhaps there are some who believe in Daqin, perhaps there aren't. I'll go and see."
 
-The old deacon past seventy, listening beside him, said, "Among the Uighurs who went north there are indeed some who believe in Daqin. When I was young I saw them at Beiting—a few households, crosses hung in their tents, who came to believe through the Sogdian merchants. At the offering once in seven they recite in their tents, in Syriac, not understanding one sentence, just reciting by the sound, and have recited decades. I asked them what they were reciting, and they said it was Aluohe's words."
+The old deacon past seventy, listening beside him, said, "Among the Uighurs who went north there are indeed some who believe in Daqin. When I was young I saw them at Beiting—a few households, crosses hung in their tents, who came to believe through the Sogdian merchants. At the offering once in seven they recite in their tents, in Syriac, not understanding one sentence, just reciting by the sound, and have recited decades. I asked them what they were reciting, and they said it was Alaha's words."
 
 Elijah spoke first. "Director, come west with us. When you reach the Patriarchate and see the patriarch, the patriarch will lay hands on you—make you deacon, then priest—and then you can consecrate the bread. Then come back from the Patriarchate, back to Xizhou, back to the steppe; when you come back, there'll be bread in your hands," he said. "Guangzheng went like that in his day. Guangzheng went and didn't come back. You'll go, and come back."
 
@@ -152,7 +152,7 @@ That night only Lingbao and Jingfu were left in the hall. Lingbao sat on the fol
 
 "I can stand the morning, recite the scripture, speak the things the Master spoke of. I can tell them that Chang'an once had a monastery, the monastery had a stele, and what was written on the stele."
 
-"And when you've told it?" said Lingbao. "You tell it ten years, tell it twenty years, you die—and what do they have in their hands? A string of knots, a few lines of Syriac recited crooked, an empty place. Fu'er, without the laying on of hands, without bread, without the Patriarchate, without rules—inside two generations what they recite won't be Aluohe's words any more."
+"And when you've told it?" said Lingbao. "You tell it ten years, tell it twenty years, you die—and what do they have in their hands? A string of knots, a few lines of Syriac recited crooked, an empty place. Fu'er, without the laying on of hands, without bread, without the Patriarchate, without rules—inside two generations what they recite won't be Alaha's words any more."
 
 "Then how does Uncle Lingbao say I should go?"
 

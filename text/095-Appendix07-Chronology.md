@@ -44,8 +44,8 @@ Years are given AD first, with the reign period in its own column; reign periods
 | 767 | 2nd year of Dali | | | Lingbao born, baptismal name Adam (Book Two, Ch. 38) |
 | 768–769 | 3rd–4th years of Dali | | | Jingjing travels to Lingzhou and Luoyang, settling the registers of believers circuit by circuit (Book Two, Ch. 39) |
 | 773 | 8th year of Dali | Ḥnanīšōʿ II (the stele's "Ningshu") becomes patriarch | | |
-| 775 | 10th year of Dali | The patriarch's seat moves from Ctesiphon to Baghdad (year to be checked; most accounts assign it to Timothy I, c. 780) | | Yonan and A-Lian meet again (Book Two, Chs. 39, 40) |
-| 776 | 11th year of Dali | | | Hnanisho writes back releasing Yonan from his vow (Book Two, Ch. 40); sixth month, Yonan and A-Lian marry, and three days later Narsai, helping him, lets him fall to his death (Book Two, Chs. 41–43) |
+| 775 | 10th year of Dali | The patriarch's seat moves from Ctesiphon to Baghdad (year to be checked; most accounts assign it to Timothy I, c. 780) | | Learning who he is, Jingjing goes to Luoyang and Xiangzhou and finds A-Lian; Yonan and A-Lian meet again in the autumn of the 2nd year of Dali (Book Two, Ch. 39); in the 3rd year of Dali Yonan asks to be released from his vow, and both letters are lost; in the 10th year of Dali Jingjing writes again (Ch. 40) |
+| 776 | 11th year of Dali | | | Hnanisho writes back releasing Yonan from his vow (Book Two, Ch. 40); sixth month, Yonan and A-Lian marry, and forty days later (early in the eighth month) Narsai, helping him, lets him fall to his death (Book Two, Chs. 41–43) |
 | 777–778 | 12th–13th years of Dali | | | Hnanisho grants Jingjing the title "father of the people of Sinistan" and Yisi the standing of chorepiscopus, and permits the carving of a stone (Book Two, Ch. 44) |
 | 779 | 14th year of Dali | | Fifth month, Daizong dies; Dezong takes the throne | |
 | 780 | 1st year of Jianzhong | Hnanisho II dies; Timothy I elected by manoeuvre, his opponents unreconciled | The Two Taxes introduced | Hnanisho dies and Timothy succeeds (Book Two, Ch. 44); Jingjing proposes a stele; A-Lian dies (Book Two, Ch. 45); the draft from Alopen's notebook (Book Two, Ch. 46); the text settled (Book Two, Ch. 47); Yan Zhenqing recommends Lü Xiuyan to write it (Book Two, Ch. 48) |
@@ -150,4 +150,4 @@ Note: each item is marked with the nature of the source, to make checking easier
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.2 (translated from Chinese v0.3)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

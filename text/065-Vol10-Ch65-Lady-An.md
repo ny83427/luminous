@@ -38,7 +38,7 @@ Xuanying's hand stopped.
 
 He drew a breath.
 
-"Old Jacob died that winter. Elder Yonan recited the scripture at his bedside, and when he'd finished went alone to the well to wash his hands, washed them three times. Jingjing and I stood in the gallery watching, and neither of us dared go over," he said. "That winter Jingjing told me, the scriptures must be translated into words the Tang can listen to, and then the Tang will be willing to listen; once the Tang have listened, they'll know Aluohe isn't the god of the *hu* alone."
+"Old Jacob died that winter. Elder Yonan recited the scripture at his bedside, and when he'd finished went alone to the well to wash his hands, washed them three times. Jingjing and I stood in the gallery watching, and neither of us dared go over," he said. "That winter Jingjing told me, the scriptures must be translated into words the Tang can listen to, and then the Tang will be willing to listen; once the Tang have listened, they'll know Alaha isn't the god of the *hu* alone."
 
 He coughed several times. Jingfu brought him water; he drank a mouthful and took hold of Jingfu's hand again. "That scripture of your Master's is carved in stone. Go and look."
 
@@ -102,7 +102,7 @@ The reburial was on the sixteenth of the second month, before it was light.
 
 Those who came were Jingfu, Joseph and Qingsu; Qingsu's cousin Shaocheng, and his uncle on his mother's side, An Shaolian; a sworn uncle of Qingsu's, an unassigned officer in the Left Longwu Army of the capital, who had taken leave and hurried from Chang'an, a man in his forties in an army robe, no sword at his waist, bringing two soldiers to help carry; and the family servant who kept the grave, Chang'er, past fifty, who had built a straw hut at the edge of the hollow and kept watch fifteen years. Chang'er went down into the pit alone first and loosened the earth round the four corners of the coffin. Xuanqing came hurrying from the city, past seventy, on a donkey; at the grave he got down from the donkey, steadied himself, and took from his breast a cloth bundle. In the bundle were a piece of bread and a small flask of wine, which he had made ready at the monastery the night before.
 
-Before the coffin was raised, Joseph recited the scripture in Syriac, the passage that says man comes from the dust and returns to the dust, but Aluohe does not forget those in the dust. He recited a sentence, and Jingfu said it in Tang for Qingsu, Shaocheng, An Shaolian and the others. The officer stood at the back with his hands hanging. He was not a believer; halfway through he bowed his head.
+Before the coffin was raised, Joseph recited the scripture in Syriac, the passage that says man comes from the dust and returns to the dust, but Alaha does not forget those in the dust. He recited a sentence, and Jingfu said it in Tang for Qingsu, Shaocheng, An Shaolian and the others. The officer stood at the back with his hands hanging. He was not a believer; halfway through he bowed his head.
 
 Xuanqing blessed the bread, broke it, and gave each believer present a small piece. Chang'er climbed out of the pit with both hands covered in mud, and Xuanqing laid the bread in his palm.
 
