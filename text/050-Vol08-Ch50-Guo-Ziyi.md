@@ -6,9 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-At the beginning of the third month of the second year of Jianzhong, two months after the stele was raised, a carriage came from the Guo mansion to fetch Yisi.
-
-It was the same old servant who had come leading a donkey in the first month. This time he drove a small carriage with blue curtains, a Guo mansion lantern hanging from the shaft. He bowed at the monastery gate.
+A carriage came from the Guo mansion to fetch Yisi, and it was the same old servant who had come leading a donkey in the first month. It was the beginning of the third month of the second year of Jianzhong; the stele had been up barely two months. This time the old servant drove a small carriage with blue curtains, a Guo mansion lantern hanging from the shaft. He bowed at the monastery gate.
 
 "His Lordship hasn't been well since the first month," he said. "First it was a cough, then his legs swelled, up to the knees, and at night he couldn't lie flat and had to sleep sitting up. The mansion has been through four physicians, and the palace sent someone from the Palace Medical Service to look at him as well. He's taken a bellyful of medicine, and the cough hasn't stopped and the swelling hasn't gone down. A few days ago, in idle talk in the mansion, someone brought up that time at Mingsha in the first year of Yongtai, when the Great Virtue Yi went to treat Pugu Huai'en. His Lordship heard it, and after a night, in the morning, he sent me to ask you."
 
@@ -82,11 +80,11 @@ He rested a moment, picked up his tea, drank a mouthful, and set it down.
 
 Yisi said nothing.
 
-"That year in the hall Luo Fengxian said that in the Shuofang army, it seems, they're all one family. I remember those words to this day," said Guo Ziyi. "Now my eight sons and seven sons-in-law are all at court. Ai is an imperial son-in-law; Princess Shengping is the late emperor's daughter. The grandsons are growing up one after another; next year three of them are due for appointment by inheritance. The year the present emperor took the throne he took all my troops back and gave me the title of Venerable Father. Venerable Father, Venerable Father—it sounds fine to others. I know what it is. It's to keep me sitting at home. The higher the seat, the less I can move."
+"That year in the hall Luo Fengxian said that in the Shuofang army, it seems, they're all one family. I remember those words to this day," said Guo Ziyi. "Now my eight sons and seven sons-in-law are all at court, and next year three of my grandsons are due for appointment by inheritance. The present emperor gave me the title of Venerable Father. Venerable Father, Venerable Father—the higher the seat, the less I can move."
 
 He coughed a few times. A concubine came up to pat his back; he waved her away.
 
-"I cough once, and hundreds of souls below me tremble three times. I say one word at court, and I have to think about it three days first. A *hu* monk goes in and out of my mansion gate, and the palace knows it the next day. And knowing it, they'll wonder whether Guo Ziyi is one family with the *hu*, wonder whether his sons and grandsons are one family with the *hu*. I'm eighty-five; they won't be wondering about me many more years. I'm afraid of their wondering about my sons and grandsons, and afraid of their wondering about your monastery. So I keep the mansion gate open and let them look, let them see I've hidden nothing in my house. And you I don't send for, so that they won't see."
+"A *hu* monk goes in and out of my mansion gate, and the palace knows it the next day. I'm eighty-five; they won't be wondering about me many more years. I'm afraid of their wondering about my sons and grandsons, and afraid of their wondering about your monastery. So you I don't send for."
 
 He looked at Yisi.
 
@@ -208,7 +206,7 @@ Hou Siyuan, listening beside them, turned his head away.
 
 The procession took well over an hour to pass: banners, pennons, carriages, horses, a band of monks in front and a band of Daoists behind, drums and pipes playing all the way, the Guo sons and grandsons in hemp, one after another, a long line of them. When the hearse came by, the people on both sides of the street went down on their knees in a mass. The old soldiers did not kneel. They stood straight, folded their hands, and bowed together. Yisi folded his hands too, and bowed.
 
-Bowed, he looked at the ground. On the ground were the ruts of the wheels that had rolled past, line after line, very deep. He thought of Old Duan, of Hun Shizhi, of Du De, of Li Guangbi, of the men below the walls of Changshan whose names he could not call. Lord Guo had once told him that he remembered every one of those men.
+Bowed, he looked at the ground. On the ground were the ruts of the wheels that had rolled past, line after line, very deep. How many men had died along that road. Lord Guo had once told him that he remembered every one of those men.
 
 That day, back at the monastery, he took the bronze basin out of its cloth, drew a basin of well water, and washed it inside and out, once, and again. When it was washed he dried it with a dry cloth, wrapped it in the cloth, opened the cupboard and set it at the very back, behind Du De's chipped bowl, and shut the cupboard door.
 
@@ -220,4 +218,4 @@ Note: Guo Ziyi's mansion was in the Qinren Ward and took up a quarter of the war
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

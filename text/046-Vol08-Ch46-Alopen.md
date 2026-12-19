@@ -140,7 +140,7 @@ That page of scripture was copied out fair by the clerks that same evening.
 
 ---
 
-Jingjing remembered how, years before, Shiyiniang had been reading that old scripture under the lamp, and came to the name *Yishu*—*yi*, to move; *shu*, a rat—and burst out laughing, and asked whose rat this was, moving house. He had taken it then for people a hundred-odd years ago writing down the sound any old way, who did not know what *shu* meant in Tang. So the writer had known. He was a collator of the Imperial Library. He knew the character, and did not know the man.
+Years before, Shiyiniang had been reading that old scripture under the lamp, and came to the name *Yishu*—*yi*, to move; *shu*, a rat—and burst out laughing, and asked whose rat this was, moving house. He had taken it then for people a hundred-odd years ago writing down the sound any old way, who did not know what *shu* meant in Tang. So the writer had known. He was a collator of the Imperial Library. He knew the character, and did not know the man.
 
 Only twenty-odd pages further on did the little book come back to it. By then the youth had been living in Chang'an several years and had been learning his characters from the collator. He had studied all one winter, and one day he came back and sat down in front of Alopen and for a long while said nothing. Alopen's page records:
 
@@ -150,7 +150,7 @@ At the edge of the rough paper Jingjing wrote a line of small characters: The Lo
 
 ---
 
-He remembered the time in the first month when he went to the Great Ci'en Temple to look at the steles. The Emperor Taizong's preface to the holy teaching was set in a brick niche on the south face of the ground storey of the Great Wild Goose Pagoda, the characters written by Chu Suiliang. While he stood before the niche reading it, an old monk who was sweeping came over and, leaning on his broom, chatted with him a little. The old monk said that when the Dharma Master Xuanzang translated scripture it was a whole translation hall, a roomful of people—amanuenses, verifiers of meaning, composers, polishers—and one sentence going from Sanskrit into Tang passed through seven or eight hands; but the chief translator was the Dharma Master himself, who knew both Sanskrit and Tang, so when the sentence reached the paper he knew in his heart whose it was. Jingjing asked: and if the chief translator knew only Sanskrit and not Tang? The old monk thought a moment and said, then you can only trust the amanuensis; whatever the amanuensis carries in his heart is what goes on the paper.
+In the first month he had gone once to the Great Ci'en Temple to look at the steles. The Emperor Taizong's preface to the holy teaching was set in a brick niche on the south face of the ground storey of the Great Wild Goose Pagoda, the characters written by Chu Suiliang. While he stood before the niche reading it, an old monk who was sweeping came over and, leaning on his broom, chatted with him a little. The old monk said that when the Dharma Master Xuanzang translated scripture it was a whole translation hall, a roomful of people—amanuenses, verifiers of meaning, composers, polishers—and one sentence going from Sanskrit into Tang passed through seven or eight hands; but the chief translator was the Dharma Master himself, who knew both Sanskrit and Tang, so when the sentence reached the paper he knew in his heart whose it was. Jingjing asked: and if the chief translator knew only Sanskrit and not Tang? The old monk thought a moment and said, then you can only trust the amanuensis; whatever the amanuensis carries in his heart is what goes on the paper.
 
 That day Jingjing had taken it for idle talk. Now, sitting under the lamp, he wrote on the rough paper: "His scriptures were translated in the library." When he had written it, he wrote a line of small characters beside it that he did not mean to carve: Alopen knew no Tang writing; the amanuensis was a Tang; a hundred and forty years, and only today do we write it ourselves.
 
@@ -192,7 +192,7 @@ Below that a line was left empty, and then:
 
 The next page was dated the following day: "Translated forty-one lines today."
 
-Jingjing looked at this page a long time. Ctesiphon was the old city of the Patriarchate, where the Patriarch sat. A hundred and forty years ago that city in the west had fallen, and Alopen, sitting in the Library Hall in Chang'an, had gone on the next day with his forty-one lines. Jingjing remembered the winter of the first year of Guangde, when the Tibetans entered Chang'an, and the monastery took in a hundred and forty-odd of the old and weak of the ward, and he and his Pa kept guard behind the monastery gate, listening to the hoofbeats going past outside, wave after wave. In those days, too, the people of the monastery got up at first light and boiled gruel.
+Jingjing looked at this page a long time. Ctesiphon was the old city of the Patriarchate, where the Patriarch sat. A hundred and forty years ago that city in the west had fallen, and Alopen, sitting in the Library Hall in Chang'an, had gone on the next day with his forty-one lines.
 
 ---
 
@@ -226,7 +226,7 @@ The monastery was built the following year. There was another page in the little
 
 ---
 
-Jingjing wrapped up the little book, put it back at the bottom of the box, and began copying the edict. The copy of the edict was the same sheet he had shown the registrar in the first month, yellowed and brittle. He spread it under the lamp and copied it character by character.
+Jingjing wrapped up the little book, put it back at the bottom of the box, and began copying the edict. The copy of the edict was the same sheet he had shown the registrar in the first month, yellowed and brittle. He spread it under the lamp and copied it stroke by stroke.
 
 "The Way has no constant name; the sage has no constant form. Teachings are set up to suit each place, and quietly save the multitudes."
 
@@ -318,4 +318,4 @@ Note: Alopen's personal notebook is the novel's device; the seven companions rec
 
 ---
 
-**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.9 (translated from Chinese v0.9)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

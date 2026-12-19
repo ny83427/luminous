@@ -24,7 +24,7 @@ The court was at war in Hebei and spending more than a million strings a month, 
 
 The next day Du You, the Commissioner of Public Revenue, sat in the market office and called them in one house after another to question them. When it came to Chang Three, Du You turned two pages of the accounts he had reported and said: a pawnshop like yours, eighteen hundred strings—who are you fooling? Chang Three said that was all there was. Du You had him dragged outside and beaten in the street, twenty strokes, and when it was done asked again, and Chang Three still said that was all there was. By afternoon the shops of the West Market were putting up their shutters one after another, and several thousand people surged to the gate of the Imperial City and stopped the chief minister's horse, crying out their wrongs.
 
-He came in at the monastery gate after dark, limping. Yisi was fifty-eight that year; the old wound in his right shoulder ached whenever the sky clouded over. He had Shiyiniang help him out of the side room, had Lingbao fetch the medicine powder, had Chang Three lie face down on a bench, and dressed the wounds little by little. Chang Three buried his face in his arms and said, muffled, that the medicine smelled the same as that year. Yisi asked which year. He said: the second year of Zhide, the smoked-plum water; you poured in a mouthful, I brought up a mouthful. Yisi said: you were as thin as a stick of firewood then; now there's meat on your backside, and the rod can't get through to the bone. Chang Three laughed lying there, and laughing hurt, and he sucked in his breath.
+He came in at the monastery gate after dark, limping. Yisi was fifty-seven that year; the old wound in his right shoulder ached whenever the sky clouded over. He had Shiyiniang help him out of the side room, had Lingbao fetch the medicine powder, had Chang Three lie face down on a bench, and dressed the wounds little by little. Chang Three buried his face in his arms and said, muffled, that the medicine smelled the same as that year. Yisi asked which year. He said: the second year of Zhide, the smoked-plum water; you poured in a mouthful, I brought up a mouthful. Yisi said: you were as thin as a stick of firewood then; now there's meat on your backside, and the rod can't get through to the bone. Chang Three laughed lying there, and laughing hurt, and he sucked in his breath.
 
 Jingjing had stood by the whole time. When the dressing was done, he said: "You should have come and asked first."
 
@@ -148,7 +148,7 @@ Chang Three nodded and told him to go. That night at his house he wrote the accu
 
 "No," Chang Three said. "But these fifty strings I mean to collect. If I don't collect them, they'll say I did it out of spite. If I collect them, it's a piece of business. Business I know how to do."
 
-His wife asked no more, and went out. When Chang Three had finished, he read it through from the beginning, checking it character by character, and when he had checked it, not one character was false. He folded the accusation. That camphorwood chest he did not open that night.
+His wife asked no more, and went out. When Chang Three had finished, he read it through from the beginning, checking it line by line, and when he had checked it, not one character was false. He folded the accusation. That camphorwood chest he did not open that night.
 
 ---
 
@@ -192,4 +192,4 @@ Note: The loans from the merchants in the third year of Jianzhong: with armies i
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

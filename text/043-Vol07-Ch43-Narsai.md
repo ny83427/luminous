@@ -1,4 +1,4 @@
-# Volume Seven　A-Lian
+# Volume Seven　Water and Lamp
 
 ## Chapter 43　Narsai
 
@@ -82,7 +82,7 @@ The pomegranate tree was still flowering, and the ground beneath was covered in 
 
 Samaan first folded his two hands in his sleeves, and only then spoke. "One who has been ordained and has blood on his hands, whether by design or by mistake, can no longer stand before the altar; that is an old rule handed down from Ctesiphon. Whether to cut him off must be reported to the Patriarchate; until the Patriarchate's reply comes, Chang'an can only suspend him from his office." He paused. "I've gone through the canons two nights. The canons have killing by design, killing by mistake, wounding in a fight. This time, the shove was fighting and the pull was killing by mistake; he has both. There's not one article in the canons that says what should be done."
 
-Marya said hoarsely: "People in the ward are already saying the old monk of the *hu* temple took a wife, and on the third day another old monk stabbed him to death."
+Marya said hoarsely: "People in the ward are already saying the old monk of the *hu* temple took a wife, and before two months were out another old monk stabbed him to death."
 
 "Tongues grow on other people; you can't stop them," said Sabrisho, stroking his beard. "That year when Baaluo went out of the Chunming Gate in a cangue, I argued for cutting him off; he was cut off, and the talk was not one word the less. That woman was afraid of talk for thirty years, and now her man has died in the monastery, and she isn't afraid any more. The county went to ask whether she wanted the redemption copper, and she said no. If she isn't afraid, what are we afraid of?"
 
@@ -140,7 +140,7 @@ From the front row Samaan said: "Those gathered won't have been baptized; where 
 
 Samaan was going to say something more, and Azarel pressed his sleeve once.
 
-Yisi had stood under the pomegranate tree listening the whole time. He remembered twenty-one years ago on the bank of the Yellow River, Guo Ziyi looking at him and saying: I don't want you to kill men; I want you to see the road. He took out the little knife; it was wiped clean now, the dark red picked out of the joint; he gave it to Jingjing, and Jingjing carried the knife to the middle and laid it on the long bench before Narsai, beside that bamboo stylus.
+Yisi had stood under the pomegranate tree listening the whole time. He took out the little knife; it was wiped clean now, the dark red picked out of the joint; he gave it to Jingjing, and Jingjing carried the knife to the middle and laid it on the long bench before Narsai, beside that bamboo stylus.
 
 "So be it," said Yisi.
 
@@ -158,7 +158,7 @@ Jingjing, at his small table, raised his head. Yisi, under the pomegranate tree,
 
 That afternoon Narsai pushed a small cart out of the Yining Ward, a roll of reed matting and an iron spade on it. In the evening he came back, and in the reed mat was wrapped an old beggar who had died at the foot of the wall of the Yankang Ward two days before. He buried the man at the edge of the burial ground outside the Kaiyuan Gate, separated from Yonan's grave by that small willow, in a row of its own, no cross set up; he drove in a wooden stake and wrote on it in charcoal a few Tang characters, written like two crossed spears:
 
-"Eleventh year of Dali, seventh month, second day. Below the wall of the Yankang Ward. Old man, about sixty."
+"Eleventh year of Dali, eighth month, ninth day. Below the wall of the Yankang Ward. Old man, about sixty."
 
 When he had written it he carved it over again on the stake with that knife. Charcoal would be washed off by the rain; carving would not.
 
@@ -168,11 +168,11 @@ Once Lingbao asked him: "Before, when I got a letter wrong, you made me write it
 
 "I will," said Narsai, and wrote it twenty times on the ground. It was the character *weng*, old man; the one he had buried that day was another old man.
 
-At the end of the seventh month he finished the bamboo stylus, shaving the square end flat, and had Lingbao take it to the woman who baked cakes in the West Market. A-Lian took it, ran her thumb over the flat end, went to that board at the door, and found the line Yonan had written, owes one cake, in charcoal, already rubbed faint by people's sleeves. She dipped the point of the stylus in a little ink and traced over those few letters one by one; when the ink dried, that line could never be rubbed off again. She had Lingbao thank that elder for her: the stylus was good to use; from now on she'd keep her accounts with it.
+At the end of the eighth month he finished the bamboo stylus, shaving the square end flat, and had Lingbao take it to the woman who baked cakes in the West Market. A-Lian took it, ran her thumb over the flat end, went to that board at the door, and found the line Yonan had written, owes one cake, in charcoal, already rubbed faint by people's sleeves. She dipped the point of the stylus in a little ink and traced over those few letters one by one; when the ink dried, that line could never be rubbed off again. She had Lingbao thank that elder for her: the stylus was good to use; from now on she'd keep her accounts with it.
 
 ---
 
-At the beginning of the eighth month a company of Sogdian merchants was to leave by the Kaiyuan Gate going north, and Yisi wrote to the Patriarchate.
+At the beginning of the ninth month a company of Sogdian merchants was to leave by the Kaiyuan Gate going north, and Yisi wrote to the Patriarchate.
 
 His Syriac had been taught him as a child by his brother Shapur; in thirty-odd years in Chang'an, apart from saying the offices, he had seldom set pen to it; his letters were big and clumsy, slanting right, and when he wrote one wrong he scraped the parchment thin with a knife and wrote it again. What happened that night, how the county judged, how the elders deliberated, he wrote all as it was; of the things Narsai had promised Yonan and would not tell, he wrote one line as it was too: that there were such things, and he did not know what. Yonan's two sayings at the end: the Syriac one he wrote as it was; the Tang one he spelled out by sound letter by letter, nine sounds, broken in two, two and then seven. The gathering of the dead he wrote down as proposed by the Deacon of Charity, Adam. Last he wrote one line: "What the Patriarch granted was not wrong. The wrong is in Chang'an. Chang'an is in my charge. How it is to be dealt with, I will abide by the Patriarch."
 
@@ -192,4 +192,4 @@ Note: *Tang lü shuyi*, "Mingli": "Foreigners outside the pale who offend among 
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

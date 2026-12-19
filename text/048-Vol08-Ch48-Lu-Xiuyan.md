@@ -28,11 +28,9 @@ As to the writer, Official Pei had already made inquiries.
 
 "Of those in Chang'an who could write a great stele like this, the first is Lord Xu Hao, the second Lord Yan Zhenqing," he said. "The whole realm knows the hand of either, and their rates are not what the monastery can pay. With Lord Xu there's one thing more. The Great Xingshan Temple has already engaged him to write the stele for the late Tripitaka Master Amoghavajra, with the text by Lord Yan Ying. It's to go up next year, I hear."
 
-When Yisi heard the name Amoghavajra, some old things came back to him.
+When Yisi heard the name Amoghavajra, the tea bowl in his hand stopped a moment.
 
-In the ninth month of the first year of Yongtai he had kept watch over Pugu Huai'en at Mingsha, and watched the man pass blood day after day, until at the last he pushed a bowl of smoked-plum rice water a foot away and would not drink, whatever was said, and died just before dawn. When Yisi came back to Chang'an in the eleventh month, the whole city was saying that Pugu Huai'en had been preached to death by the *Benevolent Kings Sutra* at the Zisheng and Ximing temples. That ninth month the palace had brought out the sutra newly translated by the Tripitaka Master Amoghavajra, with banners, canopies, incense and flowers, escorted it all the way into the two temples, and set up a hundred high seats. The Tibetans and the Uighurs had withdrawn in the tenth month too; of Lord Guo taking off his armour to meet the Uighurs outside Jingyang, few in the wards said anything. They said only that the sutra had driven them off. That year the Tripitaka Master Amoghavajra was given the rank of Specially Advanced and made acting Chief Minister of the Court of State Ceremonial, with the added title Great Wise and Broad Tripitaka. Yisi too was raised to Grand Master of Splendid Happiness with Gold and Purple. The patent was brought to the monastery by Lord Guo's administrative officer; he received it kneeling and put it in the box at the bottom of the scripture cupboard.
-
-Then one year at the time of the Nativity, when the palace as usual sent heavenly incense and dishes from the imperial table, Yisi went with the palace commissioner into the palace to give thanks, and waited under the gallery of a hall. The Tripitaka Master Amoghavajra came out of the hall in purple, a man past sixty with his back still straight, two disciples behind him. His mother was of Samarkand; he had come east as a boy with his uncle, and spoke Sogdian. Passing Yisi, he stopped a moment and asked in Sogdian: "That man at Mingsha—how did he die?"
+In the ninth month of the first year of Yongtai, Pugu Huai'en had died at Mingsha of the flux, with Yisi keeping watch beside him and seeing him breathe his last. When Yisi came back to Chang'an in the eleventh month, the whole city was saying that Huai'en had been preached to death by the Tripitaka Master Amoghavajra's new translation of the *Benevolent Kings Sutra*, expounded at the Zisheng and Ximing temples. Then one year at the Nativity festival, Yisi went with the palace commissioner into the palace to give thanks, and waited under the gallery of a hall. The Tripitaka Master Amoghavajra came out of the hall in purple, his back still straight. Passing Yisi, he stopped a moment and asked in Sogdian: "That man at Mingsha—how did he die?"
 
 "The flux," said Yisi.
 
@@ -48,7 +46,7 @@ Official Pei nodded. "Then that leaves only Lord Yan."
 
 ---
 
-Yan Zhenqing's calligraphy Yisi had seen. The year Lord Guo's father's family shrine was set up, the stele was composed by Yan Zhenqing and written in his own hand, and Yisi had gone into the shrine once with Lord Guo. Lord Guo stood before the stele and looked at it character by character, and when he had looked said to those beside him: "Yan Qingchen's hand is like the man. It stands." Yisi could not read all the characters, but he could see how they stood on the stone, pressed down stroke by stroke, pressed till the stone itself seemed heavier. Official Pei said that this year Yan Zhenqing was writing a stele for his own family shrine, carved full on all four faces, with the names of more than ten generations of the Yan family on it.
+Yan Zhenqing's calligraphy Yisi had seen. The year Lord Guo's father's family shrine was set up, the stele was composed by Yan Zhenqing and written in his own hand, and Yisi had gone into the shrine once with Lord Guo. Lord Guo stood before the stele and looked it over from beginning to end, and when he had looked said to those beside him: "Yan Qingchen's hand is like the man. It stands." Yisi could not read all the characters, but he could see how they stood on the stone, pressed down stroke by stroke, pressed till the stone itself seemed heavier. Official Pei said that this year Yan Zhenqing was writing a stele for his own family shrine, carved full on all four faces, with the names of more than ten generations of the Yan family on it.
 
 "A stele for Alaha," said Yisi, "if such a hand could be asked to write it, that would be good."
 
@@ -242,4 +240,4 @@ Note: The end of the stele is signed "Written by Lü Xiuyan, Gentleman for Court
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

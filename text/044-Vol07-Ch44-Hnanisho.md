@@ -1,4 +1,4 @@
-# Volume Seven　A-Lian
+# Volume Seven　Water and Lamp
 
 ## Chapter 44　Hnanisho
 
@@ -16,7 +16,7 @@ Baghdad was a new city, built by the Caliph al-Mansur, built in a circle, the wa
 
 Patriarch Hnanisho was past seventy that year, his eyes bad and his legs bad too. When he first came to live here, he once went out alone to the river, and walking and walking came to the gate of a house of prayer of the Tazi, and was courteously led back. After that he hardly went out.
 
-The letters from Chang'an Isaac brought back. Isaac had reached Chang'an in the spring of last year and stayed there half a year, and in the eighth month of the eleventh year of Dali went out of the Kaiyuan Gate with a company of Sogdian merchants going north, the two letters from Chang'an in his coat. He went by the Uighur road, past Beiting, past Suyab, over the mountains, past Balkh, past Merv, travelled more than seven months, and when he reached Baghdad he was a size thinner, his face sunburned the colour of a Chang'an sesame cake; he had learned a few dozen phrases of Tang, and learned to eat vinegared celery too, at Yisi's house. As soon as he came into the courtyard he went to see the Patriarch and handed over the oilcloth packet. The Patriarch asked him how Chang'an was; he opened his mouth, and the first thing that came out was Tang: "*Mo pa.*" Grind and crawl.
+The letters from Chang'an Isaac brought back. Isaac had reached Chang'an in the spring of last year and stayed there the better part of a year, and in the ninth month of the eleventh year of Dali went out of the Kaiyuan Gate with a company of Sogdian merchants going north, the two letters from Chang'an in his coat. He went by the Uighur road, past Beiting, past Suyab, over the mountains, past Balkh, past Merv, travelled more than six months, and when he reached Baghdad he was a size thinner, his face sunburned the colour of a Chang'an sesame cake; he had learned a few dozen phrases of Tang, and learned to eat vinegared celery too, at Yisi's house. As soon as he came into the courtyard he went to see the Patriarch and handed over the oilcloth packet. The Patriarch asked him how Chang'an was; he opened his mouth, and the first thing that came out was Tang: "*Mo pa.*" Grind and crawl.
 
 When he had said it he stood stunned himself. Elder Ishaq had taught him that, saying it was *mo pa*, "don't be afraid"; he had practised it all the way, and when he got to Baghdad it was still "grind and crawl." He wiped his mouth and went over to Syriac: "Patriarch, Priest Yisi charged me: on seeing the Patriarch, have the letters read first, and when they're read, then let me speak."
 
@@ -26,7 +26,7 @@ The letters were read to him by the secretary at the Patriarch's side. This secr
 
 The first letter was Yisi's. The letters big and clumsy, slanting right, only a few words to a line, scraped in several places, the parchment scraped thin and letting through the light. The secretary read very slowly, and at some words had to hold the letter to the window to make them out. Hnanisho sat in an old wooden chair and listened.
 
-The letter said Yonan had married, on the twenty-sixth of the sixth month; the Patriarch's letter had arrived in the second month, and Yonan had said he wanted to wait for the locust flowers. Hnanisho nodded. The letter said that on the third day after the wedding, before dawn, Yonan died, in Narsai's room at the monastery. He had gone to find Narsai, and the two of them quarrelled; Narsai shoved him, he fell backward, and Narsai reached out to pull him back, and in Narsai's hand was a pen-knife.
+The letter said Yonan had married, on the twenty-sixth of the sixth month; the Patriarch's letter had arrived in the second month, and Yonan had said he wanted to wait for the locust flowers. Hnanisho nodded. The letter said that forty days after the wedding, on a night early in the eighth month, Yonan died, in Narsai's room at the monastery. He had gone to find Narsai, and the two of them quarrelled; Narsai shoved him, he fell backward, and Narsai reached out to pull him back, and in Narsai's hand was a pen-knife.
 
 Hnanisho's head did not nod again. The secretary stopped and looked at him. Hnanisho raised his hand, and had him read on.
 
@@ -142,7 +142,7 @@ Hnanisho did not laugh, and thought over these words all night.
 
 The next day Hnanisho had the secretary find Yonan's letter, Yisi's letter, the elders' letter, and the file copy of his own reply to Yonan two years before, spread them on his knees, and had the secretary read them from the beginning, one letter and then the next. When they came to the file copy of his own reply, to the line *Alaha pitieth our weakness; for he knoweth our frame; he remembereth that we are dust*, he had him stop.
 
-He sat in the old wooden chair, his two hands resting on his knees, looking out of the window, looked a long while, and said: "I pitied one man's weakness, and he had only three days."
+He sat in the old wooden chair, his two hands resting on his knees, looking out of the window, looked a long while, and said: "I pitied one man's weakness, and he had only forty days."
 
 The secretary waited for him to go on, and he did not go on.
 
@@ -210,7 +210,7 @@ Yisi heard him out, did not try to persuade him, but spoke of his uncle. "When y
 
 "And you're you," said Yisi. "The Patriarch knows your words; take charge by your words. If you take charge unfittingly, Samaan will record it, and when he's recorded enough, the Patriarchate will take it back itself." He stood up. "I've wood to split tomorrow. A chorepiscopus has to split wood too." He went back to his room.
 
-Jingjing sat alone under the jujube tree till nearly dawn, and did not go back to his room, but took that small lantern and went round to the back of the hall. At the foot of the back wall of the hall leaned that old stone, the one he had swept out from under the foundations ten-odd years ago when the old hall was pulled down; the stone was not large, a foot and more wide, the characters carved, buried in earth over a hundred years, mud still lodged in the strokes. He squatted, brought the lantern close, and read it character by character; at "the Persian monk Alopen" he stopped. In Alopen's time this monastery was called the Persian monastery; later the Son of Heaven issued an edict and changed it, called it the Daqin monastery; the characters on the stone had not been changed, and still said Persian. He thought of that paragraph at the end of the Patriarch's letter: carve a stone to record events, write the reigning patriarch's name—that too was permitted. He squatted there, and in his head laid out the years one by one going back, back to the ninth year of Zhenguan, back to Alopen, and then one by one going forward, to the change of name in the fourth year of Tianbao, to the fall of Chang'an, to the recovery, to his own coming back from Ctesiphon, to Elder Yonan dying in Narsai's room, to yesterday; laid them out till the sky was light, and still had not finished. He stood up, his legs numb, leaned on the wall a while, and went back to say the morning office.
+Jingjing sat alone under the jujube tree till nearly dawn, and did not go back to his room, but took that small lantern and went round to the back of the hall. At the foot of the back wall of the hall leaned that old stone, the one he had swept out from under the foundations ten-odd years ago when the old hall was pulled down; the stone was not large, a foot and more wide, the characters carved, buried in earth over a hundred years, mud still lodged in the strokes. He squatted, brought the lantern close, and read it stroke by stroke; at "the Persian monk Alopen" he stopped. In Alopen's time this monastery was called the Persian monastery; later the Son of Heaven issued an edict and changed it, called it the Daqin monastery; the characters on the stone had not been changed, and still said Persian. He recalled the last paragraph of the Patriarch's reply: carve a stone to record events, write the reigning patriarch's name—that too was permitted. He squatted there, and in his head laid out the years one by one going back, back to the ninth year of Zhenguan, back to Alopen, and then one by one going forward, to the change of name in the fourth year of Tianbao, to the fall of Chang'an, to the recovery, to his own coming back from Ctesiphon, to Elder Yonan dying in Narsai's room, to yesterday; laid them out till the sky was light, and still had not finished. He stood up, his legs numb, leaned on the wall a while, and went back to say the morning office.
 
 That day when the hall had emptied, Narsai was still standing under the gallery. Yisi came out of the hall door and went up to him. "Next offering once in seven, come into the hall." Narsai looked at him, and neither agreed nor said he would not come.
 
@@ -304,4 +304,4 @@ Note: Hnanisho II (Ningshu) reigned roughly 773–780; the stele says "the Lord 
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

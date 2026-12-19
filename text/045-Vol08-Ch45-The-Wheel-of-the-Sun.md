@@ -6,9 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the first month of the first year of Jianzhong, the court changed over to the Two-Tax Law, and every ward and every monastery had to draw up its register anew.
-
-The one who came to the Daqin Monastery in the Yining Ward was a young registrar of Chang'an county, a little over twenty, newly filling the post, with a scribe. Elder Azarel was past seventy and badly stooped; he came out and saw him once, then had Jingjing deal with him. Jingjing showed the registrar into the front hall and called Lingbao to bring tea. The registrar waved it away and would not drink. He had the scribe spread the book open on the table, took up his brush, and began to ask.
+The one Chang'an county sent to the Daqin Monastery in the Yining Ward to draw up the register was a young registrar, a little over twenty, newly filling the post, with a scribe. It was the first month of the first year of Jianzhong; the court had changed over to the Two-Tax Law, and every ward and every monastery had to draw up its register anew. Elder Azarel was past seventy and badly stooped; he came out and saw him once, then had Jingjing deal with him. Jingjing showed the registrar into the front hall and called Lingbao to bring tea. The registrar waved it away and would not drink. He had the scribe spread the book open on the table, took up his brush, and began to ask.
 
 "Name of the monastery?"
 
@@ -36,7 +34,7 @@ Babai came out carrying that wooden box of his and took out roll after roll: par
 
 "Lost in the fifteenth year of Tianbao," said Jingjing. "The year Chang'an fell."
 
-He also took the registrar round behind the hall to see the old stone. It leaned against the foot of the wall. The characters for "the twelfth year of Zhenguan" Jingjing had once picked out bit by bit with his fingernail, and they could still be read. The registrar squatted and read it character by character: "The twelfth year of Zhenguan … the Persian monk Alopen …" When he had read it he stood up and brushed the dirt off his knees.
+He also took the registrar round behind the hall to see the old stone. It leaned against the foot of the wall. The characters for "the twelfth year of Zhenguan" Jingjing had once picked out bit by bit with his fingernail, and they could still be read. The registrar squatted and read it close up: "The twelfth year of Zhenguan … the Persian monk Alopen …" When he had read it he stood up and brushed the dirt off his knees.
 
 "Your monastery carved this itself. It isn't an official document. And the copy has no seal," he said. "I believe you, as it happens. But the book doesn't. What goes in the book needs proof."
 
@@ -60,7 +58,7 @@ The Bureau of Sacrifices sent a dispatch to Chang'an county. The registrar corre
 
 That evening, Jingjing went to the gate to light the lamp.
 
-Since Yonan had gone, this lamp was his to light. Adding oil, changing the wick, striking the slow-match, lighting it, standing a moment under it. He remembered his Pa saying that in the year his Pa first came to Chang'an, the monastery's old priest had taken him all round the monastery and told him which year this pillar was set up, which bishop had had that stone basin carried from the west, that this locust tree at the gate was older than the monastery. The old priest had heard it from his teacher, and his teacher had heard it from a disciple of Alopen's. Now the pillars had burned and the scrolls had soaked to ruin, and of those in the monastery who knew where those pillars had first stood, only his Pa was left. His Pa was fifty-five; Elder Azarel was past seventy. When they were both gone, the year this monastery was founded would truly be unknown.
+Since Yonan had gone, this lamp was his to light. Adding oil, changing the wick, striking the slow-match, lighting it, standing a moment under it. His Pa had told him that in the year he first came to Chang'an, the monastery's old priest had taken him all round the monastery and told him piece by piece which year each pillar was set up, where in the west each stone basin had been carried from; all of it had come down, generation by generation, from a disciple of Alopen's. Now the pillars had burned and the scrolls had soaked to ruin, and of those in the monastery who knew where those pillars had first stood, only his Pa was left. His Pa was fifty-five; Elder Azarel was past seventy. When they were both gone, the year this monastery was founded would truly be unknown.
 
 The ward drum finished, and he was still standing under the lamp.
 
@@ -68,7 +66,7 @@ The ward drum finished, and he was still standing under the lamp.
 
 For ten days or so after that, the matter weighed on him.
 
-He had thought it was not his to say. In this monastery the one who kept the general accounts, who dealt with the officials, who drew a stipend, was his Pa; the one whose name stood in the county's book, who spoke for the monastery, was the head of the monastery, Gabriel. To set up a stele they would have to petition the Bureau of Sacrifices and spend a great deal of money, and the stele would have to write of the Patriarchate, of the Patriarch, of the monastery's hundred-odd years. None of it was his to raise first. The Patriarch's letter had given him the standing of Father of the Multitude, but no hands had been laid on him. He was thirty-four this year, and every elder in the monastery was twenty or thirty years older. If he raised it, the stele text would naturally be his to write, and if the stele wrote of his Pa, he would be the one writing it. People would hardly help thinking the son wanted a stone to make the family's name.
+It was not his to say. The one who kept the general accounts and dealt with the officials was his Pa; the one whose name stood in the county's book was the head of the monastery, Gabriel. The Patriarch's letter had given him a standing, but no hands had been laid on him; he was thirty-four this year, and every elder was twenty or thirty years older. If the stele text were his to write, and the stele wrote of his Pa, people would hardly help thinking the son wanted a stone to make the family's name.
 
 So he waited. On the third day after the registrar came, after the morning, the elders talked by the well about those few words in the book, and Gabriel shook his head and said let the county write what it liked; they had got through a hundred-odd years; were they going to care about a book now? His Pa was at the north end of the ward those days making up medicine for A-Lian, out early and back late, and asked not a word about the monastery's affairs. Not one of them thought of a stone.
 
@@ -148,7 +146,7 @@ Sabrisho, though, was not finished. "If it's to be set up, then from buying the 
 
 "Then there's reporting to the officials," said Gabriel. "Petitioning the Bureau of Sacrifices for permission, handing in the statement to the county: these need the head of the monastery's name. I've been head of the monastery in the Tang books for ten-odd years, and in ordinary times not one thing falls to me. This time something ought to."
 
-Azarel spoke last. He spoke slowly, one word at a time, as if each had to be carried over from a great way off. "Set it up. On the stele, carve the names of the monastery's people. Not only Chang'an's. Luoyang's, Lingzhou's, every one that counts. Have Jingjing write letters, and have each place send in its names."
+Azarel spoke last. He spoke slowly, as if the words had to be carried over from a great way off. "Set it up. On the stele, carve the names of the monastery's people. Not only Chang'an's. Luoyang's, Lingzhou's, every one that counts. Have Jingjing write letters, and have each place send in its names."
 
 "Send in whom?" asked Samaan. "One head for each household, or everyone who's been baptised?"
 
@@ -342,4 +340,4 @@ Note: The Two-Tax Law of the first month of the first year of Jianzhong—"house
 
 ---
 
-**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
