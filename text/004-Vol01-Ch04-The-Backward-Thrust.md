@@ -48,7 +48,7 @@ Guo Ziyi looked at him and asked, "Why?"
 
 It was roughly said, but nobody in the tent laughed.
 
-There was another layer to it in Hun Shizhi's mind that he did not say. He had followed Guo Ziyi more than ten years and knew him for a man who was readier than anyone to trust, and slower than anyone to trust lightly; and now a foreign monk nobody knew anything about had, in three months, got as far as Guo Ziyi's bedside, and he could not rest easy about it. He did not want to hear other people say whether this foreign monk was a good man or a bad one, nor to hear the monk say so himself. He wanted to try him with his own hands, to see what the man really weighed, what he could do and what he could not.
+There was another layer to it that Hun Shizhi did not say: a foreign monk nobody knew anything about had, in three months, got as far as Guo Ziyi's bedside. Good man or bad, he did not want to hear it from others; he wanted to try him with his own hands.
 
 He had thought Yisi would decline. The monk was a man of religion; he had only to plead his vows and nobody could say a word. In size, in strength, in years of rolling about on battlefields, he must know how things stood. And Guo Ziyi might not want one of his own men to make a fool of himself.
 
@@ -140,7 +140,7 @@ There was a *pfft*, and the lime exploded in a great white cloud across Yisi's c
 
 Even with the force taken off, Yisi swayed in the saddle. His chest took a blow like the stroke of a pestle; a breath stuck inside him and would not come out. He did not fall from his horse. He reined in, looked down at the white mark across his chest, his face burning, and only several breaths later did that breath come out.
 
-Three to nothing. The cheering at the edge of the ground shook the sky; those who had never seen that thrust shouted their throats raw. Pugu Huai'en cheered too. It did not sit well with him—once again it was Hun Shizhi showing off in front of Guo Ziyi—but that thrust had been truly well done, and good was good; his cheer was grudging, but it was not false. Hun Shizhi brought his horse round, grinning, his great beard bristling up.
+Three to nothing. The cheering at the edge of the ground shook the sky; those who had never seen that thrust shouted their throats raw. Pugu Huai'en cheered too, grudgingly, but not falsely. Hun Shizhi brought his horse round, grinning, his great beard bristling up.
 
 Yisi rode over and stopped in front of him. "That thrust—what is it called?"
 
@@ -181,8 +181,6 @@ As he wiped, he glanced over toward Guo Ziyi.
 Guo Ziyi was not looking at him.
 
 Hun Shizhi looked across the ground, and saw Pugu Huai'en smiling. The towel stopped in his hand. Only now did it occur to him that in this bout, what the several hundred people at the edge of the ground were watching was not only the foreign monk, but the man who kept the foreign monk beside him. He had won the first bout cleanly; that was enough. If the second and third went on hammering down like this, one blow after another, by the end it would not be the monk's face that was hurt but Guo Ziyi's, and that mouth of Pugu's would have a few more things to say. He had asked to fight in order to test a man, not to knock the props out from under Guo Ziyi.
-
-There was something else too: he wanted to see for himself. Five Tongra soldiers knocked down on the bank of the Yellow River and not one dead—he had heard it in camp more than once, and each time he had wondered: one small shield, one short mace, how had that laid five men on the ground and left them all still breathing? On horseback was his ground; there he could not see the monk's skill. On foot, with the weapons the monk was used to, he would take his time and have a proper look.
 
 Hun Shizhi tossed the towel into his guard's arms and went to get a sword.
 
@@ -294,7 +292,7 @@ Yisi stood there holding his chest. The white patch of lime was still on it; und
 
 Hun Shizhi eyed him, something coming back to him, and said: "Master Yi, yesterday in the tent you agreed so quick I thought you must be hiding some tremendous trick. I didn't sleep easy all night. Today we fought: on horseback you didn't touch me once, bare-handed I pinned you so you couldn't move, and the second bout, if I hadn't been teasing you on purpose…" Here he cleared his throat first and did not go on. "What I want to ask is—you knew you couldn't beat me. Why did you agree so fast yesterday? A monk who's left the world, weren't you afraid people would laugh at you for not knowing how high heaven is?"
 
-"The Tang people are used to calling us foreign monks, and this humble monk calls himself so too," said Yisi. "But in fact our way is not the same as the Buddha's. We don't leave home. I'm a priest at the monastery, and may marry. I had a wife. She died of illness a few years ago. And I have a son, who left for the west seven days ago."
+"The Tang people are used to calling us foreign monks, and this humble monk calls himself so too," said Yisi. "The monks of our way don't leave home. I'm a priest at the monastery. I had a wife. She died of illness a few years ago. And I have a son, who left for the west seven days ago."
 
 Hun Shizhi stared at him, as if hearing for the first time that there were monks like that under heaven. He opened his mouth, and then suddenly laughed. "Take a wife, have a son, and still call it a monk? Your monks out there have an easy time of it." He stroked his beard and thought, and the more he thought the funnier he found it. "So the not killing—that's not one of your way's vows either?"
 
@@ -302,7 +300,7 @@ Hun Shizhi stared at him, as if hearing for the first time that there were monks
 
 Hun Shizhi looked at his face, and asked no further.
 
-Yisi's Chinese came slowly, each word bitten off clean before he let it out. "The general asked me just now why I agreed. I knew I'd lose. On horseback and bare-handed, I knew I'd lose. But Lord Guo has me follow him, and the men in camp don't know why Lord Guo wants me, or what I can do and what I can't. If I say it myself, I can say it a hundred times and no one will believe it. Fight once, lose or win, and everyone has seen it with their own eyes; then they know that what Lord Guo wants of me was never the general's work, and after that there's no more need to guess."
+Yisi's Chinese came slowly, every phrase bitten off clean before he let it out. "The general asked me just now why I agreed. I knew I'd lose. On horseback and bare-handed, I knew I'd lose. But Lord Guo has me follow him, and the men in camp don't know why Lord Guo wants me, or what I can do and what I can't. If I say it myself, I can say it a hundred times and no one will believe it. Fight once, lose or win, and everyone has seen it with their own eyes; then they know that what Lord Guo wants of me was never the general's work, and after that there's no more need to guess."
 
 "Getting beaten in front of several hundred men—you weren't afraid of the shame?"
 
@@ -390,4 +388,4 @@ Hun Shizhi drank again, and did not answer at once. The clouds at the edge of th
 
 ---
 
-**Version** v0.9 (translated from Chinese v0.9)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.10 (translated from Chinese v0.10)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

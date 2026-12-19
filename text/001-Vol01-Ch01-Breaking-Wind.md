@@ -8,9 +8,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the second month of the fifteenth year of Tianbao, the Yellow River outside Lingzhou was still sealed with ice, and the snow of a whole winter lay on the ice, blown by the wind into long furrows, as if someone had combed it.
+The Yellow River outside Lingzhou was still sealed with ice, and the snow of a whole winter lay on the ice, blown by the wind into long furrows, as if someone had combed it.
 
-On the first day of the first month that year, An Lushan had made himself emperor of Great Yan in Luoyang. By the time the news reached Lingzhou it was late in the first month. Nobody in the city wept, and nobody cursed; only, every household shut its door a little earlier than in other years, the sellers of sesame flatbread packed up their stalls a little earlier, and the watchmen going their rounds at night beat their clappers a little faster. Lingzhou was the seat of the military governor of Shuofang. The city was not large, but it held a great many troops, and all year round the streets smelled of horse dung and leather. By day the soldiers drilled on the parade ground outside the walls, and their shouts came over the wall in gusts; at night the city went strangely quiet, and all you could hear was the wind coming off the river, slapping the paper in every window.
+It was the second month of the fifteenth year of Tianbao. On the first day of the first month, An Lushan had made himself emperor of Great Yan in Luoyang. By the time the news reached Lingzhou it was late in the first month. Nobody in the city wept, and nobody cursed; only, every household shut its door a little earlier than in other years, the sellers of sesame flatbread packed up their stalls a little earlier, and the watchmen going their rounds at night beat their clappers a little faster. Lingzhou was the seat of the military governor of Shuofang. The city was not large, but it held a great many troops, and all year round the streets smelled of horse dung and leather. By day the soldiers drilled on the parade ground outside the walls, and their shouts came over the wall in gusts; at night the city went strangely quiet, and all you could hear was the wind coming off the river, slapping the paper in every window.
 
 Guo Ziyi had come back from Yunzhong at the beginning of the second month.
 
@@ -148,7 +148,7 @@ The boy did not answer. After a long while he gave a very small nod.
 
 "There you are, then. You drink cold water, your belly makes trouble, the trouble makes wind, and once it's out you feel better. That's your belly's doing. You didn't do it on purpose." As he spoke he pushed the dish of ginger right up to his son's bowl. "Eat a few strips of ginger. Warm yourself up. From now on, if you're thirsty at night, wake me and I'll boil you some water. Don't go dipping from the vat yourself." He paused, then said: "You did it, and you said you did it. You didn't put it on anyone else. What's shameful about that? What shames a man is a lie, not wind."
 
-He said it very slowly, one word at a time, the way he always spoke. The boy picked up a clump of ginger with his chopsticks and stuffed it into his mouth. Probably it was too hot for him, for he drew a sharp breath, and the heat of it drove his tears back in.
+He said it very slowly, the way he always spoke. The boy picked up a clump of ginger with his chopsticks and stuffed it into his mouth. Probably it was too hot for him, for he drew a sharp breath, and the heat of it drove his tears back in.
 
 Old Duan sat holding his bowl and said the words over again to himself. What shames a man is a lie, not wind. He felt there was something in it, and yet when he thought about it, he could not say exactly what. He only felt that the way this monk talked was not the way the men in camp talked.
 
@@ -168,7 +168,7 @@ The monk, though, repeated it after him, quite seriously. "Paying… empty… re
 
 "How would I know?" Old Duan glared. "It's what the scholar said. You're asking me? Anyway, from now on, if either of you two makes a noise, you say you've been paying empty respects. Nice and refined, and nobody can find fault with it."
 
-The monk nodded, as if putting the words away in his heart. The boy was laughing so hard he had collapsed onto the table, his shoulders shaking.
+The monk nodded, and put the words away in his heart. The boy was laughing so hard he had collapsed onto the table, his shoulders shaking.
 
 Old Duan warmed to it the more he talked. "That's nothing. Last winter at the river bend, twenty-odd men crammed into one tent, and supper was boiled beans. Come midnight it was like beating drums. The loudest of the lot was a crossbowman from Hedong called Xu Jing, who's the greatest stickler for the rules you ever saw. Next morning we all laughed at him, and he wouldn't own up to it for his life. Later we all put money together to beg the cook not to boil beans again, and he put in more than anyone, and still wouldn't own up."
 
@@ -180,7 +180,7 @@ The monk still did not laugh aloud. But Old Duan saw that when he bent his head 
 
 The room was warm again. The charcoal in the brazier was burning just right, and a thin steam rose from the bowl of broth.
 
-Old Duan drank a few more mouthfuls, his eyes going again and again to the boy. Ten years old, born in Chang'an, come all this way with his father to Lingzhou on the frontier; thin and frail, a weak stomach, and yet quick of tongue and with good manners. Old Duan thought of that snowy day two months and more ago, of the ring of carts on the bank of the Yellow River, and there was something he wanted to say, which turned over several times on the tip of his tongue.
+Old Duan drank a few more mouthfuls, his eyes going again and again to the boy. Ten years old, born in Chang'an, come all this way with his father to Lingzhou on the frontier; thin and frail, a weak stomach, and yet quick of tongue and with good manners. That snowy day two months and more ago, the ring of carts on the bank of the Yellow River—Old Duan still remembered them, and there was something he wanted to say, which turned over several times on the tip of his tongue.
 
 At last he spoke. He did not say it to the monk; he said it to the boy. "Jingjing, your Uncle Duan has a question for you. Would you like to know how your uncle came to know your pa?"
 
@@ -192,4 +192,4 @@ Old Duan shook his head, and grinned, and the scar pulled half his face along ag
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.5)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

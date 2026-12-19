@@ -40,7 +40,7 @@ He lifted the wax with his fingernail, untied the cord, and opened the letter. I
 
 At first Yisi read fast. The part about the church's business he took in at a glance, and his mind was already reckoning how many people there were in the Chang'an monastery, how many scriptures, what dealings it had had with the officials over the years. At the words *one other thing* his eyes slowed; at the word *Mother* they stopped.
 
-He stopped on that word a long time, and then read on one word at a time, more slowly than a child learning his letters. When he had finished, he looked at the date at the end. Tammuz was high summer, and the year one thousand and sixty-six of the Greeks was what the Tang people called the fourteenth year of Tianbao. The letter had been written last summer and had travelled the better part of a year with caravans before it reached his hands. The "last winter" of the letter, reckoned to tonight, was the winter before last.
+He stopped on that word a long time, and then read on, more slowly than a child learning his letters. When he had finished, he looked at the date at the end. Tammuz was high summer, and the year one thousand and sixty-six of the Greeks was what the Tang people called the fourteenth year of Tianbao. The letter had been written last summer and had travelled the better part of a year with caravans before it reached his hands. The "last winter" of the letter, reckoned to tonight, was the winter before last.
 
 His mother had been in the ground more than a year. In Chang'an, in Lingzhou, on the bank of the Yellow River, under the walls of Yunzhong, he had eaten every day, said his prayers every day, looked at the road every day, and known nothing.
 
@@ -48,21 +48,13 @@ Yisi folded the letter, laid it on the table, and set a bowl on it to hold it do
 
 The room was very cold, and the floor under his knees was ice. He put his palms together before his chest. First he said what he said every night, the few passages from the monastery that his father had taught him, line by line; he had said them for decades and they came without thought. When he had finished he did not get up, and he did not say anything else. He only knelt there with his head bowed.
 
-He thought of his father.
+The night he left Balkh, at seventeen, he had left in a great hurry. His father called him into the room, took the wooden cross from his own neck and hung it round Yisi's, and said nothing; only he kept his hand pressed on Yisi's head for a long time. His mother wrapped him a bundle of bread, still warm, in two layers of cloth, and pushed it inside his coat. When he left, his elder brother was not at home. He knew where his brother was, but he did not go there; he could not. After that he never saw his father or his mother again. His father had died in the winter of the seventh year of Tianbao, and it was a year before he heard of it, from a merchant of Tokharistan. Now his mother was gone too, and in the city of Balkh there was no one left waiting for him to come back.
 
-When his father Milis died he had not been there either. That was the winter of the seventh year of Tianbao. He was twenty-three, had lived in Chang'an six years, had a wife at home and a son just learning to walk. In the autumn of the following year a merchant from Tokharistan came to the monastery in the Yining Ward to give alms, and spoke of the old priest Milis of Balkh: he had been buried the winter before, the merchant said; it had snowed the day of the burial, and nearly every believer in the city had come. Yisi had been standing opposite the merchant at the time, holding a bowl of tea he had poured for the guest. His wife came up behind him and took the bowl out of his hands. That night he sat alone in the scripture hall of the monastery all night and did not go home.
-
-That time he had not gone back to Balkh. The road was too long, and the monastery in Chang'an could not spare him. He told himself he would go back in a few years, to visit his father's grave and see his mother. Then his wife fell ill; then his wife died; then Jingjing grew a little bigger every day; then the world fell into chaos. Now his mother was gone too, and in the city of Balkh there was no one left waiting for him to come back.
-
-He thought, too, of the night he left Balkh.
-
-He had left in a great hurry that night. His father called him into the room, took the wooden cross from his own neck and hung it round Yisi's, and said nothing; only he kept his hand pressed on Yisi's head for a long time. His mother wrapped him a bundle of bread, still warm, in two layers of cloth, and pushed it inside his coat. The caravan going east was waiting outside the city gate and would leave before dawn. When he left, his elder brother was not at home. He knew where his brother was, but he did not go there; he could not. After that he never saw his father or his mother again.
-
-He thought of his wife. She had been ill the better part of a year, and toward the end she was nothing but a handful of bones, and still she worried that Jingjing's winter coat had not been padded properly. She died in the spring, when the apricot blossom in the monastery had just come out. He said the prayers for her and closed her eyes with his own hand. Of the three, she was the only one he had been there for at the end.
+Of the three, his wife was the only one he had been there for at the end. She died in the spring, when the apricot blossom in the monastery in Chang'an had just come out.
 
 The cold under his knees crept upward bit by bit, to his waist, to his back. Still he knelt.
 
-He thought of Chang'an. A few people were still left at the monastery in the Yining Ward, and more than half the scriptures in the scripture hall had not been brought out. When he left, Chang'an had still looked peaceful; but now An Lushan had made himself emperor in Luoyang, and between Luoyang and Chang'an there was only Tong Pass. Whether Tong Pass would hold, he did not know; and if it did not, what would become of those few people at the monastery in Chang'an, and of those scriptures, he did not know either. This monastery in Lingzhou was pitifully small; the roof leaked every year, and every year the elder said it must be mended, and every year there was no money to mend it. The Patriarchate wanted him to come and give account, wanted to know how many in the congregation, what property, how many scriptures—and he could not even say how much was left here. He went east and west with Lord Guo, looking at the road for him, and which way the road of his own people went, he could not see. When the war would end, what would be left when it ended, when the monastery could be mended, and who would come to pray in it once it was mended—not one of these could he see.
+A few people were still left at the monastery in Chang'an, and more than half the scriptures in the scripture hall had not been brought out. When he left, Chang'an had still looked peaceful; but now An Lushan had made himself emperor in Luoyang, and between Luoyang and Chang'an there was only Tong Pass. Whether Tong Pass would hold, he did not know; and if it did not, what would become of those few people at the monastery in Chang'an, and of those scriptures, he did not know either. This monastery in Lingzhou was pitifully small; the roof leaked every year, and every year the elder said it must be mended, and every year there was no money to mend it. The Patriarchate wanted him to come and give account, wanted to know how many in the congregation, what property, how many scriptures—and he could not even say how much was left here. He went east and west with Lord Guo, looking at the road for him, and which way the road of his own people went, he could not see. When the war would end, what would be left when it ended, when the monastery could be mended, and who would come to pray in it once it was mended—not one of these could he see.
 
 He opened his mouth, wanting to ask for something: that his father and mother might rest in heaven, that Jingjing might be safe on the road, that the few in Chang'an might still be alive, that this war might end soon. There was too much he wanted to ask for, and when it reached his lips not one thing came out. In the end he said only what the elder Ahad was always saying: Lord, have mercy. He said it once, paused, and said it again.
 
@@ -94,9 +86,9 @@ Guo Ziyi was silent for a moment, then asked: "How old is your son?"
 
 "I'm afraid," said Yisi. "How could I not be? But in a few days Lord Guo marches east, and when this humble monk goes with him, the child will be alone in Lingzhou. The elder of the monastery, Ahad, was going west to the Patriarchate anyway, and at the end of this month a great caravan leaves going west, one that knows the road well; if we miss this one, who knows what year the next one goes. Once the elder has gone, there is no one left at the monastery I could leave the child with. My brother writes too that he wants to see him, and the Patriarchate has a school; when the child gets there he can read the scriptures and learn his letters. How long this war will last, where it will go, this humble monk does not know. To leave him in Lingzhou, I'm afraid; to send him, I'm afraid too. Since I'm afraid either way, I thought, let him go to his uncle."
 
-He said it evenly, as if he had long since decided. In truth, kneeling before the cross in the night, this was what he had turned over and over, and by daybreak he still had not decided; only when he reached the gate of the governor's residence had he set his teeth. He knew it was not a matter of which was the safer choice. It was a wager: a wager that nothing would happen on the road, that he himself would come back, that he would live to see the child return. If he lost the wager—he did not dare think further.
+He said it evenly, as if he had long since decided. In truth he had knelt all night without deciding; only when he reached the gate of the governor's residence had he set his teeth.
 
-Guo Ziyi nodded. He thought of his own sons. The eldest was already in the army; the younger were still in Chang'an. Chang'an was not safe now either.
+Guo Ziyi nodded. Of his own sons, the eldest was already in the army; the younger were still in Chang'an. Chang'an was not safe now either.
 
 "Whom do you want to borrow?"
 
@@ -124,7 +116,7 @@ Guo Ziyi sat there, not looking at him, only at the empty bowl on the table. "Th
 
 Yisi stood still. In everything he had just said, he had not mentioned a word about his family.
 
-"My mother has died," he said. "Last winter. This humble monk only learned of it last night."
+"My mother has died," he said. "The winter before last. This humble monk only learned of it last night."
 
 Guo Ziyi nodded, and after a while said: "These next few days, don't come to camp. Stay at home with the boy."
 
@@ -134,9 +126,9 @@ Yisi came out of the governor's residence and stood a long time at the gate.
 
 He could not understand how Guo Ziyi had seen it. When he spoke he had thought his voice was level and his face was level, the same as always. Perhaps it was that his eyes were red from the sleepless night; perhaps that he had stood and would not sit; perhaps it was none of these, and Lord Guo had simply seen it. He had lived in Chang'an more than ten years and met no few officials, high and low, Tang and foreign. Some had been courteous to him, some cold, some had looked at him as a curiosity. But never had there been an official who, over his breakfast, heard in one sentence of business that his mother had died.
 
-He thought of what he had seen in the camp these two months and more. When the soldiers spoke of Lord Guo, their voices were not the same as when they spoke of other generals. They feared Li Guangbi, they respected Pugu Huai'en, and behind their backs they had cursed several generals as mean, greedy for glory, men who did not treat soldiers as men. But when they spoke of Lord Guo, they said only "Lord Guo," and when they said it they neither laughed nor cursed, the way country people speak of their old father. Once, when the army had made camp at night, a young soldier keeping the camp gate was stamping his feet against the cold, and Yisi heard him say to the man next to him that if it had been anyone else as military governor, he'd have been loath to give his life; but if Lord Guo wanted it, he'd give it. At the time Yisi had taken it for soldiers' talk and not thought about it. Now, standing at the gate of the governor's residence with that ice-cold tally in his hand, he thought again of the young soldier stamping his feet.
+These two months and more, when the soldiers spoke of Lord Guo, their voices were not the same as when they spoke of other generals. They feared Li Guangbi, they respected Pugu Huai'en, and behind their backs they had cursed several generals as mean, greedy for glory, men who did not treat soldiers as men. But when they spoke of Lord Guo, they said only "Lord Guo," and when they said it they neither laughed nor cursed, the way country people speak of their old father. Once, when the army had made camp at night, a young soldier keeping the camp gate was stamping his feet against the cold, and Yisi heard him say to the man next to him that if it had been anyone else as military governor, he'd have been loath to give his life; but if Lord Guo wanted it, he'd give it. At the time Yisi had taken it for soldiers' talk and not thought about it. Now, standing at the gate of the governor's residence with that ice-cold tally in his hand, he saw the young soldier stamping his feet before him again.
 
-His heart was hot, so hot it stung. He put the tally inside his robe with the letter, bent his head, and walked toward the west side of the city.
+He put the tally inside his robe with the letter, bent his head, and walked toward the west side of the city.
 
 ---
 
@@ -250,4 +242,4 @@ Then he took the mace and the sword down from the wall and hung them at his belt
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.5)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

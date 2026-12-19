@@ -6,17 +6,13 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-Old Duan pushed his empty bowl to one side and said it had happened in the twelfth month of last year.
-
-He told it all out of order, a piece here as he thought of it and a piece there. Some of it he had seen with his own eyes, some he had heard later in camp, and some of it he still did not know to this day. What happened that day was this.
+The cold came early that winter. The Yellow River was frozen over, snow had fallen on the ice, and wherever you looked there was only white, so that you could not tell which was river and which was bank.
 
 In the eleventh month of the fourteenth year of Tianbao, An Lushan rose in revolt at Fanyang, with two hundred thousand men, so he claimed, and marched south. The commanderies of Hebei had known peace for decades and had not seen war in years. Of their prefects and magistrates, some opened their gates and went out to welcome him, some abandoned their cities and fled, some were captured or killed, and in less than a month most of the land north of the Yellow River was no longer Tang soil.
 
 When the news reached Chang'an, the Emperor Xuanzong at first refused to believe it. When he had no choice but to believe it, he sent out one edict after another. One of them made Guo Ziyi, governor of Jiuyuan, military governor of Shuofang, and told him to bring his troops out of the northwest and march east to cut behind the rebels.
 
 Guo Ziyi was fifty-nine that year. He had come up through the military examinations and served in the army more than thirty years. He had fought the Turks and held frontier towns. His rank was not small, but his name was not great, and few people at court knew who he was. He did not seem to care much about such things himself. He took the edict, mustered his men and horses, and in the twelfth month marched out of Lingzhou, east along the Yellow River.
-
-The cold came early that winter. The Yellow River was frozen over, snow had fallen on the ice, and wherever you looked there was only white, so that you could not tell which was river and which was bank.
 
 ---
 
@@ -89,8 +85,6 @@ Under the cart a child was hiding.
 He was nine or so, very thin, wrapped in a sheepskin coat far too big for him. The leader seized the collar of the coat and dragged. The child did not cry out or weep. He clung with both hands to the spokes of a cartwheel, his small face going red with the strain.
 
 The monk moved.
-
-Here Old Duan paused, and looked across the table at Jingjing. "This bit," he said, "you were under the cart. You didn't see it."
 
 In twenty years in the army Old Duan had come to close quarters with men more times than he could count, and seen more ways of dodging a spear than he could reckon. That day, the monk did not dodge. When the leader saw him coming he let go of the child, turned his spear, and thrust at his chest. The monk tilted his shield, and the spearhead slid along its face. He stepped forward along the spear shaft and was already under the horse's belly. The thing in his right hand came down, and only then did Old Duan see what it was: a short mace, its head no bigger than a fist, its haft not much more than a foot long.
 
@@ -220,7 +214,7 @@ The monk hesitated. "No. I've heard the men in caravans talk of it."
 
 Guo Ziyi asked no more. He only nodded.
 
-What came into his mind was An Lushan. An Lushan was himself a mixed-blood Hu from Yingzhou, who in his early years had been a go-between in the frontier markets and spoke several foreign tongues. In his years at Fanyang he had had the foreign merchants of every circuit carry goods for him; nobody knew how much treasure and wealth went to Fanyang every year, and wherever the foreign merchants went, they carried his news with them. There were foreign merchants in the rebels' money and grain, and foreign merchants among the rebels' eyes and ears. Guo Ziyi did not lack scouts. What he lacked was a man who could go to and fro among foreigners, foreign merchants and foreign soldiers without making anyone suspicious.
+What he thought of was An Lushan. An Lushan was himself a mixed-blood Hu from Yingzhou, who in his early years had been a go-between in the frontier markets and spoke several foreign tongues. In his years at Fanyang he had had the foreign merchants of every circuit carry goods for him; nobody knew how much treasure and wealth went to Fanyang every year, and wherever the foreign merchants went, they carried his news with them. There were foreign merchants in the rebels' money and grain, and foreign merchants among the rebels' eyes and ears. Guo Ziyi did not lack scouts. What he lacked was a man who could go to and fro among foreigners, foreign merchants and foreign soldiers without making anyone suspicious.
 
 He said: "Come with me a stretch."
 
@@ -260,4 +254,4 @@ The monk told him a name. It was a long name, a whole string of sounds, and Guo 
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.5)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

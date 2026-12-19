@@ -44,13 +44,9 @@ That night Jingjing wrote: "Uncle Xu's fingers—he gave them to the beacon."
 
 ---
 
-Old Duan rode at the front all the way.
+Old Duan rode at the front all the way. He always walked half a step faster than anyone else, and on horseback was always half a length ahead. At a fork in the road, when Xu Jing said which way, he went over first to look, and when he had looked he turned and beckoned to those behind, and only then did they follow. At the camping place he would walk round it first, seeing where men could hide, where horses could be ridden, where there was water. Only when he had looked would he dismount.
 
-He always walked half a step faster than anyone else, and on horseback was always half a length ahead. At a fork in the road, when Xu Jing said which way, he went over first to look, and when he had looked he turned and beckoned to those behind, and only then did they follow. At the camping place he would walk round it first, seeing where men could hide, where horses could be ridden, where there was water. Only when he had looked would he dismount.
-
-Once he had dismounted, he was another man.
-
-He would sit by the fire with his boots off warming his feet, and as he warmed them talk about things in camp: who snored like a saw, who talked in his sleep and called out his wife's name and was laughed at for half a month after. Xu Jing, listening beside him, said he was making it up. Old Duan said: and that business of you and the beans that year, did I make that up too? Then Xu Jing said nothing.
+Once he had dismounted, he was another man. He would sit by the fire with his boots off warming his feet, and as he warmed them talk about things in camp: who snored like a saw, who talked in his sleep and called out his wife's name and was laughed at for half a month after. Xu Jing, listening beside him, said he was making it up. Old Duan said: and that business of you and the beans that year, did I make that up too? Then Xu Jing said nothing.
 
 Jingjing laughed till he had to rub his belly.
 
@@ -84,9 +80,7 @@ Old Duan stopped short, then laughed. When he laughed, only half his face moved.
 
 ---
 
-The elder Ahad was the slowest of the four.
-
-He did not ride a horse but an old camel, and the camel went slowly, and he did not hurry it. He was a small man, wrapped in an old sheepskin robe too big for him, its hem hanging down under the camel's belly. In his hand he always held that knotted cord, turning it as he went: one knot, and his lips moved once.
+The elder Ahad was the slowest of the four. He did not ride a horse but an old camel, and the camel went slowly, and he did not hurry it. He was a small man, wrapped in an old sheepskin robe too big for him, its hem hanging down under the camel's belly. In his hand he always held that knotted cord, turning it as he went: one knot, and his lips moved once.
 
 In the morning he rose earliest. While it was still dark he knelt outside the tent, facing east, and said the praises of the first hour. When he had finished his knees were stiff and he could not get up, and had to hold the camel's leg and push himself up bit by bit. The first few days, when Jingjing saw this, he ran over to help him, and the old man waved him off and said there was no need; after Jingjing had helped him a few times, he let himself be helped.
 
@@ -168,19 +162,13 @@ Jingjing thought that was not right. He was walking now, plainly. But he did not
 
 ---
 
-They met the robbers beyond the Jade Gate.
+They met the robbers beyond the Jade Gate. That evening, just after they had crossed a dry riverbed, twenty-odd horsemen came out from behind a sand ridge and charged at them, shooting. Xu Jing shouted "The mound!" and Old Duan seized the camels' halters and hustled them toward an earth mound by the roadside, to shelter behind it. Jingjing was tucked under Xu Jing's arm and carried along at a great pace, his face pressed into Xu Jing's sheepskin coat, smelling mutton fat and sweat.
 
-That evening, just after they had crossed a dry riverbed, twenty-odd horsemen came out from behind a sand ridge and charged at them, shooting. Xu Jing shouted "The mound!" and Old Duan seized the camels' halters and hustled them toward an earth mound by the roadside, to shelter behind it. Jingjing was tucked under Xu Jing's arm and carried along at a great pace, his face pressed into Xu Jing's sheepskin coat, smelling mutton fat and sweat.
-
-They hid behind the mound the whole night.
-
-Old Duan and Xu Jing kept watch, one at the front and one at the back. The band tried twice to work round the side, and both times Xu Jing's arrows drove them back. Once a man crept right up to the foot of the mound; Jingjing heard a *shk* from Old Duan's side, then a grunt, then no more sound. When Old Duan came back his hands were covered in blood. He rubbed them in the sand and went back to his watch.
+They hid behind the mound the whole night. Old Duan and Xu Jing kept watch, one at the front and one at the back. The band tried twice to work round the side, and both times Xu Jing's arrows drove them back. Once a man crept right up to the foot of the mound; Jingjing heard a *shk* from Old Duan's side, then a grunt, then no more sound. When Old Duan came back his hands were covered in blood. He rubbed them in the sand and went back to his watch.
 
 The elder Ahad sat beside Jingjing with a roll of scripture held against his chest, and prayed all night. He prayed very low, like someone breathing in your ear. Once an arrow struck the top of the mound and earth came pattering down over the elder's head and face. He did not stop; he only held the scripture tighter, and with his other hand pressed Jingjing's head down on his own knees.
 
-Near dawn the robbers went away.
-
-Jingjing had not slept all night. When it was light he saw that a strip of cloth was wound round Old Duan's arm, with blood seeping through it.
+Near dawn the robbers went away. Jingjing had not slept all night. When it was light he saw that a strip of cloth was wound round Old Duan's arm, with blood seeping through it.
 
 He asked: "Uncle Duan, were you hit?"
 
@@ -236,13 +224,9 @@ The elder took a spoonful of broth, blew on it, drank it, and after a while said
 
 ---
 
-In the fourth month they reached Xizhou.
+In the fourth month they reached Xizhou. Xizhou was once the kingdom of Gaochang—Turfan, as some call it now. The city stood in an oasis with gravel desert all round, yet inside it there were water channels everywhere, and grape trellises, and white poplars. The walls were of rammed yellow earth, very thick and very high. There were Han people in the city and Hu people, people who spoke Chinese and people who spoke foreign tongues and people who spoke half one and half the other. The market sold raisins, flatbread, mutton, felt carpets—and there was a man selling books.
 
-Xizhou was once the kingdom of Gaochang—Turfan, as some call it now. The city stood in an oasis with gravel desert all round, yet inside it there were water channels everywhere, and grape trellises, and white poplars. The walls were of rammed yellow earth, very thick and very high. There were Han people in the city and Hu people, people who spoke Chinese and people who spoke foreign tongues and people who spoke half one and half the other. The market sold raisins, flatbread, mutton, felt carpets—and there was a man selling books.
-
-Jingjing stopped in front of the bookseller's stall. On it lay a few rolls of scripture written in Syriac letters.
-
-He stood there looking a long time.
+Jingjing stopped in front of the bookseller's stall. On it lay a few rolls of scripture written in Syriac letters. He stood there looking a long time.
 
 The bookseller was an old Hu, and seeing him so absorbed, asked him in a foreign tongue: You can read this writing?
 
@@ -274,9 +258,7 @@ He thought, and wrote: "When I come back, I'll go and look again."
 
 ---
 
-Out of Xizhou, westward, came Yanqi, Qiuci, Kashgar.
-
-That stretch was long, and one day much like the next. Only a few things were written down on Jingjing's paper.
+Out of Xizhou, westward, came Yanqi, Qiuci, Kashgar. That stretch was long, and one day much like the next. Only a few things were written down on Jingjing's paper.
 
 "Very hot by day. Very cold at night."
 
@@ -286,9 +268,7 @@ That stretch was long, and one day much like the next. Only a few things were wr
 
 "In the city of Qiuci there was a Hu merchant come from the west. The elder talked with him all evening, asking about the two rivers. When he came back the elder was very happy, and also seemed not very happy."
 
-Past Kashgar were the Pamirs.
-
-The Pamirs are the highest mountains under heaven. They travelled more than half a month. There were no trees on the mountains, only stone and snow; it was the fifth month and the snow in the passes still had not melted. The road was very narrow, a cliff on one side and a deep gorge on the other, whose bottom could not be seen. The wind was strong enough to blow a man away. Jingjing rode on the camel with a rope round his waist, tied to the pack frame. He did not dare look down. He dared look only at Old Duan's back ahead.
+Past Kashgar were the Pamirs. The Pamirs are the highest mountains under heaven. They travelled more than half a month. There were no trees on the mountains, only stone and snow; it was the fifth month and the snow in the passes still had not melted. The road was very narrow, a cliff on one side and a deep gorge on the other, whose bottom could not be seen. The wind was strong enough to blow a man away. Jingjing rode on the camel with a rope round his waist, tied to the pack frame. He did not dare look down. He dared look only at Old Duan's back ahead.
 
 Old Duan's back was always ahead. Slow, but always there.
 
@@ -316,9 +296,7 @@ Jingjing said nothing. He put out his hand and found the elder's hand. It was ve
 
 ---
 
-Past the highest pass the road began to go down.
-
-They went down for two days, and the valley widened, and at the bottom of the valley there was a river. The water was a bluish white, fast and cold, breaking white over the stones. There was grass by the river, and a few little houses of piled stone, with smoke rising from their roofs.
+Past the highest pass the road began to go down. They went down for two days, and the valley widened, and at the bottom of the valley there was a river. The water was a bluish white, fast and cold, breaking white over the stones. There was grass by the river, and a few little houses of piled stone, with smoke rising from their roofs.
 
 The elder Ahad got down from his camel by the river and beckoned Jingjing over.
 
@@ -328,7 +306,7 @@ The Wuhu is what the Tang called the Oxus.
 
 Jingjing got down from his camel and, copying the elder, squatted by the river and put his hand into the water. It was as cold as a knife, and stabbed him so that he snatched his hand back at once. The elder watched him and laughed.
 
-He remembered Pa saying he was a man of Tokharistan, born in the city of Balkh, and that outside Balkh there was a river too, and when Pa was little, every spring, he and Uncle had crossed it on the ice.
+Pa had said he was a man of Tokharistan, born in the city of Balkh. Outside Balkh there was a river too, and when Pa was little, every spring, he and Uncle had crossed it on the ice.
 
 He did not know whether it was this river Pa meant.
 
@@ -340,4 +318,4 @@ Note: In this chapter the outward road goes by Hexi, Xizhou, Yanqi, Qiuci and Ka
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.4)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

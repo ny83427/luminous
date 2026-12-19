@@ -56,7 +56,7 @@ When Yisi asked about the city, the old soldier answered him too, in bits and pi
 
 "One question to frighten him, one to use him," said the old soldier. "Once he'd used him—that man's still in the camp now, looking after the grain."
 
-Later, when Shi Siming came up with more than twenty thousand horse to surround them, the governor opened the east gate and sent troops out, and the crossbowmen on the wall were divided into four squads, one loosing while the next stepped up, so that the arrows never broke off; he also set out a wall of spears along the Hutuo River, and the rebel horse charged several times and more than half of them went down. The next day an old man from a village came to report that five thousand rebel foot had come up from Raoyang, a hundred and seventy li in a day and a night, and were resting at a place called Fengbi south of Jiumen. The governor sent two thousand foot and two thousand horse, banners furled and drums muffled, along the river; when they reached Fengbi the rebels were sitting with their bowls in their hands, eating.
+Later, when Shi Siming came up with more than twenty thousand horse to surround them, the governor opened the east gate and sent troops out, and the rebel horse charged several times, and more than half of them went down, and they fell back. The next day an old man from a village came to report that five thousand rebel foot had come up from Raoyang, a hundred and seventy li in a day and a night, and were resting at a place called Fengbi south of Jiumen. The governor sent two thousand foot and two thousand horse, banners furled and drums muffled, along the river; when they reached Fengbi the rebels were sitting with their bowls in their hands, eating.
 
 "Not one left," said the old soldier.
 
@@ -84,7 +84,7 @@ He told it in great detail: which day in which ravine, under which rock he had h
 
 "Brother Nine was a good man," he said. "All the way, he shared his rations with me."
 
-Yisi's eyes were wet too. He thought of the western mouth of Jingxing: Feng Shouyi taking Old Iron's coin without a word and putting it away inside his coat. He thought of Feng Shouyi saying, *Same for you*.
+Yisi's eyes were wet too. That day at the western mouth of Jingxing, Feng Shouyi had taken Old Iron's coin and put it away inside his coat, and said nothing else but *Same for you*.
 
 "Old Iron is gone too," said Yisi.
 
@@ -316,7 +316,7 @@ When the sun was a pole's height in the sky, the rear of the rebel army was sudd
 
 At first Yisi could not see what had happened. He saw that under that great mass of motionless banners at the rebel rear a cloud of dust had risen, and in the dust there was shouting, coming closer. Then he saw clearly: it was Tang troops, two thousand or so, no banners, no drums, who had worked their way up from downstream along the riverbed of the Hutuo. It was just the hour when the rebels watered their horses at the river, and their camp was half empty.
 
-He thought of the horses he had counted that day in the graveyard, and of the old soldier's hand drawing the strip of cloth a little tighter.
+The watering hour he had seen that day, lying in the graveyard—so the old soldier had not asked about it for nothing.
 
 The rebel line wavered; first the rear fell back, then the front. Shi Siming's great banner moved north, moved fast.
 
@@ -414,4 +414,4 @@ Note: Li Guangbi's entry into Changshan, the questioning of An Siyi, the sortie 
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.5)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

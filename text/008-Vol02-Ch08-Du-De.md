@@ -92,9 +92,7 @@ His legs went soft. With his back against the cart-wall he slid slowly down, and
 
 The sky was grey. The north wind blew on his face, hard and dry; in the wind there was sand, and the smell of blood, and the smell of horse-sweat, and the scorched smell of wood burning somewhere. His ears hummed, as if many people were shouting a long, long way off.
 
-He thought of the threshing floor outside the walls of Jiumen. That day too he had lain on his back like this. The ball had flown back over his head, he had fallen on the ground rolled smooth and shining, and seen nothing, nothing but the sky, and the sky was blue. At the edge of the ground there had been a roar of shouting first, and halfway through it had broken off, so quiet he could hear the wheat straw rustle. He had lain there not knowing whether it had gone in, and just lain there, waiting. And then the drum had sounded.
-
-He thought too of that *hu* monk. That night he had sat down first on the stone in the courtyard and patted the place beside him for the *hu* monk to sit too, and the moon was very bright. He had said to the *hu* monk: from now on, if you're in a battle line and hear someone shout *Du De*, don't take it for anyone else. And the *hu* monk had said he would remember.
+That day on the threshing floor outside the walls of Jiumen, he had lain on his back like this too. The ball had flown back over his head, he had fallen on the ground rolled smooth and shining, and seen nothing, nothing but the sky, and the sky was blue. At the edge of the ground there had been a roar of shouting first, and halfway through it had broken off, so quiet he could hear the wheat straw rustle. He had lain there not knowing whether it had gone in, and just lain there, waiting. And then the drum had sounded.
 
 He lay there, waiting for that drum.
 
@@ -116,7 +114,7 @@ Last came a company of crossbowmen, twenty or thirty of them, crossbows on their
 
 Tie Qianshan saw him too, came over, and stopped in front of him. Yisi asked him where Du De was. Before Tie Qianshan could open his mouth, the boy spoke, in a voice so hoarse it could hardly be heard: "Uncle Du sent me over the bridge." When he had said that, he could say nothing more, and kept his head down, both hands clutching the hem of his coat.
 
-Tie Qianshan put out a hand and pressed the boy's shoulder, then turned his face to Yisi and said that he had been at the mouth of the pass that day and seen it all. He talked the way he always did, spitting the words out one at a time, a sentence and a pause. He said Du De's company, twenty-odd men, had held at the east end of the bridge for a cup of tea. The carts had all got across the bridge. It was too far, the crossbows could not reach, and the men on the ridges could only watch. Later there was no one left standing over there, and the rebels poured onto the bridge, poured up the slope, and when they came where the crossbows could reach, a thousand crossbows loosed together. After two volleys they fell back, afraid of an ambush in the mouth of the pass, and did not pursue again.
+Tie Qianshan put out a hand and pressed the boy's shoulder, then turned his face to Yisi and said that he had been at the mouth of the pass that day and seen it all. He talked the way he always did, a sentence and a pause. He said Du De's company, twenty-odd men, had held at the east end of the bridge for a cup of tea. The carts had all got across the bridge. It was too far, the crossbows could not reach, and the men on the ridges could only watch. Later there was no one left standing over there, and the rebels poured onto the bridge, poured up the slope, and when they came where the crossbows could reach, a thousand crossbows loosed together. After two volleys they fell back, afraid of an ambush in the mouth of the pass, and did not pursue again.
 
 "After dark, the governor sent us down to burn the bridge," said Tie Qianshan. "Before we burned it, we went over to look. He was lying at the foot of the cart-wall, face to the sky, his sword still in his hand. The hilt was stuck fast with blood, and we couldn't prise it loose. We couldn't prise it loose, so we buried him and the sword together. When we'd buried him, I took a handful of earth from his grave."
 
@@ -150,4 +148,4 @@ Note: The battle of Jiashan (Shi Siming falling from his horse, his topknot expo
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.5)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

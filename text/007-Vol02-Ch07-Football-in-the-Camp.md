@@ -32,9 +32,7 @@ The news went round toward evening. Yisi was sitting in camp having his dressing
 
 When Yisi heard it, he did not move for a long time.
 
-The things on the Jingxing road came back to him one by one. The Hu soldiers on the ridge, the jar of fire in the shrine, the hoofprints close-packed on the big road and the little road, the riverbed by the Mianman. Feng Shouyi's head hung on the Tumen Pass. Old Iron against the rock, his two hands over his belly, saying *can't hold it in now*.
-
-All these things that man had arranged. A man Yisi had never once seen, and now he was dead.
+Feng Shouyi's head hung on the Tumen Pass. Old Iron against the rock, his two hands over his belly, saying *can't hold it in now*. All these things on the Jingxing road that man had arranged. A man Yisi had never once seen, and now he was dead.
 
 He sat there with the Kaiyuan coin gripped in his hand. The man changing his dressings finished, gathered up the strips of cloth and left; the men shouting outside the tent drifted away; and still he gripped it.
 
@@ -58,7 +56,7 @@ The pitch was dug out for the occasion outside the city of Jiumen.
 
 East of the city there was a village whose people had all fled before the fighting, and at its edge they had left a threshing floor. A threshing floor is where farmers roll their wheat every year, so the earth was long since packed flat and hard; but it was only some thirty paces square, not big enough. Each side sent a hundred soldiers with spades and rammers to enlarge it.
 
-The man in charge of the work was an old squad leader from Governor Li's camp, a Hedong man who had farmed at home. First he had them pick the stones, grass roots and wheat stubble off the ground round the floor; then he had the newly added strip loosened; then water carried and poured on it until it was soaked through, and left overnight. Early next morning he had two stone rollers dragged from the village, put horses to them, and rolled them back and forth over the pitch until the ground shone and a foot left no print; and in the corners where the rollers could not reach, they rammed it hard, blow after blow. When the ball rolls on the ground, he said, if the ground isn't level the ball won't do what you tell it; if the ground isn't firm, a little play and the dust is up, and when men collide nobody can see anybody.
+The man in charge of the work was an old squad leader from Governor Li's camp, a Hedong man who had farmed at home. He had them pick the stones and grass roots clean, loosen the ground, soak it and leave it overnight; next day he had two stone rollers dragged over and rolled it until the ground shone and a foot left no print. When the ball rolls on the ground, he said, if the ground isn't level the ball won't do what you tell it; if the ground isn't firm, a little play and the dust is up, and when men collide nobody can see anybody.
 
 Yisi came to help with the work too. His right shoulder still had little strength in it, so he carried water with his left hand. When he had carried two buckets he stood at the edge and looked at the lie of the ground.
 
@@ -246,7 +244,7 @@ Yisi knelt there and did not move.
 
 "Tie Qianshan is my crossbowman," said Li Guangbi. "Forty-odd days in Changshan, and he didn't come down off that wall one day. Of my thousand crossbowmen, he shoots straightest."
 
-He stopped, and went on, his voice still not raised, the words falling one at a time:
+He stopped, and went on, his voice still not raised, the sentences falling one at a time:
 
 "His father asked you to look after him. He didn't ask you to take him out of my camp. My men—I don't give one away. Give you one today, and tomorrow someone comes for a second. If he were afraid to die, I wouldn't keep him. He's not afraid. So he stays with me, and finishes his father's war."
 
@@ -270,7 +268,7 @@ When Tie Qianshan had heard it he was not angry, nor disappointed; his face was 
 
 Yisi looked at him a long time without speaking.
 
-He thought of the first night on the Jingxing road, under the cliff, Old Iron gnawing a flatbread, breaking it in two, saying that father and son in one camp, either you watch me die or I watch you die; saying Guo Ziyi was a good man, but if you were talking about who could fight, it was Governor Li, and following him the boy would live a few years longer. At the time Yisi had taken it for idle talk. Kneeling just now before the platform, he had not remembered a word of it. He had wanted to look after Old Iron's son for him, and Old Iron himself had long since chosen his son's place for him.
+The first night on the Jingxing road, under the cliff, Old Iron had gnawed a flatbread, broken it in two, and said it: father and son in one camp, either you watch me die or I watch you die; Guo Ziyi was a good man, but if you were talking about who could fight, it was Governor Li, and following him the boy would live a few years longer. At the time Yisi had taken it for idle talk, and kneeling just now before the platform, he had not called it to mind either. He had wanted to look after Old Iron's son for him, and Old Iron himself had long since chosen his son's place for him.
 
 "Then listen," said Yisi. "From now on, when you go into battle, protect yourself first. Your pa told me to watch over you; I can't watch over you, so you'll have to watch over yourself."
 
@@ -392,7 +390,7 @@ He sat down on a stone in the courtyard and patted the place beside him for Yisi
 
 Du De said "Oh," and waited for him to go on.
 
-"My brother was eight years older than me," said Yisi. "Before I was as tall as a cartwheel, he was teaching me to kick a ball made from a blown-up sheep's bladder on the open ground outside the monastery gate. He taught me fiercely: if I kicked it badly, he made me fetch it and kick it again, and in half a day he'd have me fetching it a hundred times. When we two played we forgot the time; the sun would set and we wouldn't go home; we played till it was too dark to see the ball, and then played by the sound. My father was a priest at the monastery. He was busy in the daytime, and only came out to look for us after he had said the evening prayers. Sometimes he was very angry, and took one of us in each hand, and dragged us home by the ears. Sometimes he wasn't angry, and just stood at the edge watching, watched a long while, sighed, said nothing, and turned and went back first."
+"Before I was as tall as a cartwheel," said Yisi, "my brother was teaching me to kick a ball made from a blown-up sheep's bladder on the open ground outside the monastery gate. If I kicked it badly, he made me fetch it and kick it again, and in half a day he'd have me fetching it a hundred times. When we two played we forgot the time; the sun would set and we wouldn't go home; we played till it was too dark to see the ball, and then played by the sound. My father was a priest at the monastery. He was busy in the daytime, and only came out to look for us after he had said the evening prayers. Sometimes he was very angry, and took one of us in each hand, and dragged us home by the ears. Sometimes he wasn't angry, and just stood at the edge watching, watched a long while, sighed, said nothing, and turned and went back first."
 
 Du De laughed out loud.
 
@@ -423,7 +421,7 @@ Yisi turned his head to look at him.
 
 "You know poems?"
 
-Du De smiled. "Just the one. Wang Mojie wrote it, about football. My brother taught it me. He said the people of Chang'an kicked the ball clean up into the sky." He smiled again. "Round our way in Duling, the wildest player was a boy of the Wei family. A few years back I went home and ran into him on the threshing floor at the edge of the village—fifteen or sixteen, already in the palace as one of the Three Guards, and riding on the Sage's favour he swaggered sideways through the ward; one kick of his could knock over somebody's hen coop. Now there's a war on, who knows if he still plays."
+Du De smiled. "Just the one. Wang Mojie wrote it, about football. My brother taught it me. He said the people of Chang'an kicked the ball clean up into the sky." He smiled again. "Round our way in Duling, the wildest player was a boy of the Wei family. A few years back I went home and ran into him on the threshing floor at the edge of the village—fifteen or sixteen, swaggering sideways through the ward; one kick of his could knock over somebody's hen coop. Now there's a war on, who knows if he still plays."
 
 "You dreamed that dream too?" asked Yisi.
 
@@ -457,4 +455,4 @@ Yisi said: "I'll remember."
 
 ---
 
-**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.9 (translated from Chinese v0.9)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

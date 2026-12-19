@@ -4,13 +4,17 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the spring of the third year of Tianqi, in the Great Ming, a family named Song in the western outskirts of Xi'an Prefecture set out to build a house.
+"Clang—"
 
-The place was easy to reach: out through the west gate and two or three li to the southwest. By the road there stood a Buddhist temple, neither large nor small, called Chongren Temple, and around it, in front and behind, lay a few dozen households who grew wheat, grew vegetables, and in the slack season went into the city to sell their strength. The old people thereabouts all said that in the Tang dynasty this stretch had been inside Chang'an: wards inside the city, streets inside the wards, houses and shrines along the streets. A thousand years had gone by. The city had shrunk back, shrunk into the square, upright Xi'an Prefecture of the present day; the wards were gone, the streets were gone too, and nothing was left but broken brick and shattered tile under the ground. Whenever anyone dug a well or laid a foundation, the first spadeful would as often as not bring up half a grey brick, or a roof-tile end stamped with a pattern, and the children would carry it off to grind against a wall for fun.
+The spade struck something hard, and not the way it struck a brick: brittle, it jumped back up. The handle jarred in Old Zhong's palm, jarred till the web of his thumb went numb.
 
-So when the workmen the Song family had hired dug the foundation four feet or so deep and a spade struck something hard with a clang, nobody thought much of it. The master mason was surnamed Zhong, fifty-odd, who had spent half his life building houses west of the city; everyone called him Old Zhong. He drove his spade into the earth and swore: "Another rotten brick from some dynasty or other, and it's nicked my spade. Shunzi, take the mattock and dig round the side. Get it out and we'll use it for the pigsty."
+"Damn it!" Old Zhong shook out his hand and swore. "Another rotten brick from some dynasty or other, and it's nicked my spade. Shunzi, take the mattock and dig round the side. Get it out and we'll use it for the pigsty."
 
-His apprentice Shunzi took the mattock and dug for a while, then straightened his back. "Master, I can't find the edge of this brick. It's a ledge of stone, level, straight, and it goes on east."
+Old Zhong was fifty-odd, the leader of the few workmen digging the foundation, and had spent half his life building houses west of the city. Shunzi was his apprentice.
+
+This was the spring of the third year of Tianqi, in the Great Ming. In the western outskirts of Xi'an Prefecture a family named Song was building a house, and the foundation had been dug four feet or so deep. The place was easy to reach: out through the west gate and two or three li to the southwest. By the road there stood a Buddhist temple, neither large nor small, called Chongren Temple, and around it, in front and behind, lay a few dozen households who grew wheat, grew vegetables, and in the slack season went into the city to sell their strength. The old people thereabouts all said that in the Tang dynasty this stretch had been inside Chang'an: wards inside the city, streets inside the wards, houses and shrines along the streets. A thousand years had gone by. The city had shrunk back, shrunk into the square, upright Xi'an Prefecture of the present day; the wards were gone, the streets were gone too, and nothing was left but broken brick and shattered tile under the ground. Whenever anyone dug a well or laid a foundation, the first spadeful would as often as not bring up half a grey brick, or a roof-tile end stamped with a pattern, and the children would carry it off to grind against a wall for fun. So, strange as that sound had rung, Old Zhong thought nothing of it.
+
+Shunzi took the mattock and dug for a while, then straightened his back. "Master, I can't find the edge of this brick. It's a ledge of stone, level, straight, and it goes on east."
 
 "If it goes on east, dig east."
 
@@ -46,13 +50,13 @@ Shunzi said: "Then somebody smashed it, and somebody looked after it."
 
 Old Zhong thought, could not say, and so said nothing.
 
-They drew a few buckets from the well and washed the mud and rotten felt off the face of the stele bit by bit. When they had washed as far as the top, a triangular head appeared, and on it nine large characters, three to a column, running downward. Those who could read crowded close and read them out one character at a time:
+They drew a few buckets from the well and washed the mud and rotten felt off the face of the stele bit by bit. When they had washed as far as the top, a triangular head appeared, and on it nine large characters, three to a column, running downward. Those who could read crowded close and read them out, pausing on each character:
 
 *The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom.*
 
 When they had finished reading, the people standing round looked at one another. Daqin—nobody had heard of it. The Luminous Religion—still less. The old monk from Chongren Temple squeezed to the front and bent over it a good while: "Not one of ours." Higher still, in the peak of the stele's head, something else was carved: at the bottom a lotus flower, and standing on the lotus a cross, and on each of the cross's four ends three small round beads, like flowers, or like stars, with clouds all round. The old monk looked at the lotus, murmured the Buddha's name once, and said no more.
 
-The news travelled into the city; officials of Xi'an Prefecture came out to look, and having looked, said the stele was of great age and must not be carelessly destroyed; they had it moved into Chongren Temple and set upright, a pavilion built over it against wind and rain, and several rubbings taken back to the yamen. So the stele was set up again. From the day it was laid down to the day it stood again, more than seven hundred and seventy years had passed.
+The news travelled into the city; officials of Xi'an Prefecture came out to look, and having looked, said the stele was of great age and must not be carelessly destroyed; they had it moved into Chongren Temple and set upright, a pavilion built over it against wind and rain, and several rubbings taken back to the yamen. So the stele was set up again.
 
 ---
 
@@ -61,8 +65,6 @@ In the autumn of the first year of Chongzhen, a man from the Western Ocean came 
 His Chinese name was Zeng Dezhao. He was Portuguese, a father of the Society of Jesus. This was his second Chinese name. More than ten years earlier, preaching in Nanjing, the name he used had been Xie Wulu. That year a vice-minister of the Nanjing Ministry of Rites had sent up memorial after memorial saying that the Westerners were gathering crowds to preach, privately making calendars and plotting rebellion; the church of the Lord of Heaven in the city was sealed, its people arrested, and two Western fathers were shut in wooden cages, carried all the way from Nanjing to Guangdong, and driven out of the country; he was one of them. He lived some years in Macao, waited till the wind had died down, changed his name, and came back in through Guangdong. Believers who had known him called him Master Xie at first, and then little by little corrected themselves and called him Master Zeng. If anyone asked, he would smile: "The name has changed; the man is the same man."
 
 What the men who denounced them said most, in those days, was: a depraved teaching of barbarians, unknown in antiquity, of no known origin. That was why Li Zhizao was so glad when a rubbing of this stele reached Hangzhou. Li Zhizao had passed the palace examination in the Wanli reign and been baptized by Matteo Ricci; in those years he lived in a hut between the Lingyin and Tianzhu temples at Hangzhou. A scholar of Qiyang, Zhang Gengyu, had taken a rubbing and sent it to him, asking in his letter: "This teaching we have never heard of before—can it be the holy teaching that Master Ricci brought?" Li Zhizao read it through, took up his brush, and wrote an essay, *After Reading the Luminous Stele*, and at its very beginning answered him: "I have read it; it is indeed so." He said that the Luminous Teaching of the stele was the very holy teaching the Western gentlemen brought today; nine hundred and ninety years ago it had come to Chang'an, had received an edict from the Emperor Taizong, and the chief minister Fang Xuanling had gone to the western outskirts with an honour guard to welcome it. Unknown in antiquity? It was already there in Zhenguan. From Hangzhou the rubbing was copied and sent on to Beijing and to Macao, and went to Europe by ship; later a father named Nicolas Trigault put the inscription into Latin.
-
-The same welcome, a hundred-odd years later, reached France, and Voltaire read it quite otherwise. He said the stele claimed the monk had come riding the blue clouds, watching the winds all the way, and that the Son of Heaven sent a grand secretary out of the city to meet him and promptly built him a church—what foreign monk ever had such a reception? Even the name Alopen, he found, sounded like the name of some old Spaniard. This, he said, was plainly a pious fraud. Li Zhizao never imagined that, and neither did Zeng Dezhao.
 
 But of all the fathers in China, not one had yet seen the stele with his own eyes. Zeng Dezhao set out from the south, travelled several months, reached Xi'an, and early the next morning went out through the west gate.
 
@@ -102,7 +104,7 @@ He put out his hand and pressed it on those two characters.
 
 Then he went round to the foot of the stele and matched, line by line, the few letters copied in Terrentius's letter; at the third line they matched. He put out his hand again and pressed it on that chain of curling Syriac letters.
 
-One name was on the face of the stele, in the characters of the Tang; one name was at the foot of the stele, in the letters of Balkh. With his two hands, one on each, he pressed them, pressed them till the sun shone into the pavilion. He thought of the wooden cage in Nanjing, of Macao, of the believers who had known him calling him Master Xie at first and later Master Zeng.
+One name was on the face of the stele, in the characters of the Tang; one name was at the foot of the stele, in the letters of Balkh. With his two hands, one on each, he pressed them, pressed them till the sun shone into the pavilion.
 
 The old gatekeeper stood outside the pavilion watching this man from the Western Ocean stretch out his two arms, one hand pressing the face of the stele and one hand pressing its foot, as if he meant to take the whole great stone into his arms.
 
@@ -122,4 +124,4 @@ Notes:
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

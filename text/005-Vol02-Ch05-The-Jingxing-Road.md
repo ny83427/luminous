@@ -6,11 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the second month of the fifteenth year of Tianbao, Li Guangbi led more than ten thousand foot and horse of Shuofang and Hedong out through Jingxing into Hebei.
+Shi Siming had held the city of Changshan under siege for more than forty days.
 
-Li Guangbi was a Khitan; his father had been deputy military governor of Shuofang. He had grown up in the army, and kept his troops under the strictest discipline; the men in camp feared him more than they feared Guo Ziyi. When he entered Hebei, Changshan had just been lost and won back, and once won back was about to be lost again. The rebel general Shi Siming, with more than twenty thousand horse, was turning back from Raoyang to bear down on it. Li Guangbi entered the city of Changshan and shut the gates, and Shi Siming arrived after him and ringed the city so close that not a drop of water could get through.
-
-The siege lasted more than forty days.
+In the second month of the fifteenth year of Tianbao, Li Guangbi had led more than ten thousand foot and horse of Shuofang and Hedong out through Jingxing into Hebei. Li Guangbi was a Khitan; his father had been deputy military governor of Shuofang. He had grown up in the army, and kept his troops under the strictest discipline; the men in camp feared him more than they feared Guo Ziyi. When he entered Hebei, Changshan had just been lost and won back, and once won back was about to be lost again. The rebel general Shi Siming, with more than twenty thousand horse, was turning back from Raoyang to bear down on it. Li Guangbi entered the city of Changshan and shut the gates, and Shi Siming arrived after him and ringed the city so close that not a drop of water could get through.
 
 In the west, Guo Ziyi was putting his main army in order and at the same time sending messengers to Changshan. Three times he sent letters. The first messenger died on the way; the second was never heard of again; the third got through, and brought back one sentence from Li Guangbi: the city was nearly out of arrows.
 
@@ -20,7 +18,7 @@ At the end of the third month Guo Ziyi was to send another letter. This time he 
 
 Their leader was Tie Wanquan of the scouts' battalion—the same Old Iron who had backed Yisi to win a bout on the parade ground and spent his winnings treating the men to mutton.
 
-Old Iron had been a scout in the Hedong army for twenty years. He loved to laugh, and when he laughed it was loud enough to be heard two tents away; but everyone in camp knew that laugh as Old Iron might, he never did a sloppy piece of work. He had travelled the Jingxing road at least ten times. Which stretch had a spring beside it, which pass was good for hiding men, under which stone lay last year's horse dung—he could tell you with his eyes shut.
+Old Iron had been a scout for twenty years, first in the Hedong army and later, transferred, in Shuofang. He loved to laugh, and when he laughed it was loud enough to be heard two tents away; but everyone in camp knew that laugh as Old Iron might, he never did a sloppy piece of work. He had travelled the Jingxing road at least ten times. Which stretch had a spring beside it, which pass was good for hiding men, under which stone lay last year's horse dung—he could tell you with his eyes shut.
 
 Guo Ziyi called him and Yisi into his tent together.
 
@@ -166,7 +164,7 @@ Yisi put the cypress twigs back, put the stone back in the hole, walked quickly 
 
 Old Iron looked at him.
 
-"They don't light fires and cook here," said Yisi. "They cook somewhere else and leave the fire here. There's a jar of fire behind the altar, with cypress over its mouth, and a little smell of benzoin in the room. They're fire-worshipping Hu soldiers. Fire is their god; it mustn't go out. Rather than let it die they'll risk being seen keeping it. They've gone out, and after dark they'll be back."
+"They don't light fires and cook here," said Yisi. "They cook somewhere else and leave the fire here. There's a jar of fire behind the altar, with cypress over its mouth, and a little smell of benzoin in the room. They're fire-worshipping Hu soldiers. Fire is held sacred among them; it mustn't go out. Rather than let it die they'll risk being seen keeping it. They've gone out, and after dark they'll be back."
 
 Every face changed. Old Iron asked nothing, and swung up onto his horse.
 
@@ -230,7 +228,7 @@ There was no other way. They had to cross.
 
 Old Iron reined in at the bank, looked once upstream and once down, and pointed to a stretch of river. "This bit's shallow. In summer a horse can wade it. If we cross, it's here."
 
-Yisi looked at the ice where he pointed. Snow lay on it, and it looked level all over; where it was thick and where thin beneath, nobody could say. But it was not the snow he was looking at; it was the colour of the ice showing through the snow. In some places it was whitish, in some places bluish. The white was old ice, frozen all winter, thick; the blue was new ice, melted a few days ago and frozen again, thin. On the river outside Balkh, every spring, he and his brother had crossed by looking at the ice just like this.
+Yisi looked at the ice where he pointed. Snow lay on it, and it looked level all over; where it was thick and where thin beneath, nobody could say. But it was not the snow he was looking at; it was the colour of the ice showing through the snow. In some places it was bluish and clear; in some places it was whitish, clouded dark. The blue was old ice, frozen all winter, solid; the white had melted a few days ago and frozen again, and was full of air bubbles inside: it looked thick, but under weight it would crumble. On the river outside Balkh, every spring, he and his brother had crossed by looking at the ice just like this.
 
 "It's shallow, but the middle part is new ice," said Yisi. "I'll go first. Follow my horse's hoofprints, and don't put a foot wrong."
 
@@ -238,7 +236,7 @@ He rode out onto the ice. He did not go fast. Now left, now right, he made a win
 
 They got across.
 
-The pursuers reached the bank and did not stop. They charged straight out onto the ice. They did not follow the hoofprints; they took whatever way was shortest. The two in front, in iron armour on big horses, reached the bluish stretch in the middle of the river, and the ice gave a crack and split open.
+The pursuers reached the bank and did not stop. They charged straight out onto the ice. They did not follow the hoofprints; they took whatever way was shortest. The two in front, in iron armour on big horses, reached the whitish stretch in the middle of the river, and the ice gave a crack and split open.
 
 Two horses and their riders went down into the hole together. The one behind could not rein in in time and slid in after them. The rest milled about on the far side, and did not dare set foot on the ice again.
 
@@ -396,7 +394,7 @@ The officer turned to go, and Yisi caught hold of his sleeve.
 
 "West of the city," said Yisi. "Where the Mianman River turns east. On the riverbed, a great blue-grey boulder like an ox's back. In the cleft behind the rock, on the river side, there are two men. One with an arrow in his leg, one with an arrow in his back. Outside the cleft, on a flat stone, three stones piled one on another. That's the mark."
 
-He said it all in one breath, very slowly, one word at a time, and when he had finished, he said it all again.
+He said it all in one breath, very slowly, and when he had finished, he said it all again.
 
 The officer looked at him, nodded, and had the man beside him write it down.
 
@@ -406,4 +404,4 @@ He wanted to ask who it was who had got in, but the words would not come out. Hi
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.4)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
