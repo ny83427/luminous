@@ -8,13 +8,9 @@
 
 On the twenty-seventh day of the ninth month of the second year of Zhide, before it was light, fog rose over the fields southwest of Chang'an.
 
-By that year Chang'an had been in rebel hands a year and three months. The Son of Heaven was at Fengxiang, the Retired Emperor in Shu, and between the two capitals, through the thousand *li* of the Guanzhong plain, there were refugees and burned villages everywhere. Half a month before, the Prince of Guangping, Marshal of the Armies of the Empire, with his Deputy Marshal Guo Ziyi, had led a hundred and fifty thousand men of Shuofang, Anxi, the Uighurs, the southern tribes and the Arabs—two hundred thousand, it was claimed—east from Fengxiang, and camped some days on the west bank of the Feng.
-
 On the twenty-seventh, before light, the grand army crossed the Feng and drew up north of Xiangji Temple. On the west it rested on the Feng, on the east was a broad plain, and for ten *li* the banner companies stretched one after another without a break. Li Siye led the Anxi troops as the vanguard, Guo Ziyi the Shuofang troops as the centre, Wang Sili the rear, and Pugu Huai'en, with the Uighur *yabghu*'s four thousand horse, was posted west of the centre, by the Feng.
 
 The rebels came out too. An Shouzhong, Li Guiren and Tian Qianzhen, with a hundred thousand men, drew up in one long line north of the Tang army, their backs to the walls of Chang'an. The two sides were no more than a few *li* apart; before the fog came, when the wind blew south, you could hear the horses neighing on the other side.
-
-Four months before, Guo Ziyi had suffered a great defeat at the Qing Canal, weapons and armour strewn over the ground, and fallen back all the way to Wugong. If they were beaten again this time, who knew what year Chang'an would be won back? Everyone in camp understood this, and so those few days the camp was unusually quiet; even the cursing grew less.
 
 When Old Duan told of this battle afterwards, he always began with the fog.
 
@@ -192,7 +188,7 @@ The grand army had crossed the Feng and drawn up its lines while it was still da
 
 When the first piece had dissolved, Wei Three came back.
 
-Wei Three tumbled off his horse in front of Guo Ziyi's and reported those few sentences word for word: horses had gone through the first canal, during the night, going east, the dung was warm, there were no birds in the willows to the east.
+Wei Three tumbled off his horse in front of Guo Ziyi's and reported those few sentences one by one: horses had gone through the first canal, during the night, going east, the dung was warm, there were no birds in the willows to the east.
 
 When Guo Ziyi had heard it he sent a man west to report to Pugu Huai'en, sent another to tell Shi Jingzhong, and had Wei Three go to Pugu's side too, to guide the Uighurs when he got there. The man who went came back and said that on General Pugu's side the Uighurs were already saddling up, and had bound their horses' muzzles.
 
@@ -314,7 +310,7 @@ The rebel horse charged up to the wall. The blades came down. Horses fell, and m
 
 The wall took a step forward.
 
-Yisi had seen men who did not fear death. Du De drew the rearguard lot, said he would hold for the time it takes to drink a cup of tea, and never came back. Old Iron on the bank of the Mianman, a spear through his belly, still talking to him about Lock. He had never seen a man strip to the waist and step forward, and a vanguard that had already broken stand firm.
+Yisi had seen men who did not fear death, but he had never seen a man strip to the waist and step forward, and a vanguard that had already broken stand firm.
 
 He had watched the roads for Guo Ziyi for two years. How deep a canal was, when fog would clear, whether horse dung had gone cold—these he could see. How this man made the men who were running back stand—he watched it, and could not see.
 
@@ -486,7 +482,7 @@ There were several more gashes on him, one on his shoulder, one under his ribs, 
 
 Yisi looked at his boots.
 
-He thought of that rainy day at Wugong, sitting on the cart shaft pouring the water out of his boots, and it came out red. He had looked at it a long time.
+That rainy day at Wugong, sitting on the cart shaft pouring the water out of his boots, it had come out red too.
 
 Behind the wall, too, men were falling.
 
@@ -522,9 +518,7 @@ He did not count any further.
 
 ---
 
-The battle went on until dark. The histories say that it lasted from noon to the hour of *you*, that the Tang army took sixty thousand heads, and that of the rebels who fell into the ditches and died, two or three in ten. The histories record that Li Siye stood bare-chested before the line with his blade and killed more than ten men—some books say several dozen—before the line held; record that he led the vanguard forward with long blades like a wall, first in the ranks, crushing all before him, and went round behind the rebel camp to take it front and back with the Uighurs; record that wounded he still charged on, and his blood soaked through his boots. They record that Pugu Huai'en shed his armour, took up a lance, and drove straight into the rebel line. The ambush of horse in the canals to the east the histories record too, saying "the scouts learned of it."
-
-At dark, the rebels fell back. They fell back into the city of Chang'an, and on the road many more died—fallen into ditches, trampled by their own—and no one counted. On the Tang side, many died too. The wounded were carried back from the front and laid in rows in the wheatfields, and when there was no more room, along the canal banks.
+The battle went on until dark, and then the rebels fell back. They fell back into the city of Chang'an, and on the road many more died—fallen into ditches, trampled by their own—and no one counted. On the Tang side, many died too. The wounded were carried back from the front and laid in rows in the wheatfields, and when there was no more room, along the canal banks.
 
 Yisi was in the saddle all the while.
 
@@ -554,4 +548,8 @@ Yisi's hand lay on Wei Three's eyes a long time.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.4)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+Note: The battle of Xiangji Temple, the histories record, lasted from noon to the hour of *you*, and sixty thousand heads were taken. Li Siye, bare to the waist and holding a long blade, stood before the line and killed several dozen men, and the line held again; then he led the vanguard forward, each man with a long blade, like a wall, himself first in the ranks, crushing all before him; and with the Uighurs he came out behind the rebel line and took it from both sides. The rebels had hidden picked horsemen east of their line, meaning to fall on the rear of the imperial army; "the scouts learned of it," and Pugu Huai'en led the Uighurs against them and destroyed them almost to a man (*Zizhi Tongjian*, ch. 220). That it was Yisi who spotted the horsemen hidden in the eastern canal is the novel's invention.
+
+---
+
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

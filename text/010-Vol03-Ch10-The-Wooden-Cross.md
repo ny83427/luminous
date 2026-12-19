@@ -92,7 +92,7 @@ Jingjing stood before the graves and did not know what to do.
 
 He had never seen his grandfather, nor his grandmother. Pa seldom spoke of them. He knew only that his grandmother had had two sons, the elder gone to the two rivers and the younger to Chang'an. After his grandfather died she had stayed alone in Balkh, keeping her husband's grave, for six more years.
 
-The elder Ahad changed into a white robe. He had carried it all the way from Lingzhou, wrapped in oilcloth the whole time, and Jingjing had never seen him wear it. He stood before the two graves, opened his book, and read a long passage. He read very slowly, word by word, not the way he prayed on the road. Jingjing could tell that this was what was read for the dead.
+The elder Ahad changed into a white robe. He had carried it all the way from Lingzhou, wrapped in oilcloth the whole time, and Jingjing had never seen him wear it. He stood before the two graves, opened his book, and read a long passage. He read very slowly, not the way he prayed on the road. Jingjing could tell that this was what was read for the dead.
 
 In the middle of it the elder stopped and looked back at Jingjing. Jingjing understood, and knelt. He did not know what to say, so he said the evening praises Pa had taught him.
 
@@ -154,7 +154,7 @@ One evening, for the first time, he came to Jingjing of his own accord, squatted
 
 "Put: Arab soldiers wear black, carry black banners, strong horses, short bows, curved swords. Don't dig ditches round camp; sentries posted on all four sides, and posted far out."
 
-Jingjing wrote it down word by word. There were some characters he could not write, and Old Duan taught him. Old Duan did not know many characters, but he knew these.
+Jingjing wrote it down stroke by stroke. There were some characters he could not write, and Old Duan taught him. Old Duan did not know many characters, but he knew these.
 
 "What do you want it written down for?" Jingjing asked.
 
@@ -220,7 +220,7 @@ As soon as Jingjing came in, the first thing he saw was the cross.
 
 Its four ends were rounded, like four leaves.
 
-His heart jumped. He thought of the cross in the old man's hands in the church at Balkh, and of the one on his own chest. He did not dare ask, and took his eyes off the wall.
+His heart jumped. The cross in the old man's hands in the church at Balkh, the one on his own chest: their four ends were rounded too. He did not dare ask, and took his eyes off the wall.
 
 Behind the desk sat a man.
 
@@ -282,8 +282,6 @@ At the very end his uncle paused, and asked the question Jingjing had been waiti
 
 Jingjing raised his head.
 
-He thought of the Yellow River outside Lingzhou, where you could not stop on the ice. He thought of the mound beyond the Jade Gate, the arrowhead in Uncle Duan's arm, the scripture held to the elder Ahad's chest. He thought of the Pamirs, the wind in the passes, the elder's cold hand under the rock face. He thought of the two graves behind the church in Balkh, one overgrown with camel thorn, one still yellow earth.
-
 "It's open," said Jingjing. "I've travelled it once."
 
 His uncle looked at him.
@@ -342,7 +340,7 @@ His uncle said: "The Patriarch has agreed. The Patriarchate is sending people ba
 
 Jingjing's heart jumped.
 
-"Twenty-four monk-soldiers," said his uncle, "and seven teachers. The teachers are all past forty-two, all ordained at the Patriarchate, all able to preach, baptise and set rules. The monk-soldiers are to guard the road, and the men."
+"Twenty-four men to guard the road," said his uncle, "and seven teachers. The teachers are all past forty, all ordained at the Patriarchate, all able to preach, baptise and set rules. The twenty-four are not monks. They are believers, most of them old soldiers, to guard the road, and the men."
 
 He paused, and went on: "Your father writes that in the monastery at Chang'an people are frightened, many have already scattered, and scriptures have been lost. These men are not going to enjoy themselves. They're going to find the scattered ones and bring them back, one by one."
 
@@ -490,4 +488,4 @@ Now he knew how it was tied.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.4)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

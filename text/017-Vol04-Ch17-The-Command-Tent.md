@@ -262,7 +262,7 @@ Shi Jingzhong said: "Yes."
 
 As he lifted the curtain he looked back once at Yisi, said nothing, and went out.
 
-Hun Shizhi came after, and as he passed Yisi he put out his fist and thumped him on the shoulder. Not hard. He did not speak; he grinned, his half-missing ear twitched, and he went.
+Hun Shizhi came after, and as he passed Yisi he put out his fist and thumped him on the shoulder. Not hard. He did not speak; he grinned, and went.
 
 ---
 
@@ -318,4 +318,4 @@ Before dawn, the fog rose.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.4)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

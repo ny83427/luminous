@@ -124,7 +124,7 @@ Narsai looked at it a long time.
 
 When he had said it he felt he had not said it quite right, and added: "That's what Pa said. The dictionaries don't necessarily say so."
 
-Narsai did not smile. He said the character over once. *Shi.* And again. *Shi.* He said it very heavily, the sound jumping out, the way he read the law.
+Narsai did not smile. He said the character over once. *Shi.* And again. *Shi.* He said it very heavily, like driving nails, the way he read the law.
 
 Then he began to write.
 
@@ -154,13 +154,13 @@ He came latest. Jingjing thought he was not coming and was about to blow out the
 
 Yonan came in and sat down across the table. He looked at the oil saucer, then at Jingjing, and smiled a little.
 
-"I'll learn four characters," he said.
+"I'll learn two characters," he said.
 
-"Which four?"
+"Which two?"
 
-"*Lotus cross.*"
+"The *shi* of the cross. The *lian* of the lotus."
 
-Jingjing was a little surprised. He had been able to say that word since he was three. On the lintel of the monastery in Chang'an, on the gate of the monastery in Lingzhou, under the wooden cross that hung round his own neck—there was always a lotus holding it up. The people of the monastery said it every day, *lotus cross*, *lotus cross*, said it like *eat rice*. In Tang writing it was four characters: 蓮花十字.
+Jingjing was a little surprised. A cross with a lotus holding it up: it was so on the lintel of the monastery in Chang'an, so on the gate of the monastery in Lingzhou, so on the wooden cross that hung round his own neck. He had known it since he was three. In Tang writing the cross was 十字, and 十 was its first character; the lotus was 蓮花, and 蓮 was its first.
 
 "The elder can't write it?"
 
@@ -168,7 +168,7 @@ Jingjing was a little surprised. He had been able to say that word since he was 
 
 So Jingjing taught him.
 
-十, *ten*, the cross shape, one stroke across and one down, Yonan learned at once. 字 was not hard either: a roof on top, 子 underneath. For 花, the grass radical with 化 below, he wrote it three times and had it.
+十, *ten*, the cross shape, one stroke across and one down, Yonan learned at once.
 
 The hardest was 蓮, *lotus*.
 
@@ -178,7 +178,7 @@ Under the grass radical came 連, and the walking radical of 連—a dot, then a
 
 Yonan's hand was very thin, the tendons standing out on its back one by one. Holding it, Jingjing felt how cold it was.
 
-Yonan wrote it again himself. He wrote one and smoothed it out; wrote another, smoothed it out. The three characters before it together he had written fewer than ten times; this one *lotus* he wrote more than twenty.
+Yonan wrote it again himself. He wrote one and smoothed it out; wrote another, smoothed it out. The 十 he had written twice; this one *lotus* he wrote more than twenty times.
 
 Jingjing yawned and said: "That's a hard one. It took me a long time to learn it too."
 
@@ -212,7 +212,7 @@ Yonan paused.
 
 "He was busy then," he said.
 
-He rose and brushed a little sand off his clothes. Jingjing took down the four characters he had written on the board—they were on a sheet of paper—and gave them to him to take back and practise from.
+He rose and brushed a little sand off his clothes. Jingjing took down the two characters he had written on the board—they were on a sheet of paper—and gave them to him to take back and practise from.
 
 Yonan took it, glanced at it, folded it, and put it inside his robe.
 
@@ -250,7 +250,7 @@ East was Fengxiang. Pa was at Fengxiang.
 
 The next morning Jingjing went into the sanctuary and passed by Yonan's sand tray.
 
-In the sand were written four characters: 蓮花十字, *lotus cross*.
+In the sand were written two characters: 十, 蓮.
 
 The sand under the *lotus* was shallower than elsewhere, as if it had been smoothed out many times. In the topmost *lotus*, the walking stroke trailed neither too short nor too long, just right.
 
@@ -258,4 +258,4 @@ Jingjing looked at it and felt rather pleased with himself. He thought: that cha
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.3)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

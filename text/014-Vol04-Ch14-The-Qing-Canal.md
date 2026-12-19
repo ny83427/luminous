@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-The spring of the second year of Zhide was slow in coming.
+That year spring was slow in coming.
 
-In the first month An Lushan died, killed by his son An Qingxu. When the news reached the camp, someone burned a few joints of bamboo that went off crack-crack-crack, and was cursed by a commandant: the rebels weren't wiped out yet, what was he setting off firecrackers for? The man who had burned the bamboo took the cursing without minding, and squatted behind the tents chuckling.
+In the first month of the second year of Zhide An Lushan died, killed by his son An Qingxu. When the news reached the camp, someone burned a few joints of bamboo that went off crack-crack-crack, and was cursed by a commandant: the rebels weren't wiped out yet, what was he setting off firecrackers for? The man who had burned the bamboo took the cursing without minding, and squatted behind the tents chuckling.
 
 At the end of the first month Guo Ziyi led his troops out from Luojiao, took Fengyi, then took Hedong. Hedong lay between the two capitals; with it in hand, Chang'an and Luoyang were half cut apart. Everyone in camp said that this year they ought to be going back to Chang'an.
 
@@ -100,9 +100,7 @@ They were Tang drums.
 
 ---
 
-That morning, in the command tent, it went like this.
-
-Just after daybreak the western party of scouts came back first and said the rebels had struck camp and were going towards the city. Not long after, the northern party came back too and said the same. The third party came back, and it was the same.
+That day, just after daybreak, the western party of scouts came back first and said the rebels had struck camp and were going towards the city. Not long after, the northern party came back too and said the same. The third party came back, and it was the same.
 
 Zheng Lin was already armoured and standing at the tent entrance. The officers in the tent said it one after another: the rebels had gone, go after them.
 
@@ -118,7 +116,7 @@ Zheng Lin reddened and said he would go and call them back.
 
 Someone else ran in to report that the troop of horsemen was already tangled up with the rebel rearguard.
 
-If they sounded the recall now, the troop would turn and run, the rebel rearguard would wheel and chase them, and the whole troop would be lost over there. If they did not, they would have to send men to support it; send one troop and one troop wouldn't be enough, they'd have to send a battalion; and once a battalion was sent, it was not much different from throwing in the whole army.
+Wang Sili said in a low voice at his side: "Sound the recall now and that troop turns and runs, and the whole lot of them are lost over there. Don't sound it, and they have to be supported. One troop won't be enough, it'll take a battalion, and once a battalion goes in, you might as well throw in the whole army."
 
 "Pursue," said Guo Ziyi.
 
@@ -404,4 +402,4 @@ Yisi said: "All right."
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.6)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

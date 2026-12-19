@@ -28,7 +28,7 @@ Chang'an had fallen. It had fallen in the sixth month of last year. The Son of H
 
 And one more thing. In the first month, An Lushan had died. His own son had killed him.
 
-As Jingjing listened his head was in a whirl. Chang'an had fallen. He thought of the monastery in the Yining Ward, of the great locust tree at the monastery gate, of the people in the monastery. Where were they now?
+As Jingjing listened his head was in a whirl. Chang'an had fallen. The monastery in the Yining Ward, the great locust tree at the monastery gate, the people in the monastery—where were they now?
 
 Then he thought: Pa is with Lord Guo. Lord Guo is at Fengxiang. Pa is at Fengxiang.
 
@@ -54,7 +54,7 @@ The twenty-four monk-soldiers in the courtyard knelt too.
 
 Old Duan and Xu Jing stood at the courtyard gate, not knowing whether to kneel or not. Xu Jing glanced at Old Duan. Old Duan thought about it and went to take off his felt cap—and only then remembered that the cap was still on Jingjing's head. He reached over, took the cap off Jingjing's head, and held it in his own fist.
 
-Jingjing stood between them. He looked at the grey robes kneeling in the grass, and suddenly thought of the church at Balkh, of the two old men under the mulberry tree.
+Jingjing stood between them. He looked at the grey robes kneeling in the grass. The church at Balkh, the two old men under the mulberry tree, seemed to be right before his eyes.
 
 He knelt too.
 
@@ -150,7 +150,7 @@ One day Jingjing saw the woman crying as she washed clothes. Ishaq stood beside 
 
 The woman looked at the half flatbread and cried harder.
 
-Only later did Jingjing learn that that day a soldier had come into the city, fled back from the east, and said that the company her husband was in had all died outside Tong Pass.
+That day a soldier had come into the city, fled back from the east, and said that the company her husband was in had all died outside Tong Pass.
 
 ---
 
@@ -254,4 +254,4 @@ Yonan was looking east too.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.2)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

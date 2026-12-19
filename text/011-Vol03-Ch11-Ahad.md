@@ -48,7 +48,7 @@ The door opened, and a young woman came out carrying a child. She saw a crowd of
 
 The elder said a few words to him. At first the man's face was guarded; as he listened it changed, and he turned and called into the house again. Out came an old woman leaning on a stick, peering at the elder through narrowed eyes.
 
-Only later did Jingjing learn that the man was the grandson of the elder's younger brother. The elder's brother had died more than ten years before, and the elder's father and mother long before that. The man had rebuilt the house a few years ago; the old house had fallen down, and only the tree was left.
+The man was the grandson of the elder's younger brother. The elder's brother had died more than ten years before, and the elder's father and mother long before that. The man had rebuilt the house a few years ago; the old house had fallen down, and only the tree was left.
 
 The old woman was the elder's brother's wife. When the elder left, she had not yet married into the family.
 
@@ -144,7 +144,7 @@ From that day Jingjing taught alongside the elder. The elder taught the speaking
 
 It took Jingjing more than a month to know all seven teachers apart.
 
-Ishaq was the fattest. He was too fat to ride a horse and could only ride a camel, and after carrying him all day the camel would pant half the night. He loved to laugh, and when he laughed his eyes narrowed to slits. Whenever anyone in the caravan quarrelled, he was the one who went to make peace. His way of making peace was very simple: first he gave each of the two a piece of dry flatbread, and once their mouths were full they could not quarrel.
+Ishaq was the fattest. No horse could carry him, so he could only ride a camel, and after carrying him all day the camel would pant half the night. He loved to laugh, and when he laughed his eyes narrowed to slits. Whenever anyone in the caravan quarrelled, he was the one who went to make peace. His way of making peace was very simple: first he gave each of the two a piece of dry flatbread, and once their mouths were full they could not quarrel.
 
 Babai was the thinnest. His fingers were long and fine, and there was always black under his nails: ink. He had charge of all the scriptures in the caravan, and every evening he opened the chests that held them and counted the rolls one by one, and when he had counted them wrapped them in oilcloth again. One night a great wind blew, sand rattling against the tents, and Jingjing woke and saw Babai lying across the scripture chests, holding the oilcloth down with his own body, all night.
 
@@ -154,7 +154,7 @@ Haddad's skin was the darkest, and his eyes were black and shining. In his youth
 
 The left side of Gabriel's face had been burned, the skin wrinkled, his left eye no more than a slit. The first time Jingjing saw him he shrank back in fright. Gabriel was not offended. He said with a smile that when he was little the house caught fire and he went in to save his sister; his sister was saved, his face was not. His voice was very beautiful and very gentle, and in the evenings after the Tang lessons he would sit by the fire and tell stories from the scriptures. He told of Noah, of Abraham, of Joseph sold into Egypt by his brothers. When he told of Joseph, one of the young monk-soldiers wept.
 
-Narsai did not talk much, nor laugh much. His brow ridge was very high, his nose very straight, his eyes like two stones. When Gabriel told stories in the evening he never went to listen, but sat alone in his tent saying his prayers. Once Jingjing passed the door of his tent and heard him reciting a passage of the law, very fast, one word jumping out at a time, like a man driving nails.
+Narsai did not talk much, nor laugh much. His brow ridge was very high, his nose very straight, his eyes like two stones. When Gabriel told stories in the evening he never went to listen, but sat alone in his tent saying his prayers. Once Jingjing passed the door of his tent and heard him reciting a passage of the law, very fast, word by word, like a man driving nails.
 
 At the Tang lessons he learned slowest of all, and tried hardest. When the elder said a sentence, the others repeated it once; he repeated it three times. If he did not get it right he frowned and said it over and over to himself until he did.
 
@@ -256,7 +256,7 @@ The elder Ahad did not lead the service himself. He asked Sabrisho to lead it, G
 
 Sabrisho led the service without a hair out of place, line by line, step by step, the way he kept the rules of the caravan. Gabriel preached on the prodigal son: how the son spent all his money abroad and was so hungry he fought the pigs for husks, and then came home, and his father saw him a long way off and ran to him and embraced him. His voice was very gentle, and when he came to the father running, an old man in the courtyard sobbed aloud.
 
-Narsai read the law as fast and as hard as ever, one word jumping out at a time. But when he had finished he closed the roll and stood there looking at the twenty-odd people before him a while, and said something in Syriac.
+Narsai read the law as fast and as hard as ever, like driving nails. But when he had finished he closed the roll and stood there looking at the twenty-odd people before him a while, and said something in Syriac.
 
 Jingjing asked the elder what the elder Narsai had said.
 
@@ -284,7 +284,7 @@ Jingjing took out the sheet he had written at the Patriarchate—the church at L
 
 "Tell your pa that I'm looking after his father's and mother's graves for him. Every seventh-day offering I'll take people to the graves and pray there once. Tell him not to worry."
 
-Jingjing wrote it down word by word.
+Jingjing wrote it down stroke by stroke.
 
 When he had finished, the elder untied the knotted cord from his wrist and laid it in Jingjing's palm. It was twisted from wool, and turned by his fingers for decades until it was black and shining.
 
@@ -336,4 +336,4 @@ Ahead were the Pamirs.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.3)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

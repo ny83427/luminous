@@ -200,7 +200,7 @@ The laughter slowly died.
 
 Old Duan would not let go of the stone. He said if the stone wasn't Mojuci's, it had to have a home somewhere—who was Duohui, and who was the big fellow he killed? Master Yi, you'll have to tell it properly, or I listened the whole way for nothing.
 
-Yisi sat down by the fire, picked up a stick, turned it over in his hand and threw it into the fire.
+Yisi sat down by the fire, picked up a stick, turned it over in his hand and threw it into the fire. He told a story the way he always did, the way he reported in the command tent: each sentence just what it was, nothing added, nothing dressed up.
 
 "Duohui kept sheep," he said. "Youngest in the family. His elder brothers had all gone to war, and he stayed home with the sheep. In those days their country was at war with a country to the west, and the two armies were camped facing each other across a valley. From the other side came a big fellow in bronze armour, carrying a spear with a shaft as thick as a weaver's beam, and every day he stood in the valley and called for a challenger, called for forty days, and on this side not one man dared go out."
 
@@ -224,33 +224,11 @@ Old Duan stabbed the twig in his hand into the ground and said: "Now *that's* a 
 
 Yisi glanced at him.
 
-"He could fight, that's true," said Yisi. "I'm not fooling you."
-
----
-
-"There's another," said Yisi, "who could really fight too. His name was Moushi."
-
-Old Duan's ears pricked up at once. He no longer cared about guardians or not guardians, Four Great or Eight Great.
-
-"Moushi was the first of their people to lead the people out," said Yisi. "He grew up in a palace as a boy—a foreign king's palace—while his own people were outside doing forced labour for them. When he was grown, one day he went out to look, and saw an overseer beating one of his people, beating him to death. He looked this way and that, saw no one, went up and killed the overseer, and buried him in the sand."
-
-"Killed him with one punch?"
-
-"The scripture doesn't say what he used, only that he killed him," said Yisi. "Later, when he led the people out, a tribe came to raid them on the road. He sent his men to fight, and stood himself on top of a hill with his hands raised. While his hands were raised, this side won; when his arms got tired and came down, the other side won. In the end two men, one on each side, held up his arms and kept them raised until the sun went down. That battle was won."
-
-"Raise your hands and you win?" someone asked.
-
-"Raising his hands was praying to Heaven," said Yisi. "The battle was still fought by the men below."
-
-Old Duan slapped his thigh. "Moushi, Duohui. Right—those two had real skill."
-
-Yisi nodded.
-
-"These two men," he said, "really did have strength of arms. Our scriptures record it plainly: they killed, fought battles, led armies. There's no denying it, and no need to deny it."
+"He could fight, that's true," said Yisi. "Our scriptures record it plainly: he killed, fought battles, led armies. There's no denying it, and no need to deny it."
 
 He paused. The men round the fire waited for him to go on, but he looked down at the fire for a while before he went on.
 
-"But when Moushi killed that overseer, the next day people knew. He had to run, ran off into the wilderness, kept sheep for someone, and kept them forty years. And Duohui fought all his life, and when he was old he wanted to build a house for Alaha. Alaha would not let him build it. He said: you have shed too much blood. Let your son build it."
+"But Duohui fought all his life, and when he was old he wanted to build a house for Alaha. Alaha would not let him build it. He said: you have shed too much blood. Let your son build it."
 
 "Alaha?" asked Hou Siyuan.
 
@@ -324,79 +302,13 @@ Old Duan said one stroke of a *mo* blade smashes man and horse. One dab of the j
 
 Someone said, but if it came to a fight—
 
-"If it's Guardian Dharma Kings you want," a soldier by the fire called Big-Head Wang suddenly put in, "these ones of yours fall a bit short."
-
-Big-Head Wang fed the horses; he had a big head and a thick neck, said little as a rule, and when he did open his mouth it was to argue. Everyone turned to look at him, and he grew pleased with himself, tucked his two hands into his sleeves and said: "Kang Alu in the stables—you know him? Sogdian, a Manichaean. He told me the Manichaeans have Four Great Guardian Dharma Kings too. Much tougher than these of yours."
-
-Old Duan's eyebrows shot up.
-
-"Four Great Guardian Dharma Kings?" he said. "I made that name up. How come the Manichaeans have four as well?"
-
-"They've had them for ages," said Big-Head Wang.
-
-"For ages?" said Old Duan. "I only said it a few nights ago, and today they've had them for ages? Some night he squatted in the outer ring and heard it, went back and changed it a bit, and he's using it to bamboozle you."
-
-The men round the fire roared. Big-Head Wang went red and his neck grew thicker still. "Do you want to hear it or not?"
-
-"I do," said Old Duan. "Go on."
-
-Big-Head Wang cleared his throat and held up one finger, copying Old Duan.
-
-"The first, the Golden-Haired Lion King," he said. "A head of golden hair like a lion's; he stands there, opens his mouth and roars, and a thousand men opposite, their ears all go deaf, and some of them drop down on the spot."
-
-"One roar and they drop?" said Hou Siyuan.
-
-"One roar and they drop," said Big-Head Wang. "Kang Alu said so. The second, the White-Browed Eagle King. Two eyebrows white as snow, hanging right down to his cheeks, and ten fingers like an eagle's talons; one grab at you and that's five holes. The third, the Green-Winged Bat King—runs faster than a horse, goes over roofs and up walls like a bat, comes out at night and sucks people's blood."
-
-"Sucks blood?" Someone by the fire drew back a little.
-
-"Sucks blood," said Big-Head Wang, giving himself the creeps. "The fourth is the most tremendous of all, the Purple-Robed Dragon King. She's a woman, dressed all in purple, more beautiful than a woman in a painting, and such a swimmer she can stay underwater a whole day without coming up."
-
-For a moment no one by the fire made a sound. Some sat with their mouths open, some looked at each other; the old soldier muttered "a woman can be a Dharma King too," and Hou Siyuan forgot for a long while to put the stick in his hand on the fire.
-
-Old Duan was stunned for quite a while before he turned his head to find Yisi. "Master Yi, is there such a thing?"
-
-Everyone turned to look at Yisi.
-
-Yisi sat beside the cart, his face wearing the same look as before, as if he had toothache. He thought a long time. He knew the Manichaeans called themselves the party of light, said that the world was light and darkness and the two had been fighting a thousand years and were not done yet; he knew too that their people were divided into grades with strange titles—*muzhe*, *fuduodan*—and he had heard it said in Chang'an that in the Kaiyuan years a *fuduodan* had even come to the capital and presented a scripture to the court. But lions, eagles, bats and dragons he had never heard of.
-
-Yet to say there were none, just because he had never heard of them—he could not bring himself to say that either.
-
-"I don't know," said Yisi. "I've never read the Manichaean scriptures. Whether they have them or not, I wouldn't dare say they do, and I wouldn't dare say they don't."
-
-Big-Head Wang slapped his thigh. "Hear that? Even Master Yi doesn't dare say they don't!"
-
-The fire buzzed again. Some said, then they do; some said, Master Yi said he didn't know, not that they did; some said not knowing means they do, if there weren't any Master Yi would have said so long ago. The more they argued the truer it got: the Golden-Haired Lion King's hair grew longer with every telling, and the men who dropped at one roar went from a thousand to three thousand.
-
-Old Duan had said nothing all this while; he was frowning, counting something on his fingers. When he had finished counting, he looked up and asked Big-Head Wang: "That Golden-Haired Lion King of yours—if he met the Dharma King Mingtai, who'd win?"
-
-Big-Head Wang was caught off guard. "Well… well, he roars—"
-
-"He roars," said Old Duan, "so he's got to open his mouth, right? He opens his mouth, and the Dharma King Mingtai's brush dabs him right under the throat. Once he's dabbed, can he still roar?"
-
-Big-Head Wang's mouth hung open, and he had no answer.
-
-"And the bat?" Hou Siyuan was getting into it now.
-
-"The bat comes out at night," said Old Duan. "The Dharma King Yuhannan's got a net, he's a fisherman, casting nets at night is his trade—one cast, and bat or no bat, it's all fish."
-
-"And the Purple-Robed Dragon King? She swims!"
-
-Old Duan thought, and was out of words. He looked at Yisi; Yisi was looking at the fire, not at him.
-
-"The Purple-Robed Dragon King," Old Duan said at last, "is a woman. Our Dharma Kings don't raise their hands to women."
-
-The men round the fire laughed till they were falling over each other. Big-Head Wang shouted in a fury that tomorrow he'd drag Kang Alu over to have it out. Old Duan said drag him over then; I'd like to ask him what year those four Dharma Kings of his were made, and how many days before mine.
-
-Yisi leaned against the cart and had not laughed all this while. After a moment he turned his face into the shadow, and his shoulders shook twice.
-
 "Master Yi," said a young soldier. He was seventeen or eighteen, sitting by the fire, and had hardly said anything all evening. "Of all these Dharma Kings, which one's the mightiest?"
 
 The fire grew quiet again.
 
 Everyone was looking at Yisi.
 
-Yisi sat by the fire looking at the fire. The flames leapt and leapt, shining on his face and lighting up his brown eyes. He looked a long time before he spoke. He spoke very slowly, biting each word clear.
+Yisi sat by the fire looking at the fire. The flames leapt and leapt, shining on his face and lighting up his brown eyes. He looked a long time before he spoke. He spoke very slowly.
 
 "For mightiness," he said, "not one of these counts. They spent their whole lives writing, and what they wrote was not about themselves, but about another man. For mightiness, it's that man."
 
@@ -520,7 +432,7 @@ Yisi said: "I wasn't. He was."
 
 He glanced at Old Duan.
 
-Hun Shizhi glanced at Old Duan too, and chuckled. That half-missing ear of his twitched in the firelight.
+Hun Shizhi glanced at Old Duan too, and chuckled.
 
 "The shepherd boy who killed the big fellow," said Hun Shizhi. "That one I like. Next time you tell it, I'll bring my camp along."
 
@@ -540,7 +452,7 @@ He still had that twig clenched in his hand. One end of it was burned black and 
 
 "Mm."
 
-"Moushi, Duohui—they really could fight," said Old Duan. "Baolu's sword was the one that cut his head off. Cenwenseng's sword was the one the Messiah made him put away."
+"Duohui really could fight," said Old Duan. "Baolu's sword was the one that cut his head off. Cenwenseng's sword was the one the Messiah made him put away."
 
 "Yes."
 
@@ -580,11 +492,10 @@ The "Dharma Kings" the characters speak of are the Tang Luminous Church's honori
 | Mojuci 摩矩辭 | Mark | Author of the Gospel of Mark | Mark 14:51–52 |
 | Cenwenseng 岑穩僧 | Simon Peter | Fisherman, first of the Twelve | John 18:10–11, Matt. 26:52, Luke 22:51; the threefold denial, Matt. 26:69–75 |
 | Baolu 寶路 | Paul | Tentmaker, apostle, writer of New Testament epistles | Acts 18:3; Eph. 6:13–17 |
-| Moushi 牟世 | Moses | Prophet who led Israel out of Egypt | Exod. 2:11–15; Exod. 17:8–13 |
 | Duohui 多惠 | David | King of Israel | 1 Sam. 17; 1 Sam. 18:7; 1 Chr. 22:8 |
 
-Peter's crucifixion upside down and Paul's beheading in Rome come from church tradition, not the New Testament. The painted board of Baolu that Old Duan sees in the market at Ctesiphon, with a long sword in his hand, is a deliberate anachronism: in the icons of the Church of the East and of Byzantium Paul holds a book or scroll, and the sword as Paul's emblem became fixed only in the Western Middle Ages; an eighth-century icon would hardly show him so. The sword is kept on purpose, for the misunderstanding about "the Dharma King Baolu's swordsmanship" and for the contrast between the sword and "the word of Alaha"; it is a literary choice. The Manichaean "Four Great Guardian Dharma Kings" of Big-Head Wang—the Golden-Haired Lion King, the White-Browed Eagle King, the Green-Winged Bat King and the Purple-Robed Dragon King—are a tribute to the four Guardian Kings of the Ming Cult in Jin Yong's novel *The Heaven Sword and Dragon Sabre*; the historical Manichaeans had no such thing, and Manichaeism was commonly called "the Ming (Light) Cult" only after the Song. The *muzhe* and *fuduodan* that Yisi mentions are titles of the Tang Manichaean clergy, found in the *Compendium of the Teachings of Mani, the Buddha of Light*, composed by a *fuduodan* by imperial command in the nineteenth year of Kaiyuan (731). The "big fellow" David kills in this chapter is Goliath. For the sources of the Luminous names, see Appendix 9.
+Peter's crucifixion upside down and Paul's beheading in Rome come from church tradition, not the New Testament. The painted board of Baolu that Old Duan sees in the market at Ctesiphon, with a long sword in his hand, is a deliberate anachronism: in the icons of the Church of the East and of Byzantium Paul holds a book or scroll, and the sword as Paul's emblem became fixed only in the Western Middle Ages; an eighth-century icon would hardly show him so. The sword is kept on purpose, for the misunderstanding about "the Dharma King Baolu's swordsmanship" and for the contrast between the sword and "the word of Alaha"; it is a literary choice. The "big fellow" David kills in this chapter is Goliath. For the sources of the Luminous names, see Appendix 9.
 
 ---
 
-**Version** v0.1 (translated from Chinese v0.5)　**Last modified** 2026-11-19（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

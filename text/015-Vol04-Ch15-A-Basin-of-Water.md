@@ -58,8 +58,6 @@ Guo Ziyi nodded, picked up the bowl and drank a mouthful of water. When he had d
 
 Guo Ziyi grunted.
 
-Guo Ziyi had many sons. Everyone in the camp knew it.
-
 ---
 
 One evening in the seventh month, Guo Ziyi sent for him again.
@@ -78,7 +76,7 @@ The two of them sat a long time in the dark. Outside the tent insects were chirr
 
 Yisi said nothing.
 
-He sat there and listened to the words slowly settling in the tent, settling to the ground, coming to rest. He was not surprised. There was a place in his heart that seemed to have known long ago that these words would come, only not on which day.
+He sat there and listened to the words slowly settling in the tent, settling to the ground, coming to rest. He was not surprised.
 
 "Why, my lord?" he asked.
 
@@ -112,7 +110,7 @@ When he said this his voice was not as it had been a moment ago; it was a little
 
 Yisi did not answer at once.
 
-He knew Guo Ziyi had lost a son in the second month. He knew too how many men in camp had lain awake at night since the Qing Canal, how many had slipped off to burn incense at the Buddhist temple outside the city, how many had sent word home telling their families to go and light lamps at a Daoist shrine. And he knew that if he went along with it and said what was wanted, Guo Ziyi could sleep well tonight.
+He knew Guo Ziyi had lost a son in the second month. He knew too how many men in camp had lain awake at night since the Qing Canal, how many had slipped off to burn incense at the Buddhist temple outside the city, how many had sent word home telling their families to go and light lamps at a Daoist shrine.
 
 "They can't," said Yisi. "There's nothing like that in the scripture."
 
@@ -200,7 +198,7 @@ That year Guo Ziyi was sixty-one. He got down from the folding stool, propped hi
 
 Yisi took up the bronze basin and stood before him.
 
-First he recited a passage in Syriac. He recited it very low and very fast, like water running through the cracks in a rock. His father Milis had taught it him, and his father had learned it from his father. When he had finished he stopped and said it again in Tang speech. He said it very slowly, biting each word clear, as if afraid of biting one wrong:
+First he recited a passage in Syriac. He recited it very low and very fast, like water running through the cracks in a rock. His father Milis had taught it him, and his father had learned it from his father. When he had finished he stopped and said it again in Tang speech. He said it very slowly and very clearly:
 
 "I baptise you in the name of the Father, and of the Son, and of the Pure Wind."
 
@@ -260,7 +258,7 @@ Beyond the guards, a few steps further, a man was squatting on the ground.
 
 He squatted by the wheel of a grain cart, his back against it, earth all over him, a felt cap on his head, and the cap the colour of earth too. He seemed to have been squatting there a long time; on the ground by his feet he had drawn a lot of lines with a twig, every which way.
 
-Yisi looked at him a while.
+Yisi looked at him.
 
 The man stood up and took off the felt cap.
 
@@ -322,7 +320,7 @@ Old Duan stood at the tent entrance and thought.
 
 "Grain carts," he said. "From Hexi. Twenty-odd carts. More millet than wheat."
 
-Guo Ziyi looked at him a while.
+Guo Ziyi looked at him.
 
 "Go," said Guo Ziyi.
 
@@ -464,7 +462,7 @@ On it were seven names, written in Tang characters, one below another, with a fe
 
 "Haddad. Can write *letter*, *road*, *money*. Of all the Tang words, he learned the swearwords fastest. I didn't teach him."
 
-"Yonan. Can write *lotus cross*. *Lotus* is hardest; he wrote it more than twenty times."
+"Yonan. Can write two characters, *ten* and *lotus*. *Lotus* is hardest; he wrote it more than twenty times."
 
 Yisi read down them line by line. At "Sabrisho. Can say *won't do*," the corner of his mouth moved. At Haddad's line, the corner of his mouth moved again.
 
@@ -484,4 +482,4 @@ He reached over and laid his hand on the oilcloth packet.
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.5)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
