@@ -36,7 +36,7 @@ Jingfu stood before her until she let go, and only then turned and went back to 
 
 ---
 
-He Qi's caravan reached Shazhou in the fifth month of that year. It came from Xizhou by way of the Moheyan desert—twenty-odd camels carrying Xizhou's cotton cloth, Khotan's jade, Karashahr's horses—to Shazhou to trade for silk and tea. On the day it arrived a ring of people gathered at the gate of Shazhou. The city's Tang had just driven out the Tibetans, and at the gate stood their own soldiers, who questioned the caravan about where it had come from.
+In the fifth month of that year He Qi's caravan came over from Xizhou, by way of the Moheyan desert—twenty-odd camels carrying Xizhou's cotton cloth, Khotan's jade, Karashahr's horses—to Shazhou to trade for silk and tea. On the day it arrived a ring of people gathered at the gate of Shazhou. The city's Tang had just driven out the Tibetans, and at the gate stood their own soldiers, who questioned the caravan about where it had come from.
 
 "From Xizhou."
 
@@ -110,7 +110,7 @@ That night, in the gallery, He Qi told his sister about the family.
 
 The caravan rested half a month at Shazhou, traded its goods, and made ready to go back to Xizhou.
 
-"I'll take you all," said He Qi. "That stretch of the Moheyan desert—eight hundred *li*, no water, no grass, no people; eight or nine days' going, and one wrong step and you've walked into the sand. In the old days the Dharma Master Xuanzang, crossing this stretch, took the wrong road and for four nights and five days had not a mouthful of water to drink, and lay in the sand waiting to die, and it was his horse that smelled water and carried him to the spring's edge." He said, "This road I've travelled eight years, a dozen-odd times. Every spring, every ruined beacon tower, every heap of bones, I know. Follow me: when I say stop, stop; when I say go, go. I'll share out the water myself, and no one is to drink one mouthful extra."
+"I'll take you all," said He Qi. "That stretch of the Moheyan desert—eight hundred *li*, no water, no grass, no people; eight or nine days' going, and one wrong step and you've walked into the sand. This road I've travelled eight years, a dozen-odd times. Every spring, every ruined beacon tower, every heap of bones, I know. Follow me: when I say stop, stop; when I say go, go. I'll share out the water myself, and no one is to drink one mouthful extra."
 
 In his caravan there was a young man of twenty or so, a Sogdian named Kang Zhen, a man of Xizhou, who had charge of the caravan's water skins and camel bells.
 
@@ -194,4 +194,4 @@ Note: In the second year of Dazhong (848) Zhang Yichao of Shazhou led the people
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

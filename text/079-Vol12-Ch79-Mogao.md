@@ -62,7 +62,7 @@ Joseph fell ill after they crossed the Yellow River. As he walked on the ice he 
 
 ---
 
-They reached Liangzhou in the second month. The city of Liangzhou was a great city, bigger than Jingzhou, bigger than Yuanzhou, its walls high, Tibetan soldiers standing at its gates. In the city half were Tibetans and half Tang, and there were Sogdians too, and Uighurs; the speech in the streets was a dozen-odd tongues stirred together. Jingfu stood in the street listening and could make out Tibetan, Sogdian, Uighur, Tang. He thought of the West Market of Chang'an, and how the Master used to say that in the West Market streets, with your eyes shut, you could hear who was from where.
+When spring opened, the walls of Liangzhou rose up out of the flat land. Liangzhou was a great city, bigger than Jingzhou, bigger than Yuanzhou, its walls high, Tibetan soldiers standing at its gates. In the city half were Tibetans and half Tang, and there were Sogdians too, and Uighurs; the speech in the streets was a dozen-odd tongues stirred together. Jingfu stood in the street listening and could make out Tibetan, Sogdian, Uighur, Tang. The Master used to say that in the streets of Chang'an's West Market, with your eyes shut, you could hear who was from where.
 
 That year Liangzhou was in turmoil. Headman Cao asked about for two days, and came back and told everyone:
 
@@ -126,7 +126,7 @@ Joseph's illness did not mend. Past Ganzhou the fever came again—burned a few 
 
 ---
 
-They reached Shazhou in the seventh month. Shazhou was the last great city of Hexi; west of it was the Yang Pass, and northward you had first to turn back to Guazhou and go out by the Jade Gate Pass, and north from there was the gravel desert. The city of Shazhou was in Tibetan hands too, but there were more Tang in it than in Liangzhou, and more monasteries. South-east of the city there was a hill with sand at its foot, and in its cliff, row upon row, were cut caves with Buddhas painted in them. The people of the city said those were the Mogao Caves; men had begun cutting caves there in the Former Qin, and had gone on cutting for hundreds of years, hundreds of caves.
+In the seventh month they entered the city of Shazhou. Shazhou was the last great city of Hexi; west of it was the Yang Pass, and northward you had first to turn back to Guazhou and go out by the Jade Gate Pass, and north from there was the gravel desert. The city of Shazhou was in Tibetan hands too, but there were more Tang in it than in Liangzhou, and more monasteries. South-east of the city there was a hill with sand at its foot, and in its cliff, row upon row, were cut caves with Buddhas painted in them. The people of the city said those were the Mogao Caves; men had begun cutting caves there in the Former Qin, and had gone on cutting for hundreds of years, hundreds of caves.
 
 "My caravan goes as far as Shazhou," said Headman Cao. "Further west, over the Moheyan desert to Yizhou, to Xizhou—that stretch of desert my men don't travel. You'll have to wait for a caravan coming from the west and go with the westerners. This year the west's in turmoil. Since the Uighurs scattered, it's not peaceful over Xizhou way either, and few caravans come. You'll have a wait."
 
@@ -180,7 +180,7 @@ Lingbao sat there, his fingers tapping on his knee, tapping a good while.
 
 Jingfu went back to Joseph and said he would go. Joseph shut his eyes a moment, which counted as yes.
 
-"The second thing is myself," he said. "I'm a man of Merv. I set out in the second year of Yuanhe, in my early twenties, took ship with Elder David, drifted nine months at sea. In those days I thought: once things in Chang'an are settled, I'll go back, back to Merv, and die in Merv." He panted a few breaths. "I lived in Chang'an thirty-six years, and things in Chang'an were never settled for one day. Now I've come back this way, come as far as Shazhou, and there's still half the road to Merv. I won't get there."
+"The second thing is myself," he said. "I'm a man of Merv. I set out in the second year of Yuanhe, in my early twenties, took ship with Elder David, drifted nine months at sea and reached Guangzhou, and waited there more than a year before I got a pass to go up to Chang'an. In those days I thought: once things in Chang'an are settled, I'll go back, back to Merv, and die in Merv." He panted a few breaths. "I lived in Chang'an thirty-six years, and things in Chang'an were never settled for one day. Now I've come back this way, come as far as Shazhou, and there's still half the road to Merv. I won't get there."
 
 Elijah sat down on his other side and took his hand.
 
@@ -306,4 +306,4 @@ Note: In the second year of Huichang the Tibetan *btsan-po* Glang Darma was assa
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

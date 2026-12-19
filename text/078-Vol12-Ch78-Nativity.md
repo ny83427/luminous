@@ -162,13 +162,13 @@ He Siniang pressed her sleeve to her eyes.
 
 When he had finished he turned back and went to stand beside Lingbao.
 
-Lingbao recited the words of consecration. His eyes could not see, and his hands shook badly; one hand held the trough and one hand rested on the bread, and he recited very slowly, sending the words out one by one. Jingfu stood beside him, his left hand holding up the foot of the glass bowl.
+Lingbao recited the words of consecration. His eyes could not see, and his hands shook badly; one hand held the trough and one hand rested on the bread, and he recited very slowly, as though weighing each word before he sent it out. Jingfu stood beside him, his left hand holding up the foot of the glass bowl.
 
 When he had finished reciting, Lingbao broke the bread. He broke it very carefully, piece by piece, breaking one and handing one. When he handed a piece into Jingfu's hand, his hand rested in Jingfu's palm and did not draw away at once.
 
 "Fu'er, all those years of Nativities in Chang'an put together weren't as much a Nativity as today."
 
-Jingfu held that piece of bread. The wind leaking into the stable was cold, and the bread was cold; he chewed it, and tasted a little burnt, a little of the wheat's sweetness. He remembered the star the Master had told of, those star-watchers come from Persia; they had travelled west, and come to the door of a stable. Now they too were travelling west, toward Persia, and had come into a stable.
+Jingfu held that piece of bread. The wind leaking into the stable was cold, and the bread was cold; he chewed it, and tasted a little burnt, a little of the wheat's sweetness. The Master had told of that star, of those star-watchers come from Persia, who followed it and came to the door of a stable. Now their own little band was travelling too, toward Persia, and had come into a stable.
 
 He swallowed the bread. His eyes were hot, and his heart was full.
 
@@ -186,7 +186,7 @@ Old Zhu thought a moment, reached out one hand and took it, and held it gripped.
 
 ---
 
-They reached Jingzhou in the twelfth month. The city of Jingzhou stood on the Jing River—not a big city, earthen walls, soldiers on the walls, the Jingyuan military governor's inner citadel within. At the city gate a notice was posted, and the old clerk stood under it and read it out to everyone, word by word: "*The Jingyuan circuit is broad of land and thin of people, and its military farms lack able men. All vagrants, monks and nuns returned to lay life, and foreign visitors being sent back who wish to stay may be registered at Jingzhou, be given so much land, be free of tax and levy three years, and be enrolled as military-farm households.*"
+Once the twelfth month had come in, the caravan sighted the city of Jingzhou. It stood on the Jing River—not a big city, earthen walls, soldiers on the walls, the Jingyuan military governor's inner citadel within. At the city gate a notice was posted, and the old clerk stood under it and read it out to everyone, word by word: "*The Jingyuan circuit is broad of land and thin of people, and its military farms lack able men. All vagrants, monks and nuns returned to lay life, and foreign visitors being sent back who wish to stay may be registered at Jingzhou, be given so much land, be free of tax and levy three years, and be enrolled as military-farm households.*"
 
 When he had read it he tucked his hands into his sleeves and said to everyone, "All of you, we've reached Jingzhou, and our two errands are at an end. Out of Jingzhou is Tibetan country. Where to go and how, how far you must be sent before it counts as your own country, the list doesn't say, and I don't know. Let me say something it's not my place to say: if you're willing, stay at Jingzhou. Once registered, you're registered householders of Jingzhou; farm, pay your grain, and from then on you're not people being sent back. Those willing to go west, I won't stop either. Headman Cao's caravan goes on west after the New Year. Each family talk it over yourselves, and early tomorrow give me a definite word."
 
@@ -230,4 +230,4 @@ Note: The Lingao post station was outside the Kaiyuan Gate west of Chang'an, the
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

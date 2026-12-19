@@ -18,7 +18,7 @@ In a village outside the city of Kucha, He Siniang bought medicine for Lingbao. 
 
 "Then it's well," said the old man, wrapped the medicine, and handed it to her. "If the city's still there, it's well."
 
-They reached Kashgar in the eleventh month. Kashgar was the last great city of the west; further west were the Pamirs. The caravan's headman said the Pamirs could not be crossed in winter; the passes were sealed by snow, and they must wait until spring next year to go. They lived the winter in the city of Kashgar, in the back yard of a Sogdian household. That household believed in Daqin too. Its old man said Kashgar had once had a church, east of the city, and its priest had died fifty years ago and the church fallen down; now seven or eight households in the city still believed, and at the offering once in seven they gathered in his back yard and recited the scriptures, empty-handed.
+In the eleventh month the caravan entered Kashgar. Kashgar was the last great city of the west; further west were the Pamirs. The caravan's headman said the Pamirs could not be crossed in winter; the passes were sealed by snow, and they must wait until spring next year to go. They lived the winter in the city of Kashgar, in the back yard of a Sogdian household. That household believed in Daqin too. Its old man said Kashgar had once had a church, east of the city, and its priest had died fifty years ago and the church fallen down; now seven or eight households in the city still believed, and at the offering once in seven they gathered in his back yard and recited the scriptures, empty-handed.
 
 That winter Lingbao hardly got up. He lay in a little room in the back yard with a fire burning, a fire of dung cakes that had a smell to it, and he smelled it and said it was like Xizhou. At night he coughed badly. He Siniang sat beside him and kept watch night after night, patting his back, feeding him water, washing him. By day she went to the Kashgar market to buy grain, buy medicine, buy dung cakes, haggling with the Sogdians of Kashgar harder than anyone, and when she had haggled, carried the things back, cooked, boiled water, washed clothes. Salang and Elijah found work in the city—Salang carrying goods for people, Elijah writing letters in Syriac letters for a Sogdian merchant, to be sent west.
 
@@ -154,4 +154,4 @@ Note: The mountains of the Great Headache and the Lesser Headache are in Du Qin'
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

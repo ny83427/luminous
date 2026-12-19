@@ -12,11 +12,7 @@ Jingfu took his hand from the stele and turned round. It was nearly dark. Everyo
 
 He Siniang went to the stove and boiled a pot of gruel and baked a stack of sesame cakes, and Mother Kang sat by the stove working the bellows. Rijin went once to the south end of the ward and carried back a sack of rice, which he said his ma had saved these years handful by handful. "Ma says she was saving it for her own funeral; today we'll eat it first, and she'll save for the funeral again later." Everyone sat in the gallery of the back courtyard holding bowls, drinking the gruel very slowly; after three days without food, their stomachs couldn't hold much. Liu'er ate a whole sesame cake; Ayi ate two, reached for another, gripped it uneaten, and tucked it into her breast.
 
-Lingbao drank half a bowl and set it down. Jingfu sat down beside him and asked quietly, "Uncle Lingbao, just now when I'd finished reading the dispatch you said something under your breath, and I didn't catch it."
-
-Lingbao's face was toward the courtyard darkening beyond the gallery. After a while he said, "I said, the golden sceptre has been held out."
-
-Jingfu asked no more. He Siniang pushed the half bowl of gruel toward Lingbao's hand, and Lingbao found the rim and drank two more mouthfuls.
+Lingbao drank half a bowl and set it down. He Siniang pushed the half bowl of gruel toward Lingbao's hand, and Lingbao found the rim and drank two more mouthfuls.
 
 ---
 
@@ -100,7 +96,7 @@ The felt was laid by Ayi and Liu'er. He Siniang brought two felts from her house
 
 When Ayi reached the stele's foot she saw that row of Syriac letters, reached out and touched them, and asked Jingfu, "Director, what writing is this? It looks a bit like Uighur writing to me."
 
-Jingfu said, "It's the Patriarchate's writing. If it looks alike to you, that's no wonder. It and Uighur writing came down from one old ancestor; many generations apart, they don't look much alike any more, but you can still tell they're one family."
+Jingfu said, "It's the Patriarchate's writing."
 
 Ayi touched it once more, and covered it with the felt.
 
@@ -116,7 +112,7 @@ Halfway through the filling, the young man at the head of those from the south e
 
 "And if it's never dug out?"
 
-Jingfu leaned on his spade and thought, and said, "Then it'll stay here always. What's written on the stele is the story of this monastery, of Chang'an, of things granted and written by several reigns of Sons of Heaven. The characters are carved in stone, the stone is buried in earth, and the characters can't run away. Whatever year, whatever day someone digs it up and reads it and knows that Chang'an once had such a monastery and such people—that's enough. Who digs it up, what times those will be, isn't ours to manage. We only manage to bury it well tonight."
+Jingfu leaned on his spade and thought, and said, "Then it'll stay here always. The characters are carved in stone, the stone is buried in earth, and the characters can't run away. We only manage to bury it well tonight."
 
 The young man thought, asked no more, and went on filling.
 
@@ -182,11 +178,11 @@ Everyone in the courtyard looked at Lingbao. The two men with raised picks stopp
 
 He Siniang came out carrying two bowls of water. The commandant did not take one, and Lu Shouchong did not take one.
 
-When the commandant heard the words *Assistant Yang*, his eyelid jumped. He knew what office the Commissioner of Merit's was: it was a eunuchs' office, and the assistants of the inspectorate were mostly men from eunuch households. The Alchemist Zhao had a voice in the palace, and the eunuchs had a voice in the palace too; in affairs between those two houses, the one in the middle who got the beating was always the county. He took the register from the county clerk's hands, and handed it back again, and said, "Daoist, the county has come to watch. Whether to dig, the Daoist decides himself. If he digs, the register will record the Daoist's name."
+When the commandant heard the words *Assistant Yang*, his eyelid jumped. He took the register from the county clerk's hands, and handed it back again, and said, "Daoist, the county has come to watch. Whether to dig, the Daoist decides himself. If he digs, the register will record the Daoist's name."
 
 Lu Shouchong stood on the ground he had tapped, and said nothing.
 
-He looked at the blind old *hu* monk under the jujube tree. Just now, when he tapped the ground, he had seen the face of every man in the courtyard one by one; the stele was nine chances in ten under his feet. But once it was dug up—then what? It was a thing the Commissioner's dispatch left to the Director's disposal. If he raised it and hauled it off with his name in the county register, and tomorrow the inspectorate came to inventory and Assistant Yang asked about it, would the Alchemist Zhao offend the eunuchs' office over a *hu* stele? Those words of the Alchemist Zhao's he himself had only heard secondhand from the abbot. He thought too of that Assistant Yang—an old eunuch past sixty, they said, who had not said a word for anyone in forty or fifty years, and yet had deferred this *hu* monastery three days. What tie lay behind it, he had not been able to find out.
+He looked at the blind old *hu* monk under the jujube tree, then looked down at the ground under his feet.
 
 He stood a good while, and sweat came out on his forehead. The two men with raised picks held them up all the while until their arms ached, not daring to lower them, watching him.
 
@@ -212,4 +208,4 @@ Note: *The Stele of the Propagation of the Luminous Religion of Daqin in the Mid
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -140,15 +140,13 @@ Lingbao, sitting in the corner, spoke now.
 
 His two hands rested on his knees.
 
-"But I remember something. Pa told it to me when I was small," said Lingbao. "In the Patriarchate's scriptures there's a woman named Esther, a daughter of the Jews who had been carried captive, who later became queen to the king of Persia. In those days there was a minister in the palace who meant to kill all the Jews; the day was fixed and the king's decree had gone out. Once the decree had gone out, it couldn't be changed."
+"But I remember something. Pa told it to me when I was small," said Lingbao. "In the Patriarchate's scriptures there's a queen named Esther, who had to go in to the king at the risk of her life, to plead for her people's lives. Before she went, she had all her people in the city fast with her three days."
 
 Joseph raised his head.
 
-"Esther meant to go in to the king to plead for her people. But the rule in those days was that whoever went in to the king without being called was to die. Before she went, she had all the Jews of the city fast for her three days, neither eating nor drinking, and she and her maidens fasted too. After three days she went in to the king. She said: if I perish, I perish."
-
 Lingbao stopped and drew a breath.
 
-"When Pa told it this far, he asked me: when Esther fasted three days, what was she asking for? I was small, and said: asking the king not to kill her. Pa said: she was asking for what she herself didn't know. She didn't know whether the king would hold out the golden sceptre, didn't know whether she'd die, didn't know whether the Jews could live. She knew nothing. She knew only that she must go, and before she went, everyone must be with her, three days."
+"When Pa told it this far, he asked me: when Esther fasted three days, what was she asking for? I was small, and said: asking the king not to kill her. Pa said: she was asking for what she herself didn't know. She didn't know whether she'd die, didn't know whether her people could live. She knew only that she must go, and before she went, everyone must be with her, three days."
 
 He turned his face toward the people in the room.
 
@@ -264,7 +262,7 @@ The monastery's people had all gathered round. Joseph and Elijah had risen from 
 
 "Read it," said Joseph.
 
-Jingfu read it word by word:
+Jingfu read:
 
 *The Right Street Commissioner of Merit's office, by dispatch, to the Daqin Monastery of the Yining Ward. In accordance with the edict of the eighth month of this year: Daqin, the Magi and the fire-temples are ordered back to lay life, that they not mingle with the ways of the Middle Kingdom. As to the Daqin Monastery of the Yining Ward, its members return to lay life and its buildings are confiscated, to be disposed of according to the edict. The inventory and receipt are deferred to the eighteenth of this month, three days in all. The scriptures, images, articles and stele of the monastery the Director is to dispose of as he judges fit, not allowing them to be destroyed, not allowing them to be sold privately. The monastery's Tang members are to be sent to their native places and entered on the registers as households; its foreigners, by precedent, are to be sent back to their own countries to be taken in charge, and may travel with caravans going west, the prefectures and counties on the way to examine and let them pass. On receipt of the dispatch, act accordingly. The Right Street Commissioner of Merit's office; marked by the inspectorate's assistant, Yang Shousu.*
 
@@ -296,4 +294,4 @@ Note: The edict of the eighth month of the fifth year of Huichang (845): four th
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

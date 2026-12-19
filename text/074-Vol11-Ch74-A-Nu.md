@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the seventh month of the fifth year of Huichang, the lamps of the city's monasteries were all lit later at night than in other years.
+That year in the seventh month, the lamps of the city's monasteries were all lit later at night than in other years.
 
-The two decrees of the fourth month—under forty, under fifty—had sent those returned to lay life out of the monastery gates batch after batch, wearing newly bought turban caps, carrying bundles, going back to their native places to be registered. In the fifth month there was another: those over fifty without a certificate from the Bureau of Sacrifices were also to return to lay life; foreign monks without a certificate from the Bureau of Sacrifices were also to return to lay life and be sent back to their own countries.
+The two decrees of the fourth month of the fifth year of Huichang—under forty, under fifty—had sent those returned to lay life out of the monastery gates batch after batch, wearing newly bought turban caps, carrying bundles, going back to their native places to be registered. In the fifth month there was another: those over fifty without a certificate from the Bureau of Sacrifices were also to return to lay life; foreign monks without a certificate from the Bureau of Sacrifices were also to return to lay life and be sent back to their own countries.
 
 People in the West Market said that at the Zisheng Monastery there was an old monk from Japan who had lived some years in Chang'an and had been ordered back to lay life in the fifth month. In Tang clothes and a turban cap, with his few chests of scriptures, he had been escorted east by men the government sent; he was to take ship from Dengzhou and go back to his country.
 
@@ -42,7 +42,7 @@ Jingfu shut the door.
 
 "When I copied that sentence my hand stopped. I read it again, learned it, for fear of getting it wrong, and on the way recited it over in my head a few times."
 
-He stood straight and recited it word by word:
+He stood straight and recited it, pausing after each phrase:
 
 "*As for the shrines of Daqin, the Magi and the like: the Buddhist teaching having been reformed, heterodox doctrines may not alone survive. Their people are all to be ordered back to lay life and sent to their native places as tax-paying households; if they are foreigners, they are to be sent back to their own countries to be taken in charge.*"
 
@@ -98,7 +98,7 @@ Joseph lit the lamp, carried Samaan's nine ledgers out of the scripture cabinet,
 
 The second year of Baoying: Elders Azarel, Marya and Samaan arrive in Chang'an; for the welcoming feast, so many *dou* of flour, so many sheep; the Guo household's kitchen sends a basket of steamed cakes. The first year of Guangde: the Tibetans enter the city; a hundred and forty-odd old and weak of the ward taken in; two sacks of rice to ransom the gate. The Dali years: translation of scriptures, the gruel shed, the register of baptisms. The year the stele was set up: forty days' food for the stonemason father and sons; "Master Lü would not accept."
 
-Joseph read slowly. The Syriac letters were small, and in Samaan's later books the hand shook; he leaned to the lamp and made it out letter by letter, and when he had made it out read a line and then said it in Tang. Lingbao sat against the wall listening, and sometimes said, "That entry I remember," and sometimes, "That entry I didn't know."
+Joseph read slowly. The Syriac letters were small, and in Samaan's later books the hand shook; he leaned to the lamp and made it out slowly, and when he had made it out read a line and then said it in Tang. Lingbao sat against the wall listening, and sometimes said, "That entry I remember," and sometimes, "That entry I didn't know."
 
 When he came to the fourth year of Zhenyuan, it was the pages of the gruel shed. That year the Commissioners of Merit made the registers; the monastery gave no consideration; the gruel shed in the West Market was stopped and moved to the ward street, two pots. Samaan had written several pages: the rice, the firewood, the numbers who drew gruel, those who "did not receive." After followed a line, and Joseph read it out:
 
@@ -308,4 +308,4 @@ Note: In the seventh month of the fifth year of Huichang (845) the Secretariat-C
 
 ---
 
-**Version** v0.3.1 (translated from Chinese v0.3.1)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -92,7 +92,7 @@ Lingbao and He Siniang's little yard—two rooms, a well, a pomegranate tree—s
 
 Jingfu, with Ayi and Liu'er, had nowhere to go. Headman Liu met him at the ward gate.
 
-"Director, the woodshed at my house is empty. It's winter, and there's not much wood. If you don't mind it, move in," said Headman Liu. "I won't take money. Only, if people in the ward ask, I'll say it's lent to distant relatives."
+"Director, the woodshed at my house is empty. The weather will be turning cold soon, and there's not much wood. If you don't mind it, move in," said Headman Liu. "I won't take money. Only, if people in the ward ask, I'll say it's lent to distant relatives."
 
 "I won't say we're distant relatives," said Jingfu. "If people ask, I'll say Headman Liu lent it."
 
@@ -346,12 +346,6 @@ As she said it she laughed too, laughed until she coughed, and Rijin patted her 
 
 Jingfu stood there, his face still red, scratched his head, and laughed himself.
 
-"In Tang there's an elegant name for this. It's called *chu xugong*—making an empty bow," he said. "The Master taught me. The Master said that when he was small in Lingzhou he let one go at table, and Uncle Duan from Lord Guo's camp slapped his thigh and laughed at him, and said men of letters call it making an empty bow: a trip for nothing—all sound and no goods."
-
-Those seeing them off laughed again.
-
-"That phrase I've kept forty-odd years and never once had occasion to use," said Jingfu. "I never thought that today, in front of everyone, I'd use it."
-
 Laughing, he looked back once: the Kaiyuan Gate, the man in the grey Daoist robe under the gate passage, the little group seeing them off—Rijin, Mother Kang, the Shi brothers, Lü Shao. Then he turned, went to the side of Lingbao's cart, took hold of its shaft, and went west with the caravan.
 
 Lingbao, sitting in the cart, could see nothing. He had heard the sound, heard the people behind laughing, and he laughed too.
@@ -368,4 +362,4 @@ Note: In the eighth month of the fifth year of Huichang (845) monks and nuns wer
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

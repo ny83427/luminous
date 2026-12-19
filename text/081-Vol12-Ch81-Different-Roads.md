@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-They reached the city of Xizhou in the seventh month of that year. From Yizhou to Xizhou took another half month and more. The road was easier than the Moheyan desert: there was water, grass, villages. The village people grew grapes and cotton; the houses were of mud brick, flat-roofed, and on the roofs raisins were drying, patch after patch, purple and yellow, shining in the sun.
+From Yizhou to Xizhou took another half month and more, and they entered the city in the seventh month. The road was easier than the Moheyan desert: there was water, grass, villages. The village people grew grapes and cotton; the houses were of mud brick, flat-roofed, and on the roofs raisins were drying, patch after patch, purple and yellow, shining in the sun.
 
 "Xizhou is hot," said He Qi from his camel's back. "In summer it's hot enough to bury an egg in the sand and roast it. In summer the city people live underground—they dig a room under the ground, and it's cool."
 
@@ -24,7 +24,7 @@ The city of Xizhou stood on a plain, its walls of rammed earth, high and thick, 
 
 ---
 
-They went to that church north of the city the next day. It stood in a narrow lane north of the city with mud-brick walls on either side and grass growing on the wall tops. The church gate was not big; a cross was carved on it, its four ends rounded; the gate's lacquer had peeled, and the knocker was rusted—just as ninety-odd years before. Kang Zhen led the way and pushed the gate, and it opened with a creak. The courtyard was clean, no weeds; the main hall's door stood open, a lamp lit inside, a wooden cross hanging on the east wall.
+They went to that church north of the city the next day. It stood in a narrow lane north of the city with mud-brick walls on either side and grass growing on the wall tops. The church gate was not big; a cross was carved on it, its four ends rounded; the gate's lacquer had peeled, and the knocker was rusted. Kang Zhen led the way and pushed the gate, and it opened with a creak. The courtyard was clean, no weeds; the main hall's door stood open, a lamp lit inside, a wooden cross hanging on the east wall.
 
 There were four people at the church: three old men—one past seventy, two past sixty—all Sogdians, the church's deacons; and an old woman, the wife of one of them, who kept the church's kitchen. When they heard from Kang Zhen that people had come from the Daqin Monastery of Chang'an, they all came out of the hall and stood in the gallery looking at the company coming in at the gate: Jingfu's black robe, the blind old man lying in the cart, Elijah and Salang, two young girls.
 
@@ -44,7 +44,7 @@ That offering once in seven was held in the hall of the church north of the city
 
 Lingbao was helped into the hall, helped to the table under the east wall. He could not stand, so Jingfu brought a folding chair, and he sat. The glass bowl was set on the table before him, and in it the flatbread He Siniang had baked that morning on the church's stove.
 
-He recited the words of consecration—the passage he had recited for nearly forty years. The year Elder David laid hands on him he was forty-three; now he was eighty-one. He recited very slowly, word by word. His hands shook badly; reaching for the bread he took two tries to grip it. Jingfu, beside him, held the bowl's foot with his left hand, and the bowl did not move.
+He recited the words of consecration—the passage he had recited for nearly forty years. The year Elder David laid hands on him he was forty-three; now he was eighty-one. He recited very slowly. His hands shook badly; reaching for the bread he took two tries to grip it. Jingfu, beside him, held the bowl's foot with his left hand, and the bowl did not move.
 
 He broke the bread and handed it out piece by piece. The three old men knelt and held out their hands to receive it. The one past seventy took the bread and held it and did not eat it, held it and wept, wept aloud.
 
@@ -74,11 +74,7 @@ That night Jingfu sat alone in the hall.
 
 ---
 
-What would come after, the church's people deliberated over several evenings. Elijah was the first to speak. "I'm going west. I'm going to Merv, to stand a while for Joseph before his Pa and Ma's grave. Joseph went half the way; the other half I'll go for him. When I reach Merv, I'll go further west, to the Patriarchate to see the patriarch. The monastery in Chang'an is gone, the people of Chang'an sent out, the stele buried, the last priest of Chang'an named Lingbao—all of this I must tell the patriarch to his face."
-
-"I'll go with Brother Elijah." Salang hoisted the earthenware jar on his chest higher. "This jar of ash has to be delivered to a place where there's fire. West, over the Pamirs, past Balkh, is the Persians' country, and Persia has fire. When I've delivered the ash, I'll go with Brother Elijah to the Patriarchate. My grandfather came from the Patriarchate; I'll go and see it."
-
-He Qi said, "I'll stay in Xizhou. My home's here, my caravans are here. I'm past fifty; from now on I'll just go back and forth on this road between Xizhou and Shazhou." He turned to He Siniang. "Sister, you stay too. In Xizhou there are He clansmen, there's a house. The Great Worthy will be at the church, and the church's people will look after him."
+What would come after, the church's people deliberated over several evenings. Elijah would go west—to Merv, to stand a while for Joseph before his Pa and Ma's grave, and then to the Patriarchate, to tell the patriarch the story of Chang'an to his face. Salang would go with him: the jar of ash on his chest had to be delivered to a place where there was fire. He Qi would stay in Xizhou; his caravans were here, and his home too. He turned to He Siniang. "Sister, you stay too. In Xizhou there are He clansmen, there's a house. The Great Worthy will be at the church, and the church's people will look after him."
 
 He Siniang did not answer him, but looked at Lingbao. "I'm going west," said Lingbao. "I'm going to Balkh."
 
@@ -304,4 +300,4 @@ Note: For the church north of the city of Xizhou see Chapter 12 (in the second y
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-16（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
