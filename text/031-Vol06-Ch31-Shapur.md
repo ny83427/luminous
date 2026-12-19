@@ -80,7 +80,7 @@ Baluma did not turn round; his shoulders began to shake first, and he covered hi
 
 He asked Jingjing again: those last words of the Archdeacon's—when you translated them, did you really not change one word? Jingjing said he had not. Baluma said: "Then the Archdeacon knew. He knew it was me; that's why he said don't punish him, don't kill him." Jingjing said his uncle had not said who. Baluma said there was no need to say it; those eyes of the Archdeacon's—who could they not see through? When he had said it, he crouched on the stone and wept like a child.
 
-A little greyish white showed in the sky to the east. Jingjing stood there, remembering how his uncle's left hand had held his wrist so tight, remembering his uncle saying everyone had lived in fear following him these many years, too tired. He said to Baluma: "Go. Go today. Don't go back to the Patriarchate, don't go back to the city, and don't go looking for that man." Baluma raised his head and looked at him, his lips moving a few times, and said the other half of the money hadn't been paid yet. Jingjing did not answer him, only looked at him. Baluma bowed his head, nodded, stood up, made Jingjing a deep bow, turned, and went south along the dirt road by the river, very fast, and never once looked back. Behind him, the Patriarchate's board began to sound: *tok, tok, tok*.
+A little greyish white showed in the sky to the east. Jingjing stood there. His uncle as he had been that night came back before his eyes: the left hand holding his wrist, holding it so tight, saying everyone had lived in fear following him these many years, too tired. He said to Baluma: "Go. Go today. Don't go back to the Patriarchate, don't go back to the city, and don't go looking for that man." Baluma raised his head and looked at him, his lips moving a few times, and said the other half of the money hadn't been paid yet. Jingjing did not answer him, only looked at him. Baluma bowed his head, nodded, stood up, made Jingjing a deep bow, turned, and went south along the dirt road by the river, very fast, and never once looked back. Behind him, the Patriarchate's board began to sound: *tok, tok, tok*.
 
 ---
 
@@ -100,4 +100,4 @@ What to set up before the grave, they quarrelled over again. A cross—some woul
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

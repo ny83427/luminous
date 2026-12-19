@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the second month of the second year of Shangyuan, Jingjing was to travel west again, this time to report to the Patriarchate on the monastery's behalf.
+Jingjing was to travel west again, this time to report to the Patriarchate on the monastery's behalf.
 
-The business in the Liquan Ward was nearly half a year behind them. Yisi had written the Patriarchate a very long letter; he took seven days to write it, and when it was written spent seven more days revising it. In the letter he wrote how the eleven Pure Ones had gathered, how the old keeper of the fire had died, how the Bureau of Sacrifices and the Court of State Ceremonial had questioned him, how the Metropolitan Prefecture had judged and the Ministry of Justice reviewed it: one strangled, one exiled to Lingnan, nine given three years' servitude. He wrote too how many people the monastery had now, how many Tang, how many *hu*; how many *shi* of gruel they gave out in a year, how many dead they had buried, how far the hall had got. There were a few other matters he wrote several times, and each time it came out wrong, and in the end he simply put one line at the end of the letter: Chang'an's affairs cannot be made clear in a letter; I am sending someone to tell you face to face.
+It was the second month of the second year of Shangyuan, and the business in the Liquan Ward was nearly half a year behind them. Yisi had written the Patriarchate a very long letter; he took seven days to write it, and when it was written spent seven more days revising it. In the letter he wrote how the eleven Pure Ones had gathered, how the old keeper of the fire had died, how the Bureau of Sacrifices and the Court of State Ceremonial had questioned him, how the Metropolitan Prefecture had judged and the Ministry of Justice reviewed it: one strangled, one exiled to Lingnan, nine given three years' servitude. He wrote too how many people the monastery had now, how many Tang, how many *hu*; how many *shi* of gruel they gave out in a year, how many dead they had buried, how far the hall had got. There were a few other matters he wrote several times, and each time it came out wrong, and in the end he simply put one line at the end of the letter: Chang'an's affairs cannot be made clear in a letter; I am sending someone to tell you face to face.
 
 Those matters he had gone over one by one with the seven teachers in the side room. The first: Chang'an had no bishop; when someone in the monastery had done grave wrong, who in the end decided whether he was cut off or kept? In Baaluo's case they had talked till midnight and come to no conclusion, and if it happened again, they still would not. The second: the purple robe the Son of Heaven had granted. He had written to the Patriarchate about it in the first year of Qianyuan, and to this day there had been no answer; the robe stayed locked in the chest. The third: the old believers of the ward, at worship, sang hymns of praise in Tang words handed down from early years; Narsai said the Patriarchate had no such rule; Sabrisho said keep singing them for now; and neither had persuaded the other. The fourth: the portraits of the five sage emperors General Gao had sent all those years ago—once the hall was built, were they to be hung, and where? These four matters, Yisi said, they need not decide for the Patriarchate; only make clear what Chang'an was like, and however the Patriarchate settled them, so they would do.
 
@@ -40,7 +40,7 @@ Jingjing had heard those words from the time he was small, had heard them till t
 
 When he had gone a long way, he looked back; Yisi was still standing by the road under a willow. The willow had just put out a little green, and from far off it was only a faint wash of colour. Yisi did not wave, and Jingjing did not wave either, until the caravan rounded a slope of earth and neither could see the other.
 
-That night they stopped at Xianyang, and Jingjing opened his diary under the lamp and thought of Baaluo. Baaluo had gone out of the Chunming Gate in the twelfth month, east and then south; who knew where he had got to by now. He himself was going west. He thought a while, and did not write it on the paper.
+That night they stopped at Xianyang, and Jingjing opened his diary under the lamp. Baaluo had gone out of the Chunming Gate in the twelfth month, east and then south; who knew where he had got to by now. He himself was going west. He thought a while, and did not write it on the paper.
 
 ---
 
@@ -58,7 +58,7 @@ At the end of the fifth month they reached Xizhou.
 
 The monastery north of the city was in better order than five years before; the wooden cross on the east wall of the main hall was wiped spotless. The woman who used to help with the cooking had aged a little; when she saw Jingjing it was a good while before she knew him, and then she took his hand, and the first thing she asked was the price of rice in Chang'an. Her husband had died beyond Tongguan; a soldier who fled back had brought word of it; no body had been seen, and to this day she did not much speak of it.
 
-That evening the monastery's old believers stewed a pot of mutton for them. Jingjing sat in the doorway of the hall with his bowl and looked at the courtyard. Five years ago in this courtyard he had taught the seven elders to speak Tang; Elder Ishaq said *mo pa*, "don't be afraid," as *mo pa*, "grind and crawl," and said *fan*, "rice," as *wan*, and took his bowl to the kitchen to ask the woman whether the *wan* was ready, and they laughed about it for days. It was here too that Elder Yonan, by the light of an oil-dish lamp, learned to write the character for *lotus*, stroke by stroke, twenty-odd times. Jingjing felt the knotted cord inside his coat, and did not take it out.
+That evening the monastery's old believers stewed a pot of mutton for them. Jingjing sat in the doorway of the hall with his bowl and looked at the courtyard. Five years ago in this courtyard he had taught the seven elders to speak Tang. It was here too that Elder Yonan, by the light of an oil-dish lamp, had learned to write that character for *lotus*. Jingjing felt the knotted cord inside his coat, and did not take it out.
 
 ---
 
@@ -118,7 +118,7 @@ He rolled up the diary and gave it back to Jingjing, unrolled his own paper, too
 
 When Jingjing read it, his face reddened first, and after a while he said softly to him: Master Du, it hasn't been Tianbao for a long time; the Retired Emperor passed on the throne that very year, the era was changed, and now it's Shangyuan. Du Huan said that in Akula he had heard from merchants that the era had changed, but to what, the men who said it couldn't say themselves; all the way he had written Tianbao such-and-such a year, and when he got home he would change them all at once. When he had said it, he did not change that line either.
 
-Jingjing remembered how five years ago, on the road to Ctesiphon, Uncle Duan had squatted beside him and asked whether he could put down a line for him on that paper. He unrolled his own diary and wrote a line at the end of it too: "At a ferry on the great river I met Du Huan of the capital district, ten years fallen among the Tazi, long without hearing the speech of Chang'an, who will take ship back to Guangzhou." When he had written it, he showed it to Du Huan as well. Du Huan read it, rolled up the diary, and handed it back to him with both hands.
+Five years ago, on the road to Ctesiphon, Uncle Duan too had squatted beside him and asked whether he could put down a line for him on that paper. He unrolled his own diary and wrote a line at the end of it too: "At a ferry on the great river I met Du Huan of the capital district, ten years fallen among the Tazi, long without hearing the speech of Chang'an, who will take ship back to Guangzhou." When he had written it, he showed it to Du Huan as well. Du Huan read it, rolled up the diary, and handed it back to him with both hands.
 
 ---
 
@@ -130,7 +130,7 @@ The ship was going downstream, and with the current it went very fast. Jingjing 
 
 That evening they entered Ctesiphon.
 
-The great arch in the city was still there. The Patriarchate was still by the river on the east side of the city, its earthen walls still as low and as thick. At the courtyard gate stood two men in grey robes holding short staves; one of them, about thirty, broad-faced and big-eyed, stepped forward and stopped them when they came, with a voice you could hear half the street away, asked where they had come from, and when he heard Chang'an asked whether Chang'an really had over a hundred wards, then turned the wax seal on the letter over and looked at it, and only then stood aside. Jingjing learned afterwards that this man was called Baluma.
+The great arch in the city was still there. The Patriarchate was still by the river on the east side of the city, its earthen walls still as low and as thick. At the courtyard gate stood two men in grey robes holding short staves; one of them, about thirty, broad-faced and big-eyed, stepped forward and stopped them when they came, with a voice you could hear half the street away, asked where they had come from, and when he heard Chang'an asked whether Chang'an really had over a hundred wards, then turned the wax seal on the letter over and looked at it, and only then stood aside. This man was called Baluma.
 
 His uncle was still in that small room. The room was as small as ever, the walls still white, the wooden cross still nailed on the east wall; the wooden table, the mat, the oil lamp, the lamp lit. His uncle sat behind the wooden table; his hair was all white—five years ago it had been only half white, and now there was not a black hair left. His face was longer and thinner, his cheekbones higher, his eye sockets deeper, and those brown eyes were still exactly like his Pa's. His right sleeve was still empty, tied in a knot at the elbow, tied very tight, very neat.
 
@@ -142,4 +142,4 @@ Jingjing raised his head and said: "It's open. I've travelled it twice now."
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

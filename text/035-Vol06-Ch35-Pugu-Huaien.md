@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the third month of the second year of Guangde, the first thunder of the year sounded over Lingzhou. There was no rain that night, only wind, blowing over from the Helan Mountains, blowing till the paper in the windows of the governor's headquarters flapped; the thunder rolled a few times far off, then suddenly was overhead, a *crack* like someone splitting the sky.
+The first thunder of the year sounded over Lingzhou. There was no rain that night, only wind, blowing over from the Helan Mountains, blowing till the paper in the windows of the governor's headquarters flapped; the thunder rolled a few times far off, then suddenly was overhead, a *crack* like someone splitting the sky.
 
-Huai'en sat in the hall and did not sleep. In more than a month at Lingzhou he had not had one good night's sleep; when he lay down, his sword lay by his pillow, and every so often he woke, and on waking called for someone and asked whether there was any stir at the gate. Spread before him was a document from Chang'an, its wrapper stamped with a vermilion seal: the court, mindful of his past services, would not pursue what had gone before; it conferred on him in absentia the titles of Grand Preceptor, concurrently Director of the Secretariat, and Prince of Daning, and his posts as Military Governor of Shuofang and the rest were suspended; if only he would come to court, all could be settled. He read it through once, and again. A servant of fifteen or sixteen came in carrying a basin of hot water to wash his feet; the boy had been taken into the household only after they came to Lingzhou, and was not yet very handy, and just as he set the basin down there was another thunderclap outside; his hand shook, the rim of the basin knocked the floor, and hot water splashed out onto Huai'en's boots. Huai'en looked down at his boots, stood up, took the horsewhip down from the wall, and brought it down once, and then again. The boy knelt on the floor, both arms over his head, without a sound; several guards stood below the hall, and not one came forward. Then the old officer Baye the Third came in from outside, went up, and caught Huai'en's arm from behind.
+It was the third month of the second year of Guangde. Huai'en sat in the hall and did not sleep. In more than a month at Lingzhou he had not had one good night's sleep; when he lay down, his sword lay by his pillow, and every so often he woke, and on waking called for someone and asked whether there was any stir at the gate. Spread before him was a document from Chang'an, its wrapper stamped with a vermilion seal: the court, mindful of his past services, would not pursue what had gone before; it conferred on him in absentia the titles of Grand Preceptor, concurrently Director of the Secretariat, and Prince of Daning, and his posts as Military Governor of Shuofang and the rest were suspended; if only he would come to court, all could be settled. He read it through once, and again. A servant of fifteen or sixteen came in carrying a basin of hot water to wash his feet; the boy had been taken into the household only after they came to Lingzhou, and was not yet very handy, and just as he set the basin down there was another thunderclap outside; his hand shook, the rim of the basin knocked the floor, and hot water splashed out onto Huai'en's boots. Huai'en looked down at his boots, stood up, took the horsewhip down from the wall, and brought it down once, and then again. The boy knelt on the floor, both arms over his head, without a sound; several guards stood below the hall, and not one came forward. Then the old officer Baye the Third came in from outside, went up, and caught Huai'en's arm from behind.
 
 "Governor," he said, "enough."
 
@@ -144,7 +144,7 @@ Huai'en lay back against the felt, looking at the tent roof, and when he spoke h
 
 "I haven't slept like that in a year. Sleeping like that, anyone could come into the tent and cut off my head and I'd never know," he said. "You say I can get well. And after I'm well? After I'm well, Guo Ziyi's men will come, the men from Chang'an will come, they'll lift me into a cart and carry me all the way to Chang'an, the same as Lai Tian; once into the capital, never out again. Guo Ziyi sends a *hu* monk to save my life so as to keep my life for Chang'an to take."
 
-He spoke very slowly, word by word, and the more he said, the more he believed it.
+He spoke very slowly, and the more he said, the more he believed it.
 
 "The road after you're well, this humble monk can't see. This humble monk can only see these few days," Yisi said. "What Lord Guo said, this humble monk has told the Governor."
 
@@ -160,7 +160,7 @@ He took a few breaths.
 
 "The Pugu house—forty-six men dead. My two daughters married off to the Uighurs, so far away, to make an alliance for them. I cut down my own son with my own hand," he said. "I cut him down, and still they don't believe. What do they believe? They believe you're a *hu*, and I'm a *hu*, and a *hu*'s heart lies on the other side of a layer of skin. That monastery of yours, a few *hu* monks reciting the scriptures of barbarians—what makes you think they trust you?"
 
-Yisi squatted there and listened. He thought of that bowl of cold gruel in the Qinren Ward, thought of the few words Lord Guo had said under the lamp, thought of the tablet in the Emperor's own hand over the monastery gate in the Yining Ward. All these years he had followed Lord Guo, seen the road for Lord Guo, and when Lord Guo's merit report had a line for him, the monastery had one *shi* more of rice, and the people of the ward, meeting someone from the monastery, were that much more polite. He had always thought this road would go through; if only he read the road right and went on step by step, the monastery would be there. Of all the things Huai'en had said, he could not refute one. He squatted there, his hands resting on his knees, and only after a long while noticed that his hands were clenched.
+Yisi squatted there and listened. All these years he had followed Lord Guo, seen the road for Lord Guo, and when Lord Guo's merit report had a line for him, the monastery had one *shi* more of rice, and the people of the ward, meeting someone from the monastery, were that much more polite. He had always thought this road would go through; if only he read the road right and went on step by step, the monastery would be there. Of all the things Huai'en had said, he could not refute one. He squatted there, his hands resting on his knees, and only after a long while noticed that his hands were clenched.
 
 He did not answer. Nor did Huai'en say more; he turned his face back again and looked at the tent roof.
 
@@ -242,7 +242,7 @@ That night Yisi did not leave, but sat by the river, not far from that trampled 
 
 "Great Virtue Yi, in that religion of yours, when a man dies, you say something over him, don't you?" he said. "He didn't believe in your religion; he believed in nobody; but he's dead, and there's no one to say anything over him. You say something over him."
 
-Yisi laid his hand on his chest, and did not know what to say. He thought of Huai'en in the tent laughing at him as a trick-performer; thought of Huai'en that day at the Xiangji Temple leading his men into the ditch through the fog; thought of that night when he went into the tent time after time to ask for troops; thought of the gateway the old Lingzhou soldier had told of; thought of that bowl pushed away; and at last he thought of those words: I won't go; go, and I won't come back. He bowed his head and said: "O Lord, have mercy on him. Have mercy on his fear."
+Yisi laid his hand on his chest, and did not know what to say. Those words of Huai'en's were still in his ears: I won't go; go, and I won't come back. He bowed his head and said: "O Lord, have mercy on him. Have mercy on his fear."
 
 ---
 
@@ -250,4 +250,4 @@ Note: That Huai'en "fell ill and was carried back, and died at Lingwu on the nin
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
