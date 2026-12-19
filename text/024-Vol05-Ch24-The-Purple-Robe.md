@@ -52,7 +52,7 @@ The young eunuch held out the wooden case. Yisi took the case, did not open it, 
 
 Official Pei was there that day. He had heard the news early and come hurrying, in his official robe, and stood beside the warden. Now he went over, took a cloth bundle from his sleeve, and pressed it into the hands of the young eunuch beside the envoy. The envoy did not even look, turned and went.
 
-Only afterwards did Yisi learn that in the bundle was a bolt of silk, Official Pei's own. When someone came from the palace to proclaim an edict, the one receiving the gift by custom thanked the messenger. Yisi had not known the custom; Official Pei had.
+In the bundle was a bolt of silk, Official Pei's own. When someone came from the palace to proclaim an edict, the one receiving the gift by custom thanked the messenger. Yisi had not known the custom; Official Pei had.
 
 Yisi wanted to give him back a bolt. Official Pei would not take it.
 
@@ -86,7 +86,7 @@ That night the seven talked in the side room a long time.
 
 What they talked about was not whether to accept. The edict had come down, and an imperial gift could not be refused; everyone knew that. What they talked about was whether to wear it.
 
-Narsai spoke first. He never spoke fast, but knocked his words out one at a time.
+Narsai spoke first. He never spoke fast; it was like driving nails.
 
 "A priest's vestment," he said, "is received from the bishop's hands on the day hands are laid on him. A vestment from anywhere else, he does not wear."
 
@@ -152,7 +152,7 @@ Official Pei folded the memorial, tucked it into his coat, and said he would tak
 
 It was Guo Ziyi who had sent up the memorial asking for the reward.
 
-This too Yisi learned only afterwards. A few days later an old bodyguard from Guo Ziyi's household came to the monastery bringing a commission scroll, which he said had come down from the Ministry of Personnel, appointing Yisi Acting Director of the Palace Administration. The old bodyguard was thirsty from the walk; Yisi brought him a bowl of hot broth, and he squatted by the well, blowing on it and drinking, and told him a few things.
+A few days later an old bodyguard from Guo Ziyi's household came to the monastery bringing a commission scroll, which he said had come down from the Ministry of Personnel, appointing Yisi Acting Director of the Palace Administration. The old bodyguard was thirsty from the walk; Yisi brought him a bowl of hot broth, and he squatted by the well, blowing on it and drinking, and told him a few things.
 
 He said that in the days when Lord Guo came to court, he had sent up a memorial saying that under his command there was a *hu* monk who had served in the army three years and done good service finding the way, and asking that he be rewarded. Lord Guo had dictated it and an officer of his staff had written it; it ran to a page and more, and not one word of it spoke of a monastery, nor one word of scripture.
 
@@ -170,7 +170,7 @@ Yisi did not ask anyone else.
 
 ---
 
-On the second seventh day, the monastery held the Offering of the Bread.
+On the next seventh day, the monastery held the Offering of the Bread.
 
 It was held under the jujube tree in the back courtyard. The main hall had not yet been touched; the table was carried out of the side room and spread with a white cloth. The cup that usually held the wine was of coarse earthenware, with a crack at its lip, dug out of the rubble after the city fell.
 
@@ -296,4 +296,4 @@ Yisi said nothing. He stood under the willow a while, bent down, and pulled out 
 
 ---
 
-**Version** v0.2 (translated from Chinese v0.5)　**Last modified** 2026-11-20（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

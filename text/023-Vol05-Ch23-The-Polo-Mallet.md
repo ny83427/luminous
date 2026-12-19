@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the eighth month of the first year of Qianyuan, Guo Ziyi came to court.
+The day Guo Ziyi came to court, the Son of Heaven issued an edict that the hundred officials should go out of the city to the Changle post station to meet him; the Son of Heaven himself climbed the Wangchun Tower at the east end of the Forbidden Park and waited there.
 
-He came from the river. That spring and summer he had fought An Qingxu's men along the river several times and captured the rebel general An Shouzhong, whom he brought with him to the capital to present as a captive. The Son of Heaven issued an edict that the hundred officials should go out of the city to the Changle post station to meet him; the Son of Heaven himself climbed the Wangchun Tower at the east end of the Forbidden Park and waited there.
+That was the eighth month of the first year of Qianyuan. That spring and summer Guo Ziyi had fought An Qingxu's men along the river several times and captured the rebel general An Shouzhong, whom he brought with him to the capital to present as a captive.
 
 The Changle station stood below the Changle slope east of the city, on the west bank of the River Chan. That day the officials' horses were lined up from outside the Tonghua Gate all the way to the station gate, purple robes, scarlet robes, green robes, patch after patch of them in the autumn sun.
 
@@ -26,7 +26,7 @@ The game was horse polo.
 
 Polo was not like football. Football was played with the feet; polo was played on horseback, with a mallet in the hand whose head was bent like a crescent moon, so that it was also called the moon-mallet, or the ball-mallet. The ball was of wood, painted in colours, the size of a fist, and when it was struck it flew fast and hard. If it hit a man, it broke bones; if it hit a horse, the horse bolted.
 
-Chang'an loved polo, from the palace down to the wards. The old soldiers in the camp said that when the Retired Emperor was young, still the Prince of Linzi, he had once played a match against envoys come from Tibet. Tibet put up ten men, and the Prince of Linzi's side only four—four against ten. The Prince of Linzi charged east and west across the field like a gust of wind, like a flash of lightning, so that the Tibetans could not bring any of their skill to bear, and he won. The Emperor Zhongzong, watching from the tower, gave a reward of several hundred lengths of silk. Later, when he had become Son of Heaven, he played before the halls, and once the Prince of Rong fell from his horse and lay senseless half a day; and the player Huang Fanchuo admonished him, saying that His Majesty was no longer young, and heavy in body, and if a horse's strength should fail and he took a fall, whom would the empire look to then? From that time on the Retired Emperor seldom took the field himself, and only watched from the tower.
+Chang'an loved polo, from the palace down to the wards. The old soldiers in the camp said that when the Retired Emperor was young, still the Prince of Linzi, he had once played a match against envoys come from Tibet. Tibet put up ten men, and the Prince of Linzi's side only four—four against ten. The Prince of Linzi charged east and west across the field like a gust of wind, like a flash of lightning, so that the Tibetans could not bring any of their skill to bear, and he won. The Emperor Zhongzong, watching from the tower, gave a reward of several hundred lengths of silk.
 
 The Retired Emperor now lived in the Xingqing Palace. His hair had gone all white, and it was said he seldom went out.
 
@@ -78,7 +78,7 @@ The young eunuch said: "Come with me. The Sage says you're to come up."
 
 At the foot of the stairs, the Golden Guard put out a hand and stopped him. Yisi unbuckled the short mace and the curved blade at his waist and handed them over. The guard felt him all over before letting him up. The stairs were wooden, newly lacquered, and creaked step by step.
 
-Only afterwards did Yisi hear what had been said on the tower before.
+What had been said on the tower before was this.
 
 That day Guo Ziyi had arrived first, and waited on the tower for the Emperor. When the Son of Heaven was seated, he asked a few questions about the fighting on the river, and asked who each side was putting up for today's polo. Guo Ziyi gave the names one by one. When he had done, he said: there is one more man under your servant's command, who is not playing today; your servant would beg Your Majesty a favour, that he be allowed to sit behind your servant and watch.
 
@@ -108,7 +108,7 @@ The first thing he saw was a pair of hands. They rested on the arms of the thron
 
 The face was younger than Yisi had thought, and older than Yisi had thought. He could not have been much past forty, but there were two bluish patches beneath his eyes, his cheeks were sunken, his lips very pale. Every so often as he sat there, the Son of Heaven covered his mouth with his sleeve and coughed softly, twice.
 
-Yisi looked only once, and lowered his head. He thought of what the old soldiers in the camp had said, of the Prince of Linzi who played four against ten and was like the wind and like lightning. The man sitting on the tower was the Prince of Linzi's son.
+Yisi looked only once, and lowered his head. The Prince of Linzi the old soldiers in the camp had told of, who played four against ten and was like the wind and like lightning—the man sitting on the tower was his son.
 
 ---
 
@@ -168,8 +168,6 @@ Li Guangbi said nothing. He looked down at the old soldier with the bloodied fac
 
 ---
 
-Polo was a dangerous game. Sixteen horses wheeling in one field, wheeling hard: horse struck horse, man struck man, mallets hit men in the face, balls hit horses in the eye—all of it happened often. In Chang'an every year there were those who died at polo, princes' sons and the army's best alike.
-
 That day was dangerous too. When the third tally went to Guo Ziyi's side, four horses from the two sides crowded before the goal, one horse's foreleg caught another horse's hind leg, and men and horses went rolling together in a heap. On the tower the curtains were thrown into confusion; several eunuchs rushed to the balustrade to look. The Son of Heaven half rose from the throne, and sat back again.
 
 The men got up, and the horses got up too. A soldier of Hedong had broken his arm; holding it up with his other hand, he walked off the field by himself.
@@ -190,7 +188,7 @@ When the sun had passed into the west, the ball was thrown up again.
 
 The horses of the two sides stood in two rows in the middle of the field, the horses snorting, the men gripping their mallets, no one speaking. On the tower, too, no one spoke. The Son of Heaven took his sleeve from his mouth and laid it on the arm of the throne, and did not cough again.
 
-Yisi watched from the tower. The ball came down first on Li Guangbi's side. Two of those three old soldiers, one on the left and one on the right, held the ball between them and moved forward. They moved very steadily, never snatching a step; when Guo Ziyi's men charged them, they drew the ball back, let the men charge past, and moved forward again. Watching them, Yisi thought of the crossbowmen on the wall at Changshan, loosing shot by shot, unhurried.
+Yisi watched from the tower. The ball came down first on Li Guangbi's side. Two of those three old soldiers, one on the left and one on the right, held the ball between them and moved forward. They moved very steadily, never snatching a step; when Guo Ziyi's men charged them, they drew the ball back, let the men charge past, and moved forward again. Yisi watched them as he might have watched the crossbowmen on the wall at Changshan, loosing shot by shot, unhurried.
 
 Hou Siyuan did not go after the ball. He reined in his horse and stopped at the half-field, waiting.
 
@@ -254,8 +252,6 @@ Yisi said: "I did."
 
 Jingjing was going to ask more. Yisi went into the side room, took the cloth from his coat, opened it, took out the bowl, and set it on the table.
 
-Jingjing followed him in with his own bowl, stood a while, and set his bowl down, next to that one.
-
 ---
 
-**Version** v0.2 (translated from Chinese v0.5)　**Last modified** 2026-11-20（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

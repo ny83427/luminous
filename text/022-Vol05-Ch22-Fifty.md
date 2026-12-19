@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the second month of the first year of Qianyuan, the willows outside the Kaiyuan Gate put out buds.
+The willows outside the Kaiyuan Gate put out buds.
 
 That year, in the second month, the era name was changed. The old one had been Zhide, the new one was Qianyuan, and even the word for *year* was changed back from *zai* to *nian*. When people in the city spoke of it they often still said the third *zai* of Zhide, and only corrected themselves afterwards, and having corrected themselves stumbled over it again and said the first *zai* of Qianyuan. The edict changing the era was posted in the gate passage, and stayed posted half a month until the rain had washed half of it out, and no one replaced it.
 
@@ -246,7 +246,7 @@ The official was a revenue clerk of the Metropolitan Prefecture; what his surnam
 
 Yisi was there that day too. He had gone to see whether he could draw a little rice for the monastery. When the chaos broke out at the granary gate he was far back, and the crowd pushed him backward, his feet unable to stop, until he fetched up against the foot of a wall and stood. He saw the people surge forward swathe by swathe, and fall back swathe by swathe, and of those who went down, not one got up.
 
-He thought of the Qingqu. That day at the Qingqu, he too had been pushed along like this, and those pushing him had all been his own side.
+That day at the Qingqu, he too had been pushed along like this, and those pushing him had all been his own side.
 
 That evening, he did not eat.
 
@@ -304,7 +304,7 @@ He went. Yisi watched him go. The man walked a little lopsided, as if the sole o
 
 That night Yisi lay in the side room listening to the snoring of the guard brothers in the courtyard. Twenty-four men in two tents, snoring now here, now there, like two herds of oxen fighting. Jingjing slept beside him, slept very deep.
 
-He thought about that crowd at the granary gate. He thought of the Qingqu: an old soldier running ahead of him with an arrow in his back, still running, running until he pitched face-down on the ground, and those behind trod over him.
+He thought about that crowd at the granary gate.
 
 Near dawn, he got up. He thought: when the praises are done, I'll go to the Metropolitan Prefecture and give Official Pei his answer: this humble monk will not come.
 
@@ -346,7 +346,7 @@ When he had said it, he went back to listening to Gabriel.
 
 Gabriel was still reading. Yisi did not take in a word.
 
-He thought of that day at the granary gate, when he had been pushed backward and his feet could not stop. He thought: a man sitting on the ground who wants to get up has first to put his hand down, first to bend his legs.
+That day at the granary gate, he had been pushed backward and his feet could not stop. He thought: a man sitting on the ground who wants to get up has first to put his hand down, first to bend his legs.
 
 He had never once thought about sitting down.
 
@@ -528,7 +528,7 @@ Yisi watched that old soldier the whole time.
 
 ---
 
-That day Jingjing stayed by Yisi, running back and forth with messages. Afterwards he wrote in his journal that he did not remember much of that day. He remembered only that, looking south from the rice carts, the ground was covered with sitting people, block by block, a man watching at the front of each block, like rows and rows of crops growing in a field. He remembered too that it was very quiet that day. Six thousand people, so quiet you could hear the sacks being unloaded from the carts.
+That day Jingjing stayed by Yisi, running back and forth with messages. Looking south from the rice carts, the ground was covered with sitting people, block by block, a man watching at the front of each block, like rows and rows of crops growing in a field. It was very quiet that day. Six thousand people, so quiet you could hear the sacks being unloaded from the carts.
 
 He remembered an old woman too. She was sitting in the block Xu Jing was watching, and when the rice was brought to her she did not take it, but first wept. Xu Jing squatted down and asked her what was wrong. She said her man had died at the granary gate by the East Market.
 
@@ -550,7 +550,7 @@ That day Chang Three had been unloading rice sacks from the carts with the guard
 
 The scribe sent someone to ask. When they came to Xu Jing's block, Xu Jing slapped his thigh: in his block there had been four children squatting behind the grown-ups, and the grown-ups had left them out when they gave their numbers; he had seen the children were hungry, and given them a *dou* each.
 
-Yisi glanced at the boy and said: "This child can count."
+Yisi glanced at Chang Three and said: "This child can count."
 
 Jingjing stood to one side, still holding the registers.
 
@@ -594,4 +594,4 @@ Then he sat down on the grass.
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -184,7 +184,7 @@ Yisi took the bowl. It was hot, so hot his fingers flinched. He looked down at t
 
 Hot.
 
-He thought of the last line on Jingjing's paper. *I haven't drunk cold water. Once I did.*
+The last line on Jingjing's paper: *Have not drunk cold water.* Once I did.
 
 He raised the bowl and drank.
 
@@ -220,9 +220,11 @@ Yisi lay down.
 
 Old Duan sat down on the threshold and said the Marshal would stay in the city only three days; once the three days were up, the army would go east to attack the Eastern Capital. Lord Guo had given orders that Yisi was not to go with them, but stay in Chang'an and get his wounds healed. Yisi asked about Old Duan himself; Old Duan said he was staying too—Lord Guo had told him to keep an eye on Yisi, "in case you get on a horse and ride off before your wounds have healed."
 
-Yisi lay there and thought of the few words he had heard outside the city that morning. The Prince of Guangping had bowed before the *yabghu*'s horse and asked him to wait until they reached the Eastern Capital before carrying out the agreement. What the agreement was, the camp had long known: when a city was taken, the land and the people went to the court, and the gold, the silk, the sons and daughters went to the Uighurs. Chang'an had been spared this time; but if the Uighur horse were willing to turn east, it was to go and take their share in the Eastern Capital.
+Yisi lay there. Chang'an had been spared this time; but if the Uighur horse were willing to turn east, it was to go and take their share in the Eastern Capital.
 
-In Luoyang's Xiushan Ward there was a Daqin monastery, where Yisi had been twice when he was young. It was not large: a hall in front, a small courtyard behind. The old deacon in charge was called Jacob, and the Tang all called him Old Jacob. The monastery's faithful were a dozen-odd households, Sogdians mostly, who kept shops round the South Market and dealt in silk. Old Jacob loved company, and loved best of all the jujube-paste cakes from the flatbread shop next door; he never bought them to eat alone, but broke off a piece for whoever he met and pressed it on them. The first time Yisi went, he had had half a one pressed on him. Now Yisi thought of that half cake, and of those dozen-odd households, and tossed and turned on the couch, and the wound in his back pulled and hurt, and he paid it no heed.
+In Luoyang's Xiushan Ward there was a Daqin monastery, where Yisi had been twice when he was young. It was not large: a hall in front, a small courtyard behind. The old deacon in charge was called Jacob, and the Tang all called him Old Jacob. The monastery's faithful were a dozen-odd households, Sogdians mostly, who kept shops round the South Market and dealt in silk. Old Jacob loved company, and loved best of all the jujube-paste cakes from the flatbread shop next door; he never bought them to eat alone, but broke off a piece for whoever he met and pressed it on them. The first time Yisi went, he had had half a one pressed on him.
+
+That half cake; those dozen-odd households. Yisi tossed and turned on the couch, and the wound in his back pulled and hurt, and he paid it no heed.
 
 Toward evening, Guo Ziyi came to see the wounded.
 
@@ -298,7 +300,7 @@ He looked west.
 
 In the west, up against the city wall, there was a ward called Yining. In the ward there was a monastery. On its lintel was carved a cross, the four ends of the cross rounded, like four leaves. At the monastery gate there was a great locust tree, and in the back courtyard a well.
 
-He had lived there more than ten years. There he had been a priest, there he had married, there he had had a son. His wife had fallen ill, and died there.
+He had lived there more than ten years, married, had a son; and it was there too that his wife had died.
 
 Jingjing was in Xizhou now, in a church that also had a cross carved on it, teaching seven old men to speak Tang.
 
@@ -326,4 +328,4 @@ He turned, held the rail, and went down step by step.
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.4)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

@@ -8,7 +8,7 @@
 
 After the defeat at Xiangzhou, Guo Ziyi did not go back to the army.
 
-In the seventh month of the second year of Qianyuan the court summoned him back to the capital and gave the Shuofang troops to Li Guangbi. The men in camp all said in private that it was Yu Chao'en who had spoken before the Son of Heaven, saying the blame for the defeat at Xiangzhou lay with Guo Ziyi. Guo Ziyi went back to Chang'an and moved into his mansion in the Qinren Ward. Every morning, as before, he ate millet gruel, pickles and a steamed bun, and when he had eaten walked slowly in the courtyard, looking about him wherever he went, no different from when he was in camp; only the carts and horses at the gate of his mansion grew fewer day by day. In the ninth month of the first year of Shangyuan the court issued another edict making him Commander-in-Chief of the Armies of All Circuits, to lead troops out of Shuofang and take Fanyang; the edict had not been down many days before someone had it stopped, and the matter came to nothing in the end. These were all court affairs; Yisi was far from them and knew little, only that Lord Guo was idle now.
+In the seventh month of the second year of Qianyuan the court summoned him back to the capital and gave the Shuofang troops to Li Guangbi. The men in camp all said in private that it was Yu Chao'en who had spoken before the Son of Heaven, saying the blame for the defeat at Xiangzhou lay with Guo Ziyi. Guo Ziyi went back to Chang'an and moved into his mansion in the Qinren Ward. Every morning, as before, he ate millet gruel, pickles and a steamed bun, and when he had eaten walked slowly in the courtyard, looking about him wherever he went, no different from when he was in camp; only the carts and horses at the gate of his mansion grew fewer day by day. In the ninth month of the first year of Shangyuan the court issued another edict making him Commander-in-Chief of the Armies of All Circuits, to lead troops out of Shuofang and take Fanyang; the edict had not been down many days before someone had it stopped, and the matter came to nothing in the end. These were all court affairs. Lord Guo was idle now.
 
 He himself had no idleness. Work on the main hall in the Yining Ward had begun in the spring of the second year of Qianyuan. The fifteen bolts of silk in Sabrisho's hands had long been spent; afterwards, once the four monasteries had kept the Fast together, money and goods came in little by little from Luoyang and Lingzhou, and the few households of old believers left at the old Persian monastery in the Liquan Ward put some together too, and only so did the pillars go up one by one. By the autumn of the first year of Shangyuan the pillars were all up, and in the ninth month the roof beam was to be raised. Since that one Fast together, the Liquan Ward households often came to the Yining Ward to worship; the two wards were two streets apart, less than half an hour's walk.
 
@@ -70,7 +70,7 @@ Baaluo bowed his head, and after a while raised it again and said: "Master Yi, E
 
 Yisi asked him who had told him that. Baaluo said Elder Narsai. Yisi asked no more.
 
-Baaluo stood there as if there were something he had kept in his heart a long time, and now at last he brought it out. He did not raise his voice, nor did he speak sharply; he said it word by word: "Master Yi has killed men. I heard from men back from the camps that Master Yi killed men at Changshan, and killed men at the Xiangji Temple. When Master Yi did that—was it for the Lord he killed them?"
+Baaluo stood there; he had held it in a long time, and now at last he brought it out. He did not raise his voice, nor did he speak sharply: "Master Yi has killed men. I heard from men back from the camps that Master Yi killed men at Changshan, and killed men at the Xiangji Temple. When Master Yi did that—was it for the Lord he killed them?"
 
 All at once the side room was still. Outside the window someone was drawing water at the well, the windlass creaking.
 
@@ -148,4 +148,4 @@ Yisi took the document, read it once, folded it, and tucked it into his coat. Th
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

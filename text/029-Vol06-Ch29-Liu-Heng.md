@@ -36,7 +36,7 @@ For a moment the room was still. The man from the Court of State Ceremonial rais
 
 The censor asked again: "Do your scriptures have words teaching men to kill those of other religions?"
 
-This time Yisi was silent longer. He thought of Baaluo standing at the door of the side room, water dripping from his hair, saying that Elijah had killed four hundred and fifty of the prophets of Baal. He thought a long while before he said: "The scriptures have stories of killing; they are things from long, long ago, and this humble monk dares not say there are none. But the Lord in whom we humble monks believe never in his whole life killed one man. He was put to death by men, nailed to wood, and as he was dying, he still prayed for those who nailed him."
+This time Yisi was silent longer. He thought a long while before he said: "The scriptures have stories of killing; they are things from long, long ago, and this humble monk dares not say there are none. But the Lord in whom we humble monks believe never in his whole life killed one man. He was put to death by men, nailed to wood, and as he was dying, he still prayed for those who nailed him."
 
 The censor looked at him as if waiting for him to go on. Yisi did not go on.
 
@@ -60,7 +60,7 @@ Liu Heng said again: "The code says: whose hand did the deed, his is the guilt; 
 
 The censor said the *hu* religions were different. Liu Heng asked him how different. The censor said: the *hu* religions are not the law of the Middle Kingdom to begin with.
 
-Liu Heng nodded, as if he found the remark very reasonable. He drew one hand out of his sleeve and took up from the table a roll of old paper. The paper was yellow, its edges brittle. He said this was an old record of the Court of State Ceremonial, which he had borrowed yesterday: in the twelfth year of Zhenguan, the Emperor Taizong had issued an edict that spoke of this very monastery, which in those days was still called the Persian monastery, and was only renamed the Daqin monastery in the fourth year of Tianbao. He unrolled the paper, narrowed his eyes, and read it out word by word:
+Liu Heng nodded, as if he found the remark very reasonable. He drew one hand out of his sleeve and took up from the table a roll of old paper. The paper was yellow, its edges brittle. He said this was an old record of the Court of State Ceremonial, which he had borrowed yesterday: in the twelfth year of Zhenguan, the Emperor Taizong had issued an edict that spoke of this very monastery, which in those days was still called the Persian monastery, and was only renamed the Daqin monastery in the fourth year of Tianbao. He unrolled the paper, narrowed his eyes, and read it out phrase by phrase:
 
 "The Way has no constant name; the sage has no constant form. Teachings are set up to suit each place, and quietly save the multitudes."
 
@@ -108,7 +108,7 @@ The old fire-keeper's family were an old woman and a boy of twelve or thirteen, 
 
 The old woman looked at him a long time before she spoke, in Sogdian, very slowly, and Haddad beside him translated sentence by sentence. She asked why they had wanted to put out the fire. Yisi thought, and said they had believed that putting out this basin of fire would be good for their Lord. Haddad translated it, and the old woman looked at him a long time again, and said: "This fire, his family's forebears brought from Kang. He kept it forty years, and in forty years never let it go out one day. The day he died, he didn't let it go out either."
 
-Yisi kept his head bowed and listened as Haddad translated it sentence by sentence. The old woman got up with a hand on the wall and went slowly into the inner room; at the door she turned and said one more thing. Haddad did not translate it, and Yisi did not ask.
+Yisi kept his head bowed and listened until Haddad had translated it all. The old woman got up with a hand on the wall and went slowly into the inner room; at the door she turned and said one more thing. Haddad did not translate it, and Yisi did not ask.
 
 The boy had stood to one side the whole time, watching Ishaq. Ishaq took a dry flatbread from his bundle and held it out to him; the boy looked at the bread, looked at the door of the inner room, put out his hand and took it, and held it tight, and did not eat it. Jingjing stood behind Ishaq, about the boy's height. As he took the bread the boy raised his eyes and looked at Jingjing once; Jingjing wanted to say something to him, but did not know what to say, nor whether to say it in Tang or in Sogdian.
 
@@ -134,4 +134,4 @@ Yisi stood there and did not answer him. The escort behind gave Baaluo a shove a
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

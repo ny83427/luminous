@@ -142,9 +142,7 @@ Old Duan stayed south of the city. On the third day Yisi knocked off early, and 
 
 He went back to the Yining Ward.
 
-The Yining Ward was in the west of the city, near the Kaiyuan Gate. In the ward there was a monastery, built by imperial command in the Zhenguan years. The Emperor Taizong had had his own portrait copied on to the monastery wall; later the Emperor Xuanzong had given the monastery a name-board in his own hand, and portraits of five former emperors. When Yisi came to Chang'an from the west, it was by this monastery's gate that he came in. He had lived here more than ten years; here he had been made a priest, here he had married, here he had had a son.
-
-The name-board was gone. The portrait on the wall had been scraped with a knife, scraped until only a white patch was left. The portraits of the five sages were nowhere to be found. Over the gate a cross had once been carved, its four ends rounded like four leaves. Now the four leaves had been chiselled off, leaving only a cross-shaped hollow in the middle, with ash gathered in it.
+The name-board the Emperor Xuanzong had written for the gate was gone. The Emperor Taizong's portrait on the wall had been scraped with a knife, scraped until only a white patch was left. The portraits of the five sages were nowhere to be found. Over the gate a cross had once been carved, its four ends rounded like four leaves. Now the four leaves had been chiselled off, leaving only a cross-shaped hollow in the middle, with ash gathered in it.
 
 Horses had been tethered in the courtyard; the ground was covered in dry dung. The main hall had half burned: on the east side the pillars still stood, on the west they had fallen, and there was a great hole in the roof through which the sky showed. In the back courtyard the jujube tree was still there, its leaves all fallen, its branches spread like an open hand. The well under the jujube tree was still there too.
 
@@ -366,8 +364,6 @@ That night Old Duan helped him boil water all night. Boil a pot, ladle it into t
 
 Yisi said: "You've seen Jingjing sneaking cold water from the vat at night."
 
-Old Duan remembered. It had been the first time he went to eat at Yisi's house; the boy had broken wind right in front of him, and Yisi had asked whether he'd been sneaking cold water again, and said that in future, if he was thirsty at night, he was to get up and boil some.
-
 "At the time," said Old Duan, "I thought you were scolding him for bad manners."
 
 "It is a rule," said Yisi. "My Pa made it."
@@ -390,11 +386,9 @@ Old Duan stood in the doorway and stared.
 
 "For the sickness."
 
-Old Duan's mouth hung open a long time. He said: "You can doctor?"
+Old Duan's mouth hung open a long time. He said: "I thought you could just about bind a wound."
 
 Yisi put the bowl down.
-
-"I can."
 
 "Why didn't you say so before?"
 
@@ -552,7 +546,7 @@ Yisi asked: "How many hid in there?"
 
 "That I don't know," said the shopkeeper. "I hear there's still one old one at the monastery, keeping watch over the heap of ash, who won't leave."
 
-Yisi said nothing. He thought of the monastery in Lingzhou, whose roof leaked every year, and whose elder said every year that it must be mended, and every year could not afford to mend it.
+Yisi said nothing.
 
 ---
 
@@ -574,4 +568,4 @@ Then he went in.
 
 ---
 
-**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-14（美国中部时间）　**Status** 英译样稿
+**Version** v0.8 (translated from Chinese v0.8)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

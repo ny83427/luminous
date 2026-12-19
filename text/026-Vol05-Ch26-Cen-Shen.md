@@ -6,9 +6,9 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-After winter set in, in the first year of Qianyuan, the monastery laid out Jingjing's lessons for the whole day, from morning till night, without a moment free.
+After winter set in, the monastery laid out Jingjing's lessons for the whole day, from morning till night, without a moment free.
 
-At first light he chanted the Law with Narsai, in Syriac; Narsai chanted a line and he followed, and if he got one sound wrong, Narsai tapped once on the table with a finger, tapped so that Jingjing's heart tightened. After the hour of *si* he copied scripture with Babai. Babai's fingernails were always black with ink, and when he copied scripture not a stroke was careless; if Jingjing copied one character wrong, the whole page had to be copied again. After the midday meal it was his turn to be the teacher. A few of the guard brothers wanted to learn Tang characters, and some families in the ward had sent their children too, and seven or eight of them crowded into a felt tent that had been freed in the back courtyard, round a wooden board smeared with whitewash; Jingjing wrote a character on the board with charcoal and read it once, and they all read it after him. And at night, Yisi made him write a piece in Tang, about anything he liked, and when he had written it, take it to Gabriel to look at.
+That was the winter of the first year of Qianyuan. At first light he chanted the Law with Narsai, in Syriac; Narsai chanted a line and he followed, and if he got one sound wrong, Narsai tapped once on the table with a finger, tapped so that Jingjing's heart tightened. After the hour of *si* he copied scripture with Babai. Babai's fingernails were always black with ink, and when he copied scripture not a stroke was careless; if Jingjing copied one character wrong, the whole page had to be copied again. After the midday meal it was his turn to be the teacher. A few of the guard brothers wanted to learn Tang characters, and some families in the ward had sent their children too, and seven or eight of them crowded into a felt tent that had been freed in the back courtyard, round a wooden board smeared with whitewash; Jingjing wrote a character on the board with charcoal and read it once, and they all read it after him. And at night, Yisi made him write a piece in Tang, about anything he liked, and when he had written it, take it to Gabriel to look at.
 
 The two felt tents had come from Xizhou. Until autumn the guard brothers had lived in them; then the sheds in the back courtyard were finished, one tent was freed, and it became the place where Jingjing taught.
 
@@ -24,7 +24,7 @@ A piece not long at all, and eleven *oughts* in it; the sentences were neatly ma
 
 A few days later Official Pei came to the monastery, and Yisi told him about it and asked whether he knew anyone who could write, whom he could ask to give the boy some guidance.
 
-Official Pei laughed and said: "In the city of Chang'an you can pick up any number of men who can write parallel prose and examination poems by the handful—but that's probably not the kind Master Yi wants." He thought a moment and said: "There is one man you might try. He's Right Rectifier of Omissions in the Secretariat now. In past years he went beyond the frontier twice, first as secretary on Gao Xianzhi's staff in Anxi, then as an assistant on Feng Changqing's staff in Beiting, and spent several years all told in the west. I have a clansman who passed the examination in the same year as he did; I'll ask my clansman to have a word. Whether he'll come, I daren't promise for him."
+Official Pei laughed and said: "In the city of Chang'an you can pick up any number of men who can write parallel prose and examination poems by the handful—but that's probably not the kind Master Yi wants." He thought a moment and said: "There is one man you might try. He's Right Rectifier of Omissions in the Secretariat now. In past years he went beyond the frontier twice, and spent several years all told on the staffs in Anxi and Beiting. I have a clansman who passed the examination in the same year as he did; I'll ask my clansman to have a word. Whether he'll come, I daren't promise for him."
 
 Yisi asked his name. Official Pei said: Cen Shen.
 
@@ -34,7 +34,7 @@ Yisi had never heard the name, but Jingjing remembered it. In Xizhou he had hear
 
 Cen Shen came in the twelfth month.
 
-That twelfth month Chang'an was quieter than in other years. In the ninth month nine military governors had joined forces to attack Xiangzhou, and they were besieging it still; many of the city's able-bodied men had gone, the wards shut their gates early at night, and there were more charcoal sellers' carts in the streets than other years. Cen Shen rode a dun horse, very thin, with an old saddle, and behind him came a page boy with a bundle on his back. He was a little over forty, not tall, in a green robe washed faded. His face was dark—the dark of years in wind and sand that will never be fair again—and on the backs of both hands were the old scars of frost-cracks. He had passed the examination in the third year of Tianbao, served some years in minor posts in Chang'an, had no success, and gone twice beyond the frontier to the west; last year, at the travelling court at Fengxiang, Reminder Du and a few others had recommended him, and only then had he got this post of Right Rectifier of Omissions. It was not a high post, the seventh rank, but it was a clear and important one that could speak in the Son of Heaven's presence, and ordinary people did not easily get to see him.
+That twelfth month Chang'an was quieter than in other years. In the ninth month nine military governors had joined forces to attack Xiangzhou, and they were besieging it still; many of the city's able-bodied men had gone, the wards shut their gates early at night, and there were more charcoal sellers' carts in the streets than other years. Cen Shen rode a dun horse, very thin, with an old saddle, and behind him came a page boy with a bundle on his back. He was a little over forty, not tall, in a green robe washed faded. His face was dark—the dark of years in wind and sand that will never be fair again—and on the backs of both hands were the old scars of frost-cracks.
 
 He got down at the monastery gate and did not hurry in, but first looked up at the lintel. The cross once carved there had been chiselled off the year the city fell, its four rounded ends chiselled flat, leaving only a shallow cross-shaped hollow, with a layer of snow in it.
 
@@ -92,13 +92,13 @@ When Jingjing heard this he could not help breaking in: he had been past that mo
 
 Old Duan had been sitting against the tent wall at first; as he listened he edged forward bit by bit, and at some point had edged up to the brazier, both hands stretched out to the fire, listening with his mouth hanging open.
 
-Later they talked of friends. Cen Shen said he had an old friend called Gao Shi, courtesy name Dafu, a dozen and more years older than he. When young he had been poor and farmed land round Liang and Song; only in his forties did he get a post as a county sheriff, and later he went to Hexi as secretary on Geshu Han's staff. In the autumn of the eleventh year of Tianbao a few of them had climbed the pagoda of the Ci'en Temple south of the city together, Reminder Du among them, and each had written a poem. "I was in my thirties then, and Dafu was nearly fifty; when we got to the top of the pagoda, he was the one puffing hardest." Gao Shi had since governed a whole region as military governor, and his office was high now; but it was said that this year someone had spoken ill of him before the Son of Heaven, and he had been moved to an idle post, and was not much in favour either.
+Later they talked of friends. Cen Shen said he had an old friend called Gao Shi, a dozen and more years older than he. In the autumn of the eleventh year of Tianbao a few of them had climbed the pagoda of the Ci'en Temple south of the city together, Reminder Du among them, and each had written a poem. "I was in my thirties then, and Dafu was nearly fifty; when we got to the top of the pagoda, he was the one puffing hardest." Gao Shi's office was high now; but it was said that this year he too had been spoken ill of before the Son of Heaven, and was not much in favour.
 
 He recited too four lines Gao Shi had written long ago, seeing off a friend. The friend was called Dong Tinglan, who played the zither beautifully and was famous in his day, but in those years had fallen on hard times and had to travel far, short of money too, and Gao Shi wrote these four lines to see him off:
 
 *A thousand* li *of yellow cloud, the white sun dimmed; the north wind drives the geese, the snow falls thick. Do not grieve that on the road ahead you will have no friend—who under heaven does not know you?*
 
-When he had recited it, Cen Shen paused a while and said he had heard that these two years Dong Tinglan had met with misfortune again: the year before last, when Minister Fang was dismissed, there had been people who brought Dong into it. These were all court matters; he said one sentence about it and went no further.
+When he had recited it, Cen Shen paused a while and said he had heard that these two years Dong Tinglan had met with misfortune again: last year, when Minister Fang was dismissed, there had been people who brought Dong into it. These were all court matters; he said one sentence about it and went no further.
 
 Old Duan, by the brazier, recited the four lines after him. The first two times he could not get them smooth, and the third time he got them smooth, and having got them smooth gave a chuckle to himself, and when he laughed only half his face moved. He said: "*Who under heaven does not know you*—that's putting it too big. The ones who know me, add them all up, it's those few old mates in the camp." Cen Shen laughed too, and did not take him up.
 
@@ -136,4 +136,4 @@ What the paper said was: *Pa's left eyebrow, half of it gone.*
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-25（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
