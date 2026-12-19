@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the thirteenth year of Yuanhe Jingjing was seventy-two. Early that spring his legs went first. When he got up in the morning his two legs were like borrowed ones and would not do as they were told; he had to sit holding the edge of the bed and wait until they acknowledged their master before he could stand, and once standing, he walked slowly: from the back courtyard to the front hall, where others took twenty steps, he took forty. Jingfu whittled him a walking stick from an old branch sawn off the jujube tree in the back courtyard, whittled it smooth, and wound a strip of cloth round the grip. Leaning on the stick, he still rose every day before the clapper, stood a while in the middle of the courtyard, told the knots once, went into the scripture room to read a passage, and wrote one character on that old board from Xizhou; still went every morning to the hall to lead the morning office, sat a while in the scripture room after noon, and at dark went to the gate to light the lamp.
+Jingjing's legs went first, early in the spring of the thirteenth year of Yuanhe; he was seventy-two that year. When he got up in the morning his two legs were like borrowed ones and would not do as they were told; he had to sit holding the edge of the bed and wait until they acknowledged their master before he could stand, and once standing, he walked slowly: from the back courtyard to the front hall, where others took twenty steps, he took forty. Jingfu whittled him a walking stick from an old branch sawn off the jujube tree in the back courtyard, whittled it smooth, and wound a strip of cloth round the grip. Leaning on the stick, he still rose every day before the clapper, stood a while in the middle of the courtyard, told the knots once, went into the scripture room to read a passage, and wrote one character on that old board from Xizhou; still went every morning to the hall to lead the morning office, sat a while in the scripture room after noon, and at dark went to the gate to light the lamp.
 
 The lamp at the gate stood on the stone block to the left of it, a bronze oil dish half a palm across, the wick twisted of hemp. The monastery had been lighting this lamp for decades. At the end of the Tianbao years the old deacon lit it; in the year of the fall it went out; in the second year of Zhide Pa set it on the steps; in the first year of Qianyuan Yonan moved it to the stone block, and it had been on the stone block ever since. While Pa was alive Pa lit it; when Pa went, he lit it—thirty-four years he had lit it. Before, tipping out the dregs, adding oil, trimming the wick had taken no longer than a cup of tea; now it took half a meal. The stone block was low and he could no longer bend; every time he had to hold the door frame and crouch slowly down, and once down, hold the door frame and stand slowly up. Once the flint took three strikes to catch. Jingfu, beside him, watched his hands tremble and reached out. "Master, I'll do it."
 
@@ -32,7 +32,7 @@ Jingfu stood there and didn't move. He had come into this monastery at five or s
 
 Jingfu went to the well under the scholar tree, wound up a bucket on the windlass, ladled out a bowlful, and brought it back. At once a fine sweat of drops gathered on the outside of the bowl.
 
-Jingjing held the bowl in both hands. He remembered Lingzhou, the winter he was ten, when he secretly drank a ladle of cold water in the night and the next day made a show of himself at table; remembered the gate of Xizhou, Uncle Duan on his horse turning his head to say, don't drink cold water; remembered under the willows at the Kaiyuan Gate, Pa not waving, saying only one thing, don't drink cold water; remembered Shiyiniang coming out from behind the Pei spirit seat with hot water and saying, you can't drink cold. All his life he had been warned by people, all his life. He brought the bowl to his lips and drank a mouthful. Cold—cold enough to set his teeth aching at the roots, cold all the way down into his belly. He drank another mouthful, and another, drank the whole bowl, and handed the empty bowl to Jingfu.
+Jingjing held the bowl in both hands. Don't drink cold water: he had heard it all his life. At ten, in Lingzhou, he had secretly drunk a ladle of it and the next day made a show of himself at table; after that it was Uncle Duan turning his head at the gate of Xizhou, Pa under the willows at the Kaiyuan Gate, not waving, Shiyiniang coming out from behind the Pei spirit seat with hot water. He brought the bowl to his lips and drank a mouthful. Cold—cold enough to set his teeth aching at the roots, cold all the way down into his belly. He drank another mouthful, and another, drank the whole bowl, and handed the empty bowl to Jingfu.
 
 Jingfu took the bowl and watched him, waiting, and Jingjing waited too. His belly did not rumble. By evening it still had not. Jingjing leaned against the wall and slowly smiled; he smiled without a sound, and many lines crowded out at the corners of his eyes.
 
@@ -128,7 +128,7 @@ Two households in the ward who had believed twenty years came quietly to Jingfu 
 
 Jingfu came to ask Jingjing. Jingjing, lying in bed, said, "Let them go. A look does no harm. When they've looked, they come back; the gate is open. And if they look and don't come back, let them go too."
 
-An Yan was forty-seven that year and a deacon of the monastery. At table that day he said, "Other people's affairs—we don't concern ourselves with them." Jingjing listened and did not take up what he said. He was thinking of Fengxiang. Sixty-one years before, Pa had been at Fengxiang with Lord Guo, about to fight his way back to Chang'an, and he had been at Xizhou, gazing east every night, thinking of Pa at Fengxiang. He bowed his head and drank the half bowl of gruel in his bowl.
+An Yan was forty-seven that year and a deacon of the monastery. At table that day he said, "Other people's affairs—we don't concern ourselves with them." Jingjing listened and did not take up what he said. Sixty-one years before, the name Fengxiang had been on his mind every day: Pa was at Fengxiang with Lord Guo, about to fight his way back to Chang'an, and he was at Xizhou, gazing east every night. He bowed his head and drank the half bowl of gruel in his bowl.
 
 In the twelfth month he could no longer get up. That morning, before the clapper, he woke and called Jingfu. Jingfu was asleep on the straw mat by the bed, and woke the moment he was called.
 
@@ -162,7 +162,7 @@ That night Jingfu did not go back to sleep in the gallery. He laid a straw mat b
 
 "Lord, have mercy." Another knot. "Lord, have mercy on Pa." Another. "Lord, have mercy on my uncle." Another. "Lord, have mercy on Uncle Duan."
 
-Jingfu counted them one by one: Pa, his uncle, Uncle Duan, Uncle Xu, Elder Ahad, the names of the seven teachers of the law one by one, Elder Yonan, Lord Guo, Du De, Official Pei, Shiyiniang, Lord Mi, Lord Li, General Luo, David, Elder Samaan, Elder Narsai, Baaluo. There was also an old monk's name that Jingfu couldn't understand; it sounded Indian. There was one more Jingfu had never heard, called Demet; the master said it very slowly, and when he had said it, said it once again. Toward the end Jingjing stopped. Several breaths went by, and Jingfu thought he had fallen asleep and was about to lie down again, when he heard him say one more line:
+Jingfu counted them one by one: Pa, his uncle, Uncle Duan, Uncle Xu, Elder Ahad, the names of the seven teachers of the law one by one, Elder Yonan, Lord Guo, Du De, Official Pei, Shiyiniang, Lord Mi, Lord Li, General Luo, David, Elder Samaan, Elder Narsai, Baaluo. There was also an old monk's name that Jingfu couldn't understand; it sounded Indian. There was one more Jingfu had never heard, called Demet; the master said it very slowly, and when he had said it, said it once again. The last was a single character, *Meng*; when the master had said it, he said no more. Toward the end Jingjing stopped. Several breaths went by, and Jingfu thought he had fallen asleep and was about to lie down again, when he heard him say one more line:
 
 "Lord, have mercy on her."
 
@@ -186,7 +186,7 @@ When they came back from the burial Jingfu went to clear his room. There were no
 
 "Uncle Lingbao, this character—Master wrote it for a year. Who was it written for?"
 
-Lingbao took the board and looked at it a good while. "There was a man who all his life could write only this one Tang character, and a woman from the lane behind an eating house in the West Market taught it to him. That woman was afterwards the one both of us brothers called Ma." He gave the board back to Jingfu. "Don't wipe it off."
+Lingbao took the board and looked at it a good while. "There was a man who never learned many Tang characters all his life; this one, a woman from the lane behind an eating house in the West Market taught him. That woman was my brother's mother; when I was small I called her Granny A-Lian." He gave the board back to Jingfu. "Don't wipe it off."
 
 That evening Jingfu went to light the lamp. He did it very slowly, one thing after another, as if afraid to leave anything out. The flint struck once and caught. The stone block was low; every time, the Master had had to hold the door frame to crouch down. Jingfu reached it the moment he bent.
 
@@ -196,4 +196,4 @@ Note: In the first month of the fourteenth year of Yuanhe, Xianzong received the
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

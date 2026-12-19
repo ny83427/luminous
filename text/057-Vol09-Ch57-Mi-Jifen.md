@@ -98,7 +98,7 @@ Jingjing crouched down to the child's height. The child wasn't afraid of him. He
 
 "He's no name. His father called him A-Fu, and the camp called him Sesame Cake too, the same as his father—he eats like anything; however much you give him, he eats it, and when it's gone holds out his hand again."
 
-Jingjing looked at the child, and the child looked at him, his eyes bright, not shrinking at all. He remembered something Ma had told him while she lived: in the fifth year of Tianbao she had carried him, five days born, to the Yining Ward and knocked at the door of a *hu* deacon, and the deacon asked nothing, only one question: can this child be kept alive?
+Jingjing looked at the child, and the child looked at him, his eyes bright, not shrinking at all. Ma had told him something once, while she lived: in the fifth year of Tianbao she had carried him, five days born, to the Yining Ward and knocked at the door of a *hu* deacon, and the deacon asked nothing, only one question: can this child be kept alive?
 
 "Lord Mi," said Jingjing, "can this child be kept alive?"
 
@@ -132,7 +132,7 @@ The character he wrote on his board that morning came from Isaiah: *Can a woman 
 
 ---
 
-Jingfu settled in at the monastery. He ate a great deal, and nothing he ate upset his stomach: cold rice, cold cakes, raw melon, well water, things of who knew what that the ward's children pushed on him—he took them and put them in his mouth, swallowed them, and nothing happened. After spring came Jingjing taught him his letters, Tang characters first—water, fire, gate, road—written on a newly whittled board, and had him trace them with his finger in a sand tray. Jingfu traced *water*, crooked and wobbly, and when he had traced it looked up and asked, "Can you drink it?" Jingjing said characters couldn't be drunk. Jingfu was a little disappointed, and bent his head and traced on.
+Jingfu settled in at the monastery. He ate a great deal, and nothing he ate upset his stomach: cold rice, cold cakes, raw melon, well water, things of who knew what that the ward's children pushed on him—he took them and put them in his mouth, swallowed them, and nothing happened. After spring came Jingjing taught him his letters, Tang characters first—water, fire, gate, road—written on a newly whittled board, and had him trace them with his finger in a sand tray. Jingfu traced *water*, crooked and wobbly, and when he had traced it looked up and asked, "Can you drink it?" Jingjing said characters couldn't be drunk. Jingfu was a little disappointed, and bent his head and traced on. In the back courtyard there was another child, one Siyuan had picked up beside the city moat, called Gou'er—Doggy—two years older than he; when the tracing was done, Doggy took him running all over the courtyard.
 
 But he sang well. Morning and evening the monastery sang the offices in Syriac. Jingfu didn't understand a word of it and sang along, louder than anyone. The tune he remembered after one hearing; the words he couldn't remember, so he made them up himself, and the sounds he made up were much like the real words and not quite the same, so that the old believers standing beside him wanted to laugh and didn't dare and could only bury their heads lower. Pa had once set a rule that at table they spoke Tang, because Jingjing was growing up in Chang'an and would have to live his life among the Tang. Jingfu had been born with a Tang mouth: the rustic speech from outside Chang'an, the coarse talk of old soldiers in the camp, the swearing of the ward's children—he knew every kind. Jingjing thought about it and set the rule the other way round. "At table, we speak the monastery's tongue."
 
@@ -158,4 +158,4 @@ Note: Mi Jifen, a man of Mi, descendant of a hostage, served in the Shence Army 
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

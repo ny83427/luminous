@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the autumn of the sixth year of Zhenyuan a carpenter in the West Market began selling crosses. They were whittled from jujube wood, two inches or so long, the four ends rounded off, threaded on a red cord to hang round the neck. The carpenter had set out a small table on the north street of the West Market with several dozen of them in rows, and in front of the table a wooden sign that said: *Crosses of the Daqin Monastery. Ward off weapons, ward off plague; children who wear them are not frightened.* Twenty coins apiece.
+A carpenter in the West Market began selling crosses; that was in the autumn of the sixth year of Zhenyuan. They were whittled from jujube wood, two inches or so long, the four ends rounded off, threaded on a red cord to hang round the neck. The carpenter had set out a small table on the north street of the West Market with several dozen of them in rows, and in front of the table a wooden sign that said: *Crosses of the Daqin Monastery. Ward off weapons, ward off plague; children who wear them are not frightened.* Twenty coins apiece.
 
 The first to bring word of it was Lingbao. He came back from making up medicine in the West Market, having bought one, and laid it on the table in the scripture room. "Look, Brother—there's a character *fu*, blessing, carved on the back too. I know that carpenter. He's the son-in-law of the Kang family in the ward. He was baptized at the monastery the year before last, and on the day of his baptism he wept louder than anyone."
 
@@ -140,7 +140,7 @@ The night before he moved out, Narsai went to the side courtyard to find him. Si
 
 "That year you threw water on the altar at the fire-temple in the Liquan Ward," said Narsai, "I spoke for you all at the monastery. I said your hearts were good, I said the elders weren't clean enough, I said you were right. In those days I was like you. I thought those who could keep the rule should keep it, and those who couldn't should be punished. I recited the law as if I were driving nails."
 
-He drew a breath and went on: "Later I did something. In the summer of the eleventh year of Dali Elder Yonan came to my room, and I said everything I'd held in for thirty years, and when I'd said it all that still wasn't enough, and I gave him a shove. He fell backward, and I reached out to pull him back, with the knife in my hand; I hadn't put it down. All my life I'd kept the rules, and that one time I reached out to pull a man back, the knife was still in my hand. I've pushed the cart fourteen years and gathered thousands of dead, and only now do I know: with a knife in your hand, even pulling a man back can kill him."
+He drew a breath and went on: "Later I did something—you'll have heard of it. Elder Yonan died in my room. I reached out to pull him back, with the knife in my hand; I hadn't put it down. I've pushed the cart fourteen years and gathered thousands of dead, and only now do I know: with a knife in your hand, even pulling a man back can kill him."
 
 Baaluo lay on the bed and did not look at him. "The Elder's old and gone soft. The Elder pushes his cart to redeem his own sin. I don't push a cart. I've killed no one. I suffer for the Lord. My suffering I suffered in Lingnan, under the cangue. What little suffering there is on a cart for the dead isn't suffering."
 
@@ -164,7 +164,7 @@ That evening Siyuan pushed the cart for the dead back from the burial ground to 
 
 Jingjing looked at this youngest son of the Mi family, not tall, but broad in the shoulders, the snow water of the burial ground still on his sleeves. "Good," he said. "From now on it's yours."
 
-The next morning Jingjing read the same passage, the hundred sheep and the one lost. When he came to *And when he hath found it, he layeth it on his shoulders, rejoicing*, he thought of Narsai that day kneeling in the grass outside the Chunming Gate, turning Baaluo's face over. On the board he wrote the character *kang*, to carry on the shoulder.
+The next morning Jingjing read the same passage, the hundred sheep and the one lost. When he came to *And when he hath found it, he layeth it on his shoulders, rejoicing*, he thought of Narsai that day kneeling in the grass outside the Chunming Gate, turning Baaluo's face over.
 
 ---
 
@@ -172,4 +172,4 @@ Note: The amnesty at the southern suburb in the first year of Zhenyuan, with exi
 
 ---
 
-**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.7 (translated from Chinese v0.7)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

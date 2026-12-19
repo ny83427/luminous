@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the spring of the seventh year of Yuanhe, Jingjing began to translate the *Sutra of Profound Peace and Joy*. Of the Syriac scriptures brought from the Patriarchate it was the hardest. It told of Mishihe answering questions from his great disciple Simon: Simon asked how a man could attain peace and joy, and Mishihe answered at great length, saying a man must put away desire, keep stillness, not contend, not cling to being, and not cling to non-being either. Elder Babai had read it through to him once in his day, and when he had read it said, "This one, you translate when you're old." He was in his thirties then, and didn't understand why Babai said so. Now he was sixty-six. He opened it and read it through and understood: for what this scripture said, the Tang books already had ready-made words; in the Daoist books they were waiting, sentence by sentence. If he used those words, a Tang reader would understand his translation at once, and having understood, take it for just another Daoist scripture. If he did not use them, a Tang reader would not understand one sentence.
+Jingjing began to translate the *Sutra of Profound Peace and Joy* in the spring of the seventh year of Yuanhe. Of the Syriac scriptures brought from the Patriarchate it was the hardest. It told of Mishihe answering questions from his great disciple Simon: Simon asked how a man could attain peace and joy, and Mishihe answered at great length, saying a man must put away desire, keep stillness, not contend, not cling to being, and not cling to non-being either. Elder Babai had read it through to him once in his day, and when he had read it said, "This one, you translate when you're old." He was in his thirties then, and didn't understand why Babai said so. Now he was sixty-six. He opened it and read it through and understood: for what this scripture said, the Tang books already had ready-made words; in the Daoist books they were waiting, sentence by sentence. If he used those words, a Tang reader would understand his translation at once, and having understood, take it for just another Daoist scripture. If he did not use them, a Tang reader would not understand one sentence.
 
 Lingbao held the brush for him. Lingbao was forty-five that year. David had laid hands on him and he was a priest; the monastery's accounts and the key to the scripture cabinet were in his hands; but the brush in the scripture room he still meant to hold. The two brothers sat facing each other across a long table. Jingjing read a sentence of Syriac, thought, and said a sentence in Tang; Lingbao wrote it down, and when it was written read it back to him; he listened and checked it against the Syriac; what matched stayed, and what did not they thought over again. It was the method of walking back from Alopen's book. He had used it more than twenty years.
 
@@ -33,8 +33,6 @@ The day Jingjing went, he had come to the offering once in seven. "The bread is 
 Sabrisho opened his eyes and looked at him, his eyes clouded; whether he knew him or not, there was no telling. He looked a good while and said, "You break it."
 
 Jingjing thought he had recognized him, and called again, Elder. Sabrisho still looked at him, and still said those three words: "You break it."
-
-In the winter of the first year of Yuanhe, when the people of the south of the city laid bare Jingjing's birth at the monastery gate, that day in the hall Sabrisho had taken the basket of offering bread from his hands and pushed it back into them, and what he said was these three words.
 
 Jingjing took from his breast a small piece of the offering bread, left over in the hall that morning, broke off half, and put it in his mouth. Sabrisho held it in his mouth, held it, and closed his eyes. He had kept the rules all his life and argued with Jingjing thirty years; he had forgotten everything, and the last thing he remembered was who ought to break this bread.
 
@@ -172,7 +170,7 @@ Li Su nodded. After another while he said, "Those few men you told of—when the
 
 When he had said this he said nothing more. Jingjing sat by the bed and waited till he was asleep, and only then turned sideways and squeezed his way out again, a little at a time, from between the piles of books.
 
-Li Su died in the twelfth month of that year. On the morning someone came from the Astronomical Bureau with the news, Jingjing wrote on his board the character *xing*, star, and read: *The heavens declare the glory of God; and the firmament sheweth his handywork… There is no speech nor language, where their voice is not heard.*
+Li Su died in the twelfth month of that year. On the morning someone came from the Astronomical Bureau with the news, Jingjing read: *The heavens declare the glory of God; and the firmament sheweth his handywork… There is no speech nor language, where their voice is not heard.*
 
 On the day of the funeral the palace sent people to condole, some in purple, some in scarlet, most of whom Jingjing did not know. He waited at the back of the crowd while they went in and came out group after group, and only then went in, stood a moment before the spirit seat, made the sign of the cross, turned, and came out.
 
@@ -192,4 +190,4 @@ Note: The *Sutra of Profound Peace and Joy* and the *Book of Honoured Ones* both
 
 ---
 
-**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.6 (translated from Chinese v0.6)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

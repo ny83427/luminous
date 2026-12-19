@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the winter of the first year of Yuanhe, the people in the south of the city told a thing. Few at the monastery knew it; those who knew were old, and never spoke of it. Baaluo had heard it from the two old Tokharian households at the old Persian monastery in the Liquan Ward. He told it in the straw shed in the south of the city before thirty-odd households, and when he had told it, the people of the south of the city came and stood again at the monastery gate and told it at the offering once in seven:
+The people in the south of the city told a thing; that was in the winter of the first year of Yuanhe. Few at the monastery knew it; those who knew were old, and never spoke of it. Baaluo had heard it from the two old Tokharian households at the old Persian monastery in the Liquan Ward. He told it in the straw shed in the south of the city before thirty-odd households, and when he had told it, the people of the south of the city came and stood again at the monastery gate and told it at the offering once in seven:
 
 "Jingjing, Father of the Monks of Chang'an, is the son of Yonan, bishop of Chang'an in the Tianbao years! Yonan took the vow—took the vow not to marry, broke the vow, and had this child with a woman from the lane behind the eating house in the West Market. The Patriarchate called Yonan back, and the child was thrown to Yisi to raise. The son of a bishop who broke his vow has become Father of the Monks of Chang'an! The stele, he wrote it; the scriptures, he translated them; the Son of Heaven's names, he carved them on; the monastery's rules, he changed them. This monastery is unclean from the root!"
 
@@ -258,4 +258,4 @@ Note: In Acts 17 Paul, at the Areopagus in Athens, preached from the inscription
 
 ---
 
-**Version** v0.4 (translated from Chinese v0.4)　**Last modified** 2026-12-15（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿

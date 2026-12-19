@@ -6,7 +6,7 @@
 >
 > —The Stele of the Propagation of the Luminous Religion of Daqin in the Middle Kingdom
 
-In the winter of the second year of Changqing, Elder Hanan died.
+Elder Hanan died in the winter of the second year of Changqing.
 
 He had been blind nine years. In the last months before he died he still had someone help him out into the courtyard every morning to stand among those at the morning. He could not see, so he listened: listened to Jingfu's footsteps stop in the middle of the courtyard, listened to the people behind settle into place one by one, listened until it was light, and then had himself helped back. He died one night early in the twelfth month. Old Cao was dozing in his room, woke, felt his hand, and it was cold.
 
@@ -54,7 +54,7 @@ The second time, there was one row fewer in the hall, and no one asked again. Wh
 
 That evening Lingbao had himself helped into the little room in the back courtyard, and sat wrapped in a quilt in the corner, his face yellow. Jingfu, An Yan, Joseph and Elijah were there, and Guangzheng too, sitting by the door. Since he left the monastery he didn't sleep there at night, but he still often came to deliberations, and no one kept things from him.
 
-"I've been thinking for several days," said Lingbao. "The bread must be broken by a priest, and of priests in Chang'an there's only me left. Before, there were the elders, there were those Elder David laid hands on, there were those Brother laid hands on in his eight years as bishop; when one died there was still another. With Brother gone, each one who dies is one fewer, and none can be made up. To make them up needs the laying on of hands, the laying on of hands needs a bishop, and Chang'an has no bishop any more."
+"I've been thinking for several days," said Lingbao. "The bread must be broken by a priest, and of priests in Chang'an there's only me left. Before, there were the elders, there were those Elder David laid hands on, there were those Brother laid hands on in his eight years as bishop; when one died there was still another. With Brother gone, each one who dies is one fewer, and none can be made up. To make them up needs the laying on of hands, the laying on of hands needs a bishop, and Chang'an has no bishop any more. Luoyang does still have Xuanqing, but he's several years older than I am, and the few families in Luoyang have only him to break the bread for them; call him to Chang'an and Luoyang is left empty."
 
 He coughed a while, got his breath back, and went on. "Hands haven't been laid on Jingfu. An Yan is a deacon; he can pass the bowl, not break the bread. Joseph and Elijah left home at Merv, and hands weren't laid on them either. I'm fifty-five. This time I've recovered; next time? When I die, this monastery will be a monastery without bread. A monastery without bread—the offering once in seven is just a crowd of people standing reciting scripture, and after a few years of that, people won't come."
 
@@ -98,9 +98,7 @@ Jingfu turned his head to look at him.
 
 They all looked at him.
 
-"Those on the monk register leaving the capital first need a certificate from the inspectorate. The inspectorate asks where you're going, what for, whether you'll come back—documents layer on layer, until the questions reach the Commissioner of Merit. The Commissioner is a palace man, and when palace men hear the words 'west of the sea,' that's the end of the matter. For Joseph and Elijah to go would be harder still. They're *hu* monks; the register says they came from the Patriarchate; once out of the capital going south, they'd be questioned at every pass."
-
-"Three years ago Guangzheng went himself to the inspectorate and returned to lay life; now he's a registered householder of the Buzheng Ward. A householder going on a long journey asks for a travel permit, writes that he's going to Guangzhou with such-and-such a *hu* merchant's goods, and he can go. At Guangzhou, whether he boards a ship or not, the permit doesn't say. A Tang man going to sea without leave is, by the code, crossing a border unlawfully, and if it's found out he'll be punished. If a man on the monk register does it, the guilt reaches the monastery; if a householder does it, he bears it alone."
+"Those on the monk register leaving the capital need a certificate from the inspectorate, and the questions go up layer on layer to the Commissioner of Merit; when palace men hear the words 'west of the sea,' that's the end of the matter. For Joseph and Elijah, being *hu* monks, it's harder still. Three years ago Guangzheng returned to lay life on his own; now he's a registered householder. A householder asks for a travel permit, writes that he's going to Guangzhou to trade, and he can go; at Guangzhou, whether he boards a ship or not, the permit doesn't say. A Tang man going to sea without leave is, by the code, crossing a border unlawfully. If a man on the monk register does it, the guilt reaches the monastery; if a householder does it, he bears it alone."
 
 When he got to this his voice sank. "Three years ago, when Guangzheng gave up that place, all I thought of was that the old would have somewhere to live. I didn't think of today."
 
@@ -216,7 +214,7 @@ The travel permit An Yan went to apply for: first fetching a dispatch from the M
 
 "To go to Guangzhou, and then by ship west of the sea, to our religion's Patriarchate."
 
-The clerk raised his head and looked at him, looked a while, lowered his head, and wrote on the permit the words *to Guangzhou*. The second half of the sentence he did not write. A Tang man going west of the sea was, by the code, crossing a border unlawfully; if he didn't write it, he hadn't heard it.
+The clerk raised his head and looked at him, looked a while, lowered his head, and wrote on the permit the words *to Guangzhou*. The second half of the sentence he did not write. If he didn't write it, he hadn't heard it.
 
 ---
 
@@ -234,4 +232,4 @@ Note: In the first year of Changqing (821) the Tang and the Tibetans swore a cov
 
 ---
 
-**Version** v0.3 (translated from Chinese v0.3)　**Last modified** 2026-11-27（美国中部时间）　**Status** 英译样稿
+**Version** v0.5 (translated from Chinese v0.5)　**Last modified** 2026-12-19（美国中部时间）　**Status** 英译样稿
